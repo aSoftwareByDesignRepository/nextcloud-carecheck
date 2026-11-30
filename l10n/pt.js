@@ -141,7 +141,7 @@ OC.L10N.register(
 	"Commissioned feature" : "Funcionalidade por encomenda",
 	"Companion app" : "App complementar",
 	"Companion license" : "Licença complementar",
-	"Companion requests per minute \/ device" : "Pedidos da app por minuto \/ dispositivo",
+	"Companion requests per minute / device" : "Pedidos da app por minuto / dispositivo",
 	"Config changes" : "Alterações de configuração",
 	"Confirm" : "Confirmar",
 	"Connection failed — check the network and try again." : "Falha de ligação — verifique a rede e tente novamente.",
@@ -586,7 +586,7 @@ OC.L10N.register(
 	"This file is older than the last import on this instance." : "Este ficheiro é mais antigo do que a última importação nesta instância.",
 	"This file was exported from a newer app version. Update this app first." : "Este ficheiro foi exportado de uma versão mais recente da app. Atualize primeiro a app.",
 	"This file was exported from this instance." : "Este ficheiro foi exportado desta instância.",
-	"This server’s Nextcloud instance ID (for support \/ sales reference). Licenses are not instance-bound." : "ID de instância Nextcloud deste servidor (referência para suporte \/ vendas). As licenças não estão vinculadas à instância.",
+	"This server’s Nextcloud instance ID (for support / sales reference). Licenses are not instance-bound." : "ID de instância Nextcloud deste servidor (referência para suporte / vendas). As licenças não estão vinculadas à instância.",
 	"This token is shown only once. Paste it into the companion app on the device." : "Este token só é mostrado uma vez. Cole-o na aplicação complementar no dispositivo.",
 	"This will update %1$s and %2$s — nothing is deleted." : "Isto irá atualizar %1$s e %2$s — nada será eliminado.",
 	"This will update %d settings and %d rows — nothing is deleted." : "Isto irá atualizar %d definições e %d linhas — nada será eliminado.",
@@ -594,7 +594,7 @@ OC.L10N.register(
 	"Time of day" : "Período do dia",
 	"Time rule" : "Regra horária",
 	"Time-of-day presets" : "Predefinições de períodos do dia",
-	"To \/ deadline" : "Até \/ prazo",
+	"To / deadline" : "Até / prazo",
 	"Today" : "Hoje",
 	"Today at a glance — every stop, every caregiver." : "Hoje num relance — cada paragem, cada cuidador.",
 	"Today’s tour at a glance — offline, encrypted on the device." : "A ronda de hoje num relance — offline, encriptada no dispositivo.",
@@ -625,7 +625,7 @@ OC.L10N.register(
 	"Unknown" : "Desconhecido",
 	"Unknown tables skipped" : "Tabelas desconhecidas ignoradas",
 	"Unnamed device" : "Dispositivo sem nome",
-	"Unresolved users \/ groups" : "Utilizadores \/ grupos não resolvidos",
+	"Unresolved users / groups" : "Utilizadores / grupos não resolvidos",
 	"Until" : "Até",
 	"Update tour template" : "Atualizar modelo de rota",
 	"Upload failed." : "O carregamento falhou.",
@@ -657,5 +657,6 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Selecionou %1$d pessoas mas restam apenas %2$d lugares. Apenas os lugares livres serão atribuídos.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "A sua licença expira em 30 dias. Entre em contacto com seu fornecedor para renovar.",
 	"Zentrale" : "Sede"
-	}
+	},
+	"nplurals=2; plural=(n > 1);"
 );

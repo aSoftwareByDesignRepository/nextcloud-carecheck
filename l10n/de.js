@@ -141,7 +141,7 @@ OC.L10N.register(
 	"Commissioned feature" : "Beauftragte Funktion",
 	"Companion app" : "Begleit-App",
 	"Companion license" : "Begleit-App-Lizenz",
-	"Companion requests per minute \/ device" : "Begleit-App-Anfragen pro Minute \/ Gerät",
+	"Companion requests per minute / device" : "Begleit-App-Anfragen pro Minute / Gerät",
 	"Config changes" : "Konfigurationsänderungen",
 	"Confirm" : "Bestätigen",
 	"Connection failed — check the network and try again." : "Verbindung fehlgeschlagen — Netzwerk prüfen und erneut versuchen.",
@@ -351,7 +351,7 @@ OC.L10N.register(
 	"No catalog tasks yet." : "Noch keine Katalogaufgaben.",
 	"No clients match the filter." : "Keine Klienten passen zum Filter.",
 	"No clients yet — add the first one above." : "Noch keine Klienten — den ersten oben anlegen.",
-	"No clients yet — add the first one below." : "Noch keine Klienten — erste\/n unten hinzufügen.",
+	"No clients yet — add the first one below." : "Noch keine Klienten — erste/n unten hinzufügen.",
 	"No companies found." : "Keine Unternehmen gefunden.",
 	"No CRM company linked." : "Kein CRM-Unternehmen verknüpft.",
 	"No data." : "Keine Daten.",
@@ -586,7 +586,7 @@ OC.L10N.register(
 	"This file is older than the last import on this instance." : "Diese Datei ist älter als der letzte Import auf dieser Instanz.",
 	"This file was exported from a newer app version. Update this app first." : "Diese Datei wurde mit einer neueren App-Version exportiert. Bitte zuerst die App aktualisieren.",
 	"This file was exported from this instance." : "Diese Datei wurde von dieser Instanz exportiert.",
-	"This server’s Nextcloud instance ID (for support \/ sales reference). Licenses are not instance-bound." : "Die Nextcloud-Instanz-ID dieses Servers (für Support \/ Vertrieb). Lizenzen sind nicht instanzgebunden.",
+	"This server’s Nextcloud instance ID (for support / sales reference). Licenses are not instance-bound." : "Die Nextcloud-Instanz-ID dieses Servers (für Support / Vertrieb). Lizenzen sind nicht instanzgebunden.",
 	"This token is shown only once. Paste it into the companion app on the device." : "Dieses Token wird nur einmal angezeigt. Fügen Sie es in der Begleit-App auf dem Gerät ein.",
 	"This will update %1$s and %2$s — nothing is deleted." : "Dies aktualisiert %1$s und %2$s — nichts wird gelöscht.",
 	"This will update %d settings and %d rows — nothing is deleted." : "Dies aktualisiert %d Einstellungen und %d Zeilen — nichts wird gelöscht.",
@@ -594,7 +594,7 @@ OC.L10N.register(
 	"Time of day" : "Tageszeit",
 	"Time rule" : "Zeitregel",
 	"Time-of-day presets" : "Tageszeit-Vorlagen",
-	"To \/ deadline" : "Bis \/ Frist",
+	"To / deadline" : "Bis / Frist",
 	"Today" : "Heute",
 	"Today at a glance — every stop, every caregiver." : "Heute auf einen Blick — jeder Stopp, jede Pflegekraft.",
 	"Today’s tour at a glance — offline, encrypted on the device." : "Heutige Tour auf einen Blick — offline, verschlüsselt auf dem Gerät.",
@@ -625,7 +625,7 @@ OC.L10N.register(
 	"Unknown" : "Unbekannt",
 	"Unknown tables skipped" : "Unbekannte Tabellen übersprungen",
 	"Unnamed device" : "Unbenanntes Gerät",
-	"Unresolved users \/ groups" : "Nicht auflösbare Benutzer \/ Gruppen",
+	"Unresolved users / groups" : "Nicht auflösbare Benutzer / Gruppen",
 	"Until" : "Bis",
 	"Update tour template" : "Tour-Vorlage aktualisieren",
 	"Upload failed." : "Upload fehlgeschlagen.",
@@ -657,5 +657,6 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Sie haben %1$d Personen ausgewählt, aber nur %2$d Plätze sind frei. Nur freie Plätze werden zugewiesen.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Ihre Lizenz läuft innerhalb von 30 Tagen ab. Wenden Sie sich zur Verlängerung an Ihren Anbieter.",
 	"Zentrale" : "Zentrale"
-	}
+	},
+	"nplurals=2; plural=(n != 1);"
 );

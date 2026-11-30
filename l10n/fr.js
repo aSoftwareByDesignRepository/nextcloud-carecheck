@@ -141,7 +141,7 @@ OC.L10N.register(
 	"Commissioned feature" : "Fonctionnalité sur commande",
 	"Companion app" : "Application compagnon",
 	"Companion license" : "Licence compagnon",
-	"Companion requests per minute \/ device" : "Requêtes compagnon par minute \/ appareil",
+	"Companion requests per minute / device" : "Requêtes compagnon par minute / appareil",
 	"Config changes" : "Modifications de configuration",
 	"Confirm" : "Confirmer",
 	"Connection failed — check the network and try again." : "Échec de la connexion — vérifiez le réseau et réessayez.",
@@ -586,7 +586,7 @@ OC.L10N.register(
 	"This file is older than the last import on this instance." : "Ce fichier est plus ancien que le dernier import sur cette instance.",
 	"This file was exported from a newer app version. Update this app first." : "Ce fichier a été exporté depuis une version plus récente de l’app. Mettez d’abord l’app à jour.",
 	"This file was exported from this instance." : "Ce fichier a été exporté depuis cette instance.",
-	"This server’s Nextcloud instance ID (for support \/ sales reference). Licenses are not instance-bound." : "ID d’instance Nextcloud de ce serveur (référence pour le support \/ les ventes). Les licences ne sont pas liées à une instance.",
+	"This server’s Nextcloud instance ID (for support / sales reference). Licenses are not instance-bound." : "ID d’instance Nextcloud de ce serveur (référence pour le support / les ventes). Les licences ne sont pas liées à une instance.",
 	"This token is shown only once. Paste it into the companion app on the device." : "Ce jeton n’est affiché qu’une seule fois. Collez-le dans l’application compagnon sur l’appareil.",
 	"This will update %1$s and %2$s — nothing is deleted." : "Cette opération mettra à jour %1$s et %2$s — rien ne sera supprimé.",
 	"This will update %d settings and %d rows — nothing is deleted." : "Cette opération mettra à jour %d paramètres et %d lignes — rien ne sera supprimé.",
@@ -594,11 +594,11 @@ OC.L10N.register(
 	"Time of day" : "Moment de la journée",
 	"Time rule" : "Règle horaire",
 	"Time-of-day presets" : "Préréglages des moments de la journée",
-	"To \/ deadline" : "À \/ échéance",
+	"To / deadline" : "À / échéance",
 	"Today" : "Aujourd’hui",
 	"Today at a glance — every stop, every caregiver." : "Aujourd’hui en un coup d’œil — chaque arrêt, chaque soignant.",
 	"Today’s tour at a glance — offline, encrypted on the device." : "La tournée du jour en un coup d’œil — hors ligne, chiffrée sur l’appareil.",
-	"Toggle navigation menu" : "Afficher\/masquer le menu de navigation",
+	"Toggle navigation menu" : "Afficher/masquer le menu de navigation",
 	"Tolerance min" : "Tolérance (min)",
 	"Tolerance minutes" : "Tolérance (minutes)",
 	"Too many attempts — wait a minute and try again." : "Trop de tentatives — attendez une minute et réessayez.",
@@ -625,7 +625,7 @@ OC.L10N.register(
 	"Unknown" : "Inconnu",
 	"Unknown tables skipped" : "Tables inconnues ignorées",
 	"Unnamed device" : "Appareil sans nom",
-	"Unresolved users \/ groups" : "Utilisateurs \/ groupes non résolus",
+	"Unresolved users / groups" : "Utilisateurs / groupes non résolus",
 	"Until" : "Jusqu'à",
 	"Update tour template" : "Mettre à jour le modèle de tournée",
 	"Upload failed." : "Échec de l'envoi.",
@@ -657,5 +657,6 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Vous avez sélectionné %1$d personnes mais seulement %2$d places restent. Seules les places libres seront attribuées.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Votre licence expire dans les 30 jours. Contactez votre fournisseur pour renouveler.",
 	"Zentrale" : "Siège"
-	}
+	},
+	"nplurals=2; plural=(n > 1);"
 );

@@ -141,7 +141,7 @@ OC.L10N.register(
 	"Commissioned feature" : "Bestilt funktion",
 	"Companion app" : "Companion-app",
 	"Companion license" : "Companion-licens",
-	"Companion requests per minute \/ device" : "Companion-forespørgsler pr. minut \/ enhed",
+	"Companion requests per minute / device" : "Companion-forespørgsler pr. minut / enhed",
 	"Config changes" : "Konfigurationsændringer",
 	"Confirm" : "Bekræft",
 	"Connection failed — check the network and try again." : "Forbindelsen mislykkedes — tjek netværket, og prøv igen.",
@@ -586,7 +586,7 @@ OC.L10N.register(
 	"This file is older than the last import on this instance." : "Denne fil er ældre end den seneste import på denne instans.",
 	"This file was exported from a newer app version. Update this app first." : "Denne fil blev eksporteret fra en nyere app-version. Opdatér appen først.",
 	"This file was exported from this instance." : "Denne fil blev eksporteret fra denne instans.",
-	"This server’s Nextcloud instance ID (for support \/ sales reference). Licenses are not instance-bound." : "Denne servers Nextcloud-instans-ID (til support-\/salgsreference). Licenser er ikke bundet til en instans.",
+	"This server’s Nextcloud instance ID (for support / sales reference). Licenses are not instance-bound." : "Denne servers Nextcloud-instans-ID (til support-/salgsreference). Licenser er ikke bundet til en instans.",
 	"This token is shown only once. Paste it into the companion app on the device." : "Dette token vises kun én gang. Indsæt det i companion-appen på enheden.",
 	"This will update %1$s and %2$s — nothing is deleted." : "Dette opdaterer %1$s og %2$s — intet slettes.",
 	"This will update %d settings and %d rows — nothing is deleted." : "Dette opdaterer %d indstillinger og %d rækker — intet slettes.",
@@ -594,11 +594,11 @@ OC.L10N.register(
 	"Time of day" : "Tidspunkt på dagen",
 	"Time rule" : "Tidsregel",
 	"Time-of-day presets" : "Forudindstillinger for tidspunkter",
-	"To \/ deadline" : "Til \/ frist",
+	"To / deadline" : "Til / frist",
 	"Today" : "I dag",
 	"Today at a glance — every stop, every caregiver." : "I dag på én gang — hvert stop, hver omsorgsmedarbejder.",
 	"Today’s tour at a glance — offline, encrypted on the device." : "Dagens rute på én gang — offline, krypteret på enheden.",
-	"Toggle navigation menu" : "Slå navigationsmenu til\/fra",
+	"Toggle navigation menu" : "Slå navigationsmenu til/fra",
 	"Tolerance min" : "Tolerance min.",
 	"Tolerance minutes" : "Tolerance (minutter)",
 	"Too many attempts — wait a minute and try again." : "For mange forsøg — vent et minut og prøv igen.",
@@ -625,7 +625,7 @@ OC.L10N.register(
 	"Unknown" : "Ukendt",
 	"Unknown tables skipped" : "Ukendte tabeller sprunget over",
 	"Unnamed device" : "Unavngiven enhed",
-	"Unresolved users \/ groups" : "Ikke-opløste brugere \/ grupper",
+	"Unresolved users / groups" : "Ikke-opløste brugere / grupper",
 	"Until" : "Til",
 	"Update tour template" : "Opdatér turskabelon",
 	"Upload failed." : "Upload mislykkedes.",
@@ -657,5 +657,6 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Du valgte %1$d personer, men kun %2$d pladser er tilbage. Kun ledige pladser tildeles.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Dine licens udløber inden for 30 dage. kontakt din leverandør for at forny.",
 	"Zentrale" : "Hovedkontor"
-	}
+	},
+	"nplurals=2; plural=(n != 1);"
 );

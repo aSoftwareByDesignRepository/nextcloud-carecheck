@@ -141,7 +141,7 @@ OC.L10N.register(
 	"Commissioned feature" : "Functie op aanvraag",
 	"Companion app" : "Companion-app",
 	"Companion license" : "Companion-licentie",
-	"Companion requests per minute \/ device" : "Companion-verzoeken per minuut \/ apparaat",
+	"Companion requests per minute / device" : "Companion-verzoeken per minuut / apparaat",
 	"Config changes" : "Configuratiewijzigingen",
 	"Confirm" : "Bevestigen",
 	"Connection failed — check the network and try again." : "Verbinding mislukt — controleer het netwerk en probeer opnieuw.",
@@ -586,7 +586,7 @@ OC.L10N.register(
 	"This file is older than the last import on this instance." : "Dit bestand is ouder dan de laatste import op deze instantie.",
 	"This file was exported from a newer app version. Update this app first." : "Dit bestand is geëxporteerd uit een nieuwere app-versie. Werk de app eerst bij.",
 	"This file was exported from this instance." : "Dit bestand is vanaf deze instantie geëxporteerd.",
-	"This server’s Nextcloud instance ID (for support \/ sales reference). Licenses are not instance-bound." : "Nextcloud-instantie-ID van deze server (ter referentie voor support \/ verkoop). Licenties zijn niet instantiegebonden.",
+	"This server’s Nextcloud instance ID (for support / sales reference). Licenses are not instance-bound." : "Nextcloud-instantie-ID van deze server (ter referentie voor support / verkoop). Licenties zijn niet instantiegebonden.",
 	"This token is shown only once. Paste it into the companion app on the device." : "Dit token wordt slechts één keer getoond. Plak het in de companion-app op het apparaat.",
 	"This will update %1$s and %2$s — nothing is deleted." : "Dit werkt %1$s en %2$s bij — er wordt niets verwijderd.",
 	"This will update %d settings and %d rows — nothing is deleted." : "Dit werkt %d instellingen en %d rijen bij — er wordt niets verwijderd.",
@@ -594,11 +594,11 @@ OC.L10N.register(
 	"Time of day" : "Dagdeel",
 	"Time rule" : "Tijdregel",
 	"Time-of-day presets" : "Voorinstellingen dagdelen",
-	"To \/ deadline" : "Tot \/ deadline",
+	"To / deadline" : "Tot / deadline",
 	"Today" : "Vandaag",
 	"Today at a glance — every stop, every caregiver." : "Vandaag in één oogopslag — elke stop, elke zorgmedewerker.",
 	"Today’s tour at a glance — offline, encrypted on the device." : "De route van vandaag in één oogopslag — offline, versleuteld op het apparaat.",
-	"Toggle navigation menu" : "Navigatiemenu in-\/uitschakelen",
+	"Toggle navigation menu" : "Navigatiemenu in-/uitschakelen",
 	"Tolerance min" : "Tolerantie (min)",
 	"Tolerance minutes" : "Tolerantie (minuten)",
 	"Too many attempts — wait a minute and try again." : "Te veel pogingen — wacht een minuut en probeer het opnieuw.",
@@ -625,7 +625,7 @@ OC.L10N.register(
 	"Unknown" : "Onbekend",
 	"Unknown tables skipped" : "Onbekende tabellen overgeslagen",
 	"Unnamed device" : "Naamloos apparaat",
-	"Unresolved users \/ groups" : "Niet-oplosbare gebruikers \/ groepen",
+	"Unresolved users / groups" : "Niet-oplosbare gebruikers / groepen",
 	"Until" : "Tot",
 	"Update tour template" : "Toursjabloon bijwerken",
 	"Upload failed." : "Uploaden mislukt.",
@@ -657,5 +657,6 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "U selecteerde %1$d personen maar er zijn nog maar %2$d plaatsen. Alleen vrije plaatsen worden toegewezen.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Uw licentie verloopt binnen 30 dagen. Neem contact op met uw leverancier om te verlengen.",
 	"Zentrale" : "Hoofdkantoor"
-	}
+	},
+	"nplurals=2; plural=(n != 1);"
 );
