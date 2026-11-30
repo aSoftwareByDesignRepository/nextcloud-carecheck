@@ -263,7 +263,7 @@ test('inbox notices render a localized kind label, not a raw token', async ({ pa
   })
   expect(res.ok()).toBe(true)
   await page.goto('/apps/carecheck/#/inbox', { waitUntil: 'domcontentloaded' })
-  const notice = page.locator('.cck-notice', { hasText: `UX notice ${TS}` })
+  const notice = page.locator('[data-cck-notices] .cck-notice', { hasText: `UX notice ${TS}` })
   await expect(notice).toBeVisible()
   await expect(notice.locator('strong')).toHaveText('Supply needed')
   await expect(notice).not.toContainText('supply_needed')
@@ -488,7 +488,7 @@ test('board headings and inbox notices show people names, never raw wire refs', 
 	await expect(head).not.toContainText('member:')
 
 	await page.goto('/apps/carecheck/#/inbox', { waitUntil: 'domcontentloaded' })
-	const notice = page.locator('.cck-notice', { hasText: `UX ref notice ${TS}` })
+	const notice = page.locator('[data-cck-notices] .cck-notice', { hasText: `UX ref notice ${TS}` })
 	await expect(notice).toBeVisible()
 	await expect(notice).toContainText(MEMBER_NAME)
 	await expect(notice).not.toContainText('member:')

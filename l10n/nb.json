@@ -685,7 +685,19 @@
 		"You do not have the rights for this action.": "Du har ikke rettigheter for denne handlingen.",
 		"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.": "Du valgte %1$d personer, men bare %2$d plasser gjenstår. Kun ledige plasser tildeles.",
 		"Your license expires within 30 days. Contact your vendor to renew.": "Lisensen din utløper innen 30 dager. Kontakt leverandøren for å fornye.",
-		"Zentrale": "Hovedkontor"
+		"Zentrale": "Hovedkontor",
+		"Too many requests.": "For mange forespørsler.",
+		"Practice tours unavailable.": "Øvelsesrunder er ikke tilgjengelige.",
+		"No station entitlement — upgrade your license.": "Ingen stasjonrettighet — oppgrader lisensen din.",
+		"Station limit reached — contact your vendor.": "Stasjonsgrensen er nådd — kontakt leverandøren din.",
+		"Seat limit reached — contact your Zentrale.": "Plassgrensen er nådd — kontakt Zentrale.",
+		"License update in progress.": "Lisensoppdatering pågår.",
+		"A CareCheck mobile license is required for the companion app.": "En mobil CareCheck-lisens kreves for companion-appen.",
+		"AI summarization is not configured on this instance.": "AI-sammendrag er ikke konfigurert på denne instansen.",
+		"No notes in the selected period.": "Ingen notater i den valgte perioden.",
+		"The AI backend returned no summary.": "AI-serverdelen returnerte ikke noe sammendrag.",
+		"The privacy register app is not enabled.": "Registerappen er ikke aktivert.",
+		"The privacy register app rejected the proposal.": "Registerappen avviste forslaget."
 	},
 	"pluralForm": "nplurals=2; plural=(n != 1);"
 }

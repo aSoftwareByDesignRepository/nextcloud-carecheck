@@ -16,6 +16,7 @@ use OCA\CareCheck\Db\Client;
 use OCA\CareCheck\Db\ClientMapper;
 use OCA\CareCheck\Db\PlanVersionMapper;
 use OCP\IDBConnection;
+use OCP\L10N\IFactory;
 
 /**
  * Tour templates → daily instances. Generation is idempotent
@@ -40,7 +41,13 @@ class TourService
 		private ?CryptoService $crypto = null,
 		private ?AbsenceService $absences = null,
 		private ?ClientMapper $clients = null,
+		private ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 	/** Materialize instances for published templates for [today, today+horizon). */
@@ -463,7 +470,7 @@ class TourService
 	public function createPracticeTour(string $actor, string $executorRef): array
 	{
 		if ($this->clients === null || $this->crypto === null) {
-			throw new ApiException('SERVER_ERROR', 'Practice tours unavailable.', [], 500);
+			throw new ApiException('SERVER_ERROR', $this->t('Practice tours unavailable.'), [], 500);
 		}
 		$this->db->beginTransaction();
 		try {

@@ -685,7 +685,19 @@
 		"You do not have the rights for this action.": "Non hai i permessi per questa azione.",
 		"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.": "Ha selezionato %1$d persone ma rimangono solo %2$d posti. Verranno assegnati solo i posti liberi.",
 		"Your license expires within 30 days. Contact your vendor to renew.": "La Sua licenza scade entro 30 giorni. Contatti il fornitore per rinnovare.",
-		"Zentrale": "Sede centrale"
+		"Zentrale": "Sede centrale",
+		"Too many requests.": "Troppe richieste.",
+		"Practice tours unavailable.": "Giri di prova non disponibili.",
+		"No station entitlement — upgrade your license.": "Nessun diritto di stazione — aggiorni la licenza.",
+		"Station limit reached — contact your vendor.": "Limite di stazioni raggiunto — contatti il fornitore.",
+		"Seat limit reached — contact your Zentrale.": "Limite di posti raggiunto — contatti la Sua Zentrale.",
+		"License update in progress.": "Aggiornamento della licenza in corso.",
+		"A CareCheck mobile license is required for the companion app.": "È richiesta una licenza mobile CareCheck per l'app companion.",
+		"AI summarization is not configured on this instance.": "Il riepilogo AI non è configurato su questa istanza.",
+		"No notes in the selected period.": "Nessuna nota nel periodo selezionato.",
+		"The AI backend returned no summary.": "Il backend AI non ha restituito alcun riepilogo.",
+		"The privacy register app is not enabled.": "L'applicazione del registro privacy non è abilitata.",
+		"The privacy register app rejected the proposal.": "L'applicazione del registro privacy ha rifiutato la proposta."
 	},
 	"pluralForm": "nplurals=2; plural=(n != 1);"
 }

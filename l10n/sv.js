@@ -656,7 +656,19 @@ OC.L10N.register(
 	"You do not have the rights for this action." : "Du har inte behörighet för den här åtgärden.",
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Du valde %1$d personer men endast %2$d platser återstår. Endast lediga platser tilldelas.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Din licens går ut inom 30 dagar. Kontakta din leverantör för att förnya.",
-	"Zentrale" : "Huvudkontor"
+	"Zentrale" : "Huvudkontor",
+	"Too many requests." : "För många förfrågningar.",
+	"Practice tours unavailable." : "Övningsronder är inte tillgängliga.",
+	"No station entitlement — upgrade your license." : "Ingen stationsbehörighet — uppgradera din licens.",
+	"Station limit reached — contact your vendor." : "Stationsgränsen är nådd — kontakta din leverantör.",
+	"Seat limit reached — contact your Zentrale." : "Platsgränsen är nådd — kontakta er Zentrale.",
+	"License update in progress." : "Licensuppdatering pågår.",
+	"A CareCheck mobile license is required for the companion app." : "En mobil CareCheck-licens krävs för kompanjonappen.",
+	"AI summarization is not configured on this instance." : "AI-sammanfattning är inte konfigurerad på den här instansen.",
+	"No notes in the selected period." : "Inga anteckningar i den valda perioden.",
+	"The AI backend returned no summary." : "AI-backend returnerade ingen sammanfattning.",
+	"The privacy register app is not enabled." : "Registerappen är inte aktiverad.",
+	"The privacy register app rejected the proposal." : "Registerappen avvisade förslaget."
 	},
 	"nplurals=2; plural=(n != 1);"
 );

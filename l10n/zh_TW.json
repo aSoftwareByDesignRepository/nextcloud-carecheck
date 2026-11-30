@@ -675,7 +675,19 @@
 		"You do not have the rights for this action.": "您沒有此操作的授權。",
 		"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.": "您選擇了 %1$d 人，但僅剩 %2$d 個席位。只會指派空閒席位。",
 		"Your license expires within 30 days. Contact your vendor to renew.": "您的授權將在 30 天內到期。請聯絡供應商續訂。",
-		"Zentrale": "總部"
+		"Zentrale": "總部",
+		"Too many requests.": "請求過多。",
+		"Practice tours unavailable.": "練習巡訪不可用。",
+		"No station entitlement — upgrade your license.": "無站點使用權限——請升級您的授權。",
+		"Station limit reached — contact your vendor.": "已達站點上限——請聯絡供應商。",
+		"Seat limit reached — contact your Zentrale.": "已達席位上限——請聯絡您的總部。",
+		"License update in progress.": "授權更新進行中。",
+		"A CareCheck mobile license is required for the companion app.": "配套應用程式需要 CareCheck 行動版授權。",
+		"AI summarization is not configured on this instance.": "此執行個體未設定 AI 摘要。",
+		"No notes in the selected period.": "所選期間沒有備註。",
+		"The AI backend returned no summary.": "AI 後端未回傳摘要。",
+		"The privacy register app is not enabled.": "隱私登記應用未啟用。",
+		"The privacy register app rejected the proposal.": "隱私登記應用拒絕了該提議。"
 	},
 	"pluralForm": "nplurals=1; plural=0;"
 }

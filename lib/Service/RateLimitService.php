@@ -9,6 +9,7 @@ use OCA\CareCheck\Db\RateBucket;
 use OCA\CareCheck\Db\RateBucketMapper;
 use OCA\CareCheck\Exception\ApiException;
 use OCP\IDBConnection;
+use OCP\L10N\IFactory;
 
 /**
  * DB-backed fixed-window rate limiter. Buckets survive across PHP workers
@@ -22,7 +23,13 @@ class RateLimitService
 	public function __construct(
 		private IDBConnection $db,
 		private RateBucketMapper $buckets,
+		private ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 	/**
@@ -76,7 +83,7 @@ class RateLimitService
 			throw $e;
 		}
 		if ($count > $max) {
-			throw new ApiException(Constants::ERR_RATE_LIMITED, 'Too many requests.', [], 429);
+			throw new ApiException(Constants::ERR_RATE_LIMITED, $this->t('Too many requests.'), [], 429);
 		}
 	}
 }

@@ -124,7 +124,7 @@ $settingsNav = static function () use ($l): string {
 				<h2 class="cck-duty__title"><?php p($l->t('On duty (DutyCheck)')); ?></h2>
 				<ul data-cck-duty-list class="cck-duty__list"></ul>
 				<?php if ($dutyRosterUrl !== ''): ?>
-				<a class="cck-duty__link" href="<?php p($dutyRosterUrl); ?>" target="_blank" rel="noopener"><?php p($l->t('Open DutyCheck roster')); ?></a>
+				<a class="cck-duty__link" href="<?php p($dutyRosterUrl); ?>" target="_blank" rel="noopener"><?php p($l->t('Open DutyCheck roster')); ?><span class="cck-sr-only"><?php p($l->t('(opens in a new tab)')); ?></span></a>
 				<?php endif; ?>
 			</section>
 			<div data-cck-board class="cck-board cck-card-grid"></div>
@@ -168,7 +168,7 @@ $settingsNav = static function () use ($l): string {
 				<span class="cck-list-head__count" data-cck-clients-count aria-live="polite"></span>
 			</div>
 			<div class="cck-table-wrap" tabindex="0" role="region" aria-label="<?php p($l->t('Client table — scroll horizontally for more columns')); ?>">
-				<table class="cck-table cck-table--cards" data-cck-clients><thead><tr>
+				<table class="cck-table cck-table--cards" data-cck-clients><!-- tablecards:ok — tbody rows are JS-rendered by js/carecheck-main.js, which stamps data-cell on every td --><thead><tr>
 					<th><?php p($l->t('Name')); ?></th><th><?php p($l->t('Street')); ?></th><th><?php p($l->t('Qualification')); ?></th><th><?php p($l->t('Actions')); ?></th>
 				</tr></thead><tbody><tr><td colspan="4" class="cck-empty"><?php p($l->t('Loading…')); ?></td></tr></tbody></table>
 			</div>
@@ -230,7 +230,7 @@ $settingsNav = static function () use ($l): string {
 					<legend><?php p($l->t('CRM company')); ?></legend>
 					<p class="cck-hint" data-cck-crm-state role="status"></p>
 					<div class="cck-form">
-						<a class="cck-link" data-cck-crm-open href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+						<a class="cck-link" data-cck-crm-open href="#" target="_blank" rel="noopener noreferrer" hidden><span class="cck-sr-only"><?php p($l->t('(opens in a new tab)')); ?></span></a>
 						<button type="button" class="cck-btn cck-btn--secondary" data-cck-crm-unlink hidden><?php p($l->t('Remove link')); ?></button>
 					</div>
 					<div class="cck-form" data-cck-crm-pick hidden>
@@ -318,7 +318,7 @@ $settingsNav = static function () use ($l): string {
 				<span class="cck-list-head__count" data-cck-tours-count aria-live="polite"></span>
 			</div>
 			<div class="cck-table-wrap" tabindex="0" role="region" aria-label="<?php p($l->t('Tour template table — scroll horizontally for more columns')); ?>">
-				<table class="cck-table cck-table--cards" data-cck-templates><thead><tr>
+				<table class="cck-table cck-table--cards" data-cck-templates><!-- tablecards:ok — tbody rows are JS-rendered by js/carecheck-main.js, which stamps data-cell on every td --><thead><tr>
 					<th><?php p($l->t('Name')); ?></th><th><?php p($l->t('Weekdays')); ?></th><th><?php p($l->t('Status')); ?></th><th><?php p($l->t('Actions')); ?></th>
 				</tr></thead><tbody><tr><td colspan="4" class="cck-empty"><?php p($l->t('Loading…')); ?></td></tr></tbody></table>
 			</div>
@@ -386,7 +386,7 @@ $settingsNav = static function () use ($l): string {
 				<span class="cck-list-head__count" data-cck-members-count aria-live="polite"></span>
 			</div>
 			<div class="cck-table-wrap" tabindex="0" role="region" aria-label="<?php p($l->t('Member table — scroll horizontally for more columns')); ?>">
-				<table class="cck-table cck-table--cards" data-cck-members><thead><tr>
+				<table class="cck-table cck-table--cards" data-cck-members><!-- tablecards:ok — tbody rows are JS-rendered by js/carecheck-main.js, which stamps data-cell on every td --><thead><tr>
 					<th><?php p($l->t('Name')); ?></th><th><?php p($l->t('Qualification')); ?></th><th><?php p($l->t('Team')); ?></th><th><?php p($l->t('Actions')); ?></th>
 				</tr></thead><tbody><tr><td colspan="4" class="cck-empty"><?php p($l->t('Loading…')); ?></td></tr></tbody></table>
 			</div>
@@ -471,7 +471,7 @@ $settingsNav = static function () use ($l): string {
 				<span class="cck-list-head__count" data-cck-catalog-count aria-live="polite"></span>
 			</div>
 			<div class="cck-table-wrap" tabindex="0" role="region" aria-label="<?php p($l->t('Task catalog table — scroll horizontally for more columns')); ?>">
-				<table class="cck-table cck-table--cards" data-cck-catalog><thead><tr>
+				<table class="cck-table cck-table--cards" data-cck-catalog><!-- tablecards:ok — tbody rows are JS-rendered by js/carecheck-main.js, which stamps data-cell on every td --><thead><tr>
 					<th><?php p($l->t('Code')); ?></th><th><?php p($l->t('Label')); ?></th><th><?php p($l->t('Qualification')); ?></th><th><?php p($l->t('Actions')); ?></th>
 				</tr></thead><tbody><tr><td colspan="4" class="cck-empty"><?php p($l->t('Loading…')); ?></td></tr></tbody></table>
 			</div>
@@ -554,7 +554,7 @@ $settingsNav = static function () use ($l): string {
 					<li><?php p($l->t('Break-glass cover access with reason — fully audited.')); ?></li>
 				</ul>
 				<?php if (MobileAppLinks::PLAY_LISTED): ?>
-					<p><a class="cck-btn cck-btn--primary" href="<?php p(MobileAppLinks::PLAY_STORE_URL); ?>" target="_blank" rel="noopener noreferrer"><?php p($l->t('Get it on Google Play')); ?></a></p>
+					<p><a class="cck-btn cck-btn--primary" href="<?php p(MobileAppLinks::PLAY_STORE_URL); ?>" target="_blank" rel="noopener noreferrer"><?php p($l->t('Get it on Google Play')); ?><span class="cck-sr-only"><?php p($l->t('(opens in a new tab)')); ?></span></a></p>
 				<?php else: ?>
 					<p class="cck-hint"><?php p($l->t('Not yet on Google Play — the app is distributed as a signed build by your provider.')); ?></p>
 				<?php endif; ?>
@@ -563,8 +563,8 @@ $settingsNav = static function () use ($l): string {
 				<p><a class="cck-btn cck-btn--secondary" href="#/members"><?php p($l->t('Open Members')); ?></a></p>
 				<?php if ($mobile->productPageUrl($lang) !== ''): ?>
 				<p class="cck-getapp__links">
-					<a href="<?php p($mobile->productPageUrl($lang)); ?>" target="_blank" rel="noopener noreferrer"><?php p($l->t('Product page')); ?></a>
-					· <a href="<?php p($mobile->privacyPageUrl($lang)); ?>" target="_blank" rel="noopener noreferrer"><?php p($l->t('Privacy notes (mobile)')); ?></a>
+					<a href="<?php p($mobile->productPageUrl($lang)); ?>" target="_blank" rel="noopener noreferrer"><?php p($l->t('Product page')); ?><span class="cck-sr-only"><?php p($l->t('(opens in a new tab)')); ?></span></a>
+					· <a href="<?php p($mobile->privacyPageUrl($lang)); ?>" target="_blank" rel="noopener noreferrer"><?php p($l->t('Privacy notes (mobile)')); ?><span class="cck-sr-only"><?php p($l->t('(opens in a new tab)')); ?></span></a>
 				</p>
 				<?php endif; ?>
 			</section>

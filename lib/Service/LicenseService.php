@@ -13,6 +13,7 @@ use OCA\CareCheck\License\Cck2Codec;
 use OCA\CareCheck\License\LicenseFingerprint;
 use OCA\CareCheck\Support\LockGuard;
 use OCP\AppFramework\Utility\ITimeFactory;
+use OCP\L10N\IFactory;
 use OCP\Lock\ILockingProvider;
 use OCP\Lock\LockedException;
 use Psr\Log\LoggerInterface;
@@ -33,7 +34,13 @@ class LicenseService
 		private readonly LoggerInterface $logger,
 		private readonly InstanceId $instanceId,
 		private readonly ILockingProvider $locking,
+		private readonly ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 	public function getLastApplyErrorCode(): string
@@ -90,7 +97,7 @@ class LicenseService
 				$this->logger->info('CCK2 license cleared');
 			});
 		} catch (LockedException) {
-			throw new ApiException('LICENSE_BUSY', 'License update in progress.', [], 409);
+			throw new ApiException('LICENSE_BUSY', $this->t('License update in progress.'), [], 409);
 		}
 	}
 
@@ -218,7 +225,7 @@ class LicenseService
 	public function requireMobileLicense(): void
 	{
 		if (!$this->isMobilePlanActive()) {
-			throw new ApiException('LICENSE_REQUIRED', 'A CareCheck mobile license is required for the companion app.', [], 402);
+			throw new ApiException('LICENSE_REQUIRED', $this->t('A CareCheck mobile license is required for the companion app.'), [], 402);
 		}
 	}
 }

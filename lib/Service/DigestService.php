@@ -8,6 +8,7 @@ use OCA\CareCheck\Exception\ApiException;
 use OCP\DB\QueryBuilder\IQueryBuilder;
 use OCP\IDBConnection;
 use OCP\IUserSession;
+use OCP\L10N\IFactory;
 use OCP\TaskProcessing\IManager as ITaskManager;
 use OCP\TaskProcessing\Task;
 use OCP\TaskProcessing\TaskTypes\TextToTextSummary;
@@ -31,7 +32,13 @@ class DigestService
 		private JournalService $journal,
 		private ITaskManager $tasks,
 		private IUserSession $session,
+		private ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 	public function available(): bool
@@ -55,7 +62,7 @@ class DigestService
 			throw ApiException::validation('Validation failed.', ['days' => 'invalid']);
 		}
 		if (!$this->available()) {
-			throw new ApiException('UNAVAILABLE', 'AI summarization is not configured on this instance.', [], 503);
+			throw new ApiException('UNAVAILABLE', $this->t('AI summarization is not configured on this instance.'), [], 503);
 		}
 		// Gather decrypted visit notes in the window (scope-checked above).
 		$since = (new \DateTime('-' . $days . ' days'))->format('Y-m-d H:i:s');
@@ -77,7 +84,7 @@ class DigestService
 			}
 		}
 		if ($notes === []) {
-			throw new ApiException('UNAVAILABLE', 'No notes in the selected period.', [], 422);
+			throw new ApiException('UNAVAILABLE', $this->t('No notes in the selected period.'), [], 422);
 		}
 		$task = new Task(
 			TextToTextSummary::ID,
@@ -91,7 +98,7 @@ class DigestService
 		$rawOut = is_array($out) ? ($out['output'] ?? '') : '';
 		$text = is_string($rawOut) ? trim($rawOut) : '';
 		if ($text === '') {
-			throw new ApiException('UNAVAILABLE', 'The AI backend returned no summary.', [], 503);
+			throw new ApiException('UNAVAILABLE', $this->t('The AI backend returned no summary.'), [], 503);
 		}
 		$this->journal->append($clientId, 'digest', $actorRef, [
 			'days' => $days,

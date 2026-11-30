@@ -656,7 +656,19 @@ OC.L10N.register(
 	"You do not have the rights for this action." : "Vous n’avez pas les droits pour cette action.",
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Vous avez sélectionné %1$d personnes mais seulement %2$d places restent. Seules les places libres seront attribuées.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Votre licence expire dans les 30 jours. Contactez votre fournisseur pour renouveler.",
-	"Zentrale" : "Siège"
+	"Zentrale" : "Siège",
+	"Too many requests." : "Trop de requêtes.",
+	"Practice tours unavailable." : "Tournées d'essai indisponibles.",
+	"No station entitlement — upgrade your license." : "Aucun droit de station — mettez à niveau votre licence.",
+	"Station limit reached — contact your vendor." : "Limite de stations atteinte — contactez votre fournisseur.",
+	"Seat limit reached — contact your Zentrale." : "Limite de places atteinte — contactez votre Zentrale.",
+	"License update in progress." : "Mise à jour de la licence en cours.",
+	"A CareCheck mobile license is required for the companion app." : "Une licence mobile CareCheck est requise pour l'application compagnon.",
+	"AI summarization is not configured on this instance." : "Le résumé par IA n'est pas configuré sur cette instance.",
+	"No notes in the selected period." : "Aucune note sur la période sélectionnée.",
+	"The AI backend returned no summary." : "Le backend IA n'a renvoyé aucun résumé.",
+	"The privacy register app is not enabled." : "L'application du registre de confidentialité n'est pas activée.",
+	"The privacy register app rejected the proposal." : "L'application du registre de confidentialité a rejeté la proposition."
 	},
 	"nplurals=2; plural=(n > 1);"
 );

@@ -680,7 +680,7 @@
 			return '<tr><td data-cell="' + esc(tr('Name')) + '"><a href="#/client/' + c.id + '">' + esc(c.name) + '</a></td>' +
 				'<td data-cell="' + esc(tr('Street')) + '">' + esc(c.street) + '</td>' +
 				'<td data-cell="' + esc(tr('Qualification')) + '">' + qualLabel(c.requiresQual) + '</td>' +
-				'<td><button type="button" class="cck-btn cck-btn--danger cck-btn--sm" data-cck-archive="' + c.id + '">' + esc(tr('Archive')) + '</button></td></tr>';
+				'<td data-cell="' + esc(tr('Actions')) + '"><button type="button" class="cck-btn cck-btn--danger cck-btn--sm" data-cck-archive="' + c.id + '">' + esc(tr('Archive')) + '</button></td></tr>';
 		}).join('') || '<tr><td colspan="4" class="cck-empty">' + esc(clientsCache.length ? tr('No clients match the filter.') : tr('No clients yet — add the first one below.')) + '</td></tr>';
 		tb.querySelectorAll('[data-cck-archive]').forEach(function (b) {
 			b.onclick = function () {
@@ -779,7 +779,7 @@
 		}
 		var hasLink = !!(crm.id && crm.name);
 		open.hidden = !(hasLink && crm.deepLink);
-		open.textContent = crm.name || '';
+		open.innerHTML = esc(crm.name || '') + '<span class="cck-sr-only">' + esc(tr('(opens in a new tab)')) + '</span>';
 		open.setAttribute('href', crm.deepLink || '#');
 		unlink.hidden = !(crm.canEdit && crm.id);
 		pick.hidden = !(crm.canEdit && crm.available && !crm.id);
@@ -1021,7 +1021,7 @@
 			grid.innerHTML = photos.map(function (p) {
 				return '<figure class="cck-photo"><a href="' + esc(OC.generateUrl('/apps/carecheck/api/clients/' + clientId + '/photos/' + p.id)) +
 					'" target="_blank" rel="noopener" aria-label="' + esc(tr('Open photo')) + '"><img loading="lazy" alt="' + esc(tr('Client photo')) + ' ' + esc(String(p.id)) +
-					'" src="' + esc(OC.generateUrl('/apps/carecheck/api/clients/' + clientId + '/photos/' + p.id)) + '"></a>' +
+					'" src="' + esc(OC.generateUrl('/apps/carecheck/api/clients/' + clientId + '/photos/' + p.id)) + '"><span class="cck-sr-only">' + esc(tr('(opens in a new tab)')) + '</span></a>' +
 					'<figcaption>' + esc(fmtTs(p.createdAt)) + ' · ' + esc(p.byLabel || p.by || '') +
 					' <button type="button" class="cck-btn cck-btn--ghost cck-btn--sm" data-cck-photo-del="' + p.id + '">' + esc(tr('Delete')) + '</button></figcaption></figure>';
 			}).join('') || '<p class="cck-empty">' + esc(tr('No photos yet.')) + '</p>';
@@ -1087,7 +1087,7 @@
 			return '<tr><td data-cell="' + esc(tr('Name')) + '"><strong>' + esc(t.name) + '</strong></td>' +
 				'<td data-cell="' + esc(tr('Weekdays')) + '">' + weekdayChips(t.weekdaySet) + '</td>' +
 				'<td data-cell="' + esc(tr('Status')) + '">' + statusBadge + '</td>' +
-				'<td><button type="button" class="cck-btn cck-btn--secondary cck-btn--sm" data-cck-tpl-edit="' + t.id + '">' + esc(tr('Edit')) + '</button> ' +
+				'<td data-cell="' + esc(tr('Actions')) + '"><button type="button" class="cck-btn cck-btn--secondary cck-btn--sm" data-cck-tpl-edit="' + t.id + '">' + esc(tr('Edit')) + '</button> ' +
 				'<button type="button" class="cck-btn cck-btn--danger cck-btn--sm" data-cck-tpl-del="' + t.id + '">' + esc(tr('Delete')) + '</button></td></tr>';
 		}).join('') || '<tr><td colspan="4" class="cck-empty">' + esc(templatesCache.length ? tr('No templates match the filter.') : tr('No tour templates yet — create the first one below.')) + '</td></tr>';
 		tb.querySelectorAll('[data-cck-tpl-edit]').forEach(function (b) {
@@ -1358,7 +1358,7 @@
 			return '<tr>' + nameCell +
 				'<td data-cell="' + esc(tr('Qualification')) + '">' + qualLabel(m.qualification) + '</td>' +
 				'<td data-cell="' + esc(tr('Team')) + '"><select class="cck-team-sel" data-cck-member-team="' + m.id + '" aria-label="' + esc(tr('Team')) + '">' + teamOptions(m.teamId) + '</select></td>' +
-				'<td class="cck-row-actions">' + actions + '</td></tr>';
+				'<td class="cck-row-actions" data-cell="' + esc(tr('Actions')) + '">' + actions + '</td></tr>';
 		}).join('') || '<tr><td colspan="4" class="cck-empty">' + esc(membersCache.length ? tr('No members match the filter.') : tr('No members yet — add the first one below.')) + '</td></tr>';
 		tb.querySelectorAll('[data-cck-member-team]').forEach(function (sel) {
 			bindTeamSelect(sel, 'members', parseInt(sel.dataset.cckMemberTeam, 10));
@@ -1567,7 +1567,7 @@
 			return '<tr><td data-cell="' + esc(tr('Code')) + '"><code>' + esc(t.code) + '</code></td>' +
 				'<td data-cell="' + esc(tr('Label')) + '">' + esc(t.icon ? t.icon + ' ' : '') + esc(t.label) + '</td>' +
 				'<td data-cell="' + esc(tr('Qualification')) + '">' + qualLabel(t.requiresQual) + '</td>' +
-				'<td><button type="button" class="cck-btn cck-btn--secondary cck-btn--sm" data-cck-cat-edit="' + t.id + '">' + esc(tr('Edit')) + '</button></td></tr>';
+				'<td data-cell="' + esc(tr('Actions')) + '"><button type="button" class="cck-btn cck-btn--secondary cck-btn--sm" data-cck-cat-edit="' + t.id + '">' + esc(tr('Edit')) + '</button></td></tr>';
 		}).join('') || '<tr><td colspan="4" class="cck-empty">' + esc(catalogCache.length ? tr('No tasks match the filter.') : tr('No catalog tasks yet — add the first one below.')) + '</td></tr>';
 		tb.querySelectorAll('[data-cck-cat-edit]').forEach(function (b) {
 			b.onclick = function () { editCatalogTask(parseInt(b.dataset.cckCatEdit, 10)); };

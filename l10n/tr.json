@@ -675,7 +675,19 @@
 		"You do not have the rights for this action.": "Bu işlem için yetkiniz yok.",
 		"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.": "%1$d kişi seçtiniz ancak yalnızca %2$d lisans hakkı kaldı. Yalnızca boş lisans hakları atanır.",
 		"Your license expires within 30 days. Contact your vendor to renew.": "Lisansınız 30 gün içinde sona eriyor. Yenilemek için tedarikçinize başvurun.",
-		"Zentrale": "Merkez"
+		"Zentrale": "Merkez",
+		"Too many requests.": "Çok fazla istek.",
+		"Practice tours unavailable.": "Deneme turları kullanılamıyor.",
+		"No station entitlement — upgrade your license.": "İstasyon hakkı yok — lisansınızı yükseltin.",
+		"Station limit reached — contact your vendor.": "İstasyon sınırına ulaşıldı — tedarikçinize başvurun.",
+		"Seat limit reached — contact your Zentrale.": "Yer sınırına ulaşıldı — Merkezinize başvurun.",
+		"License update in progress.": "Lisans güncellemesi sürüyor.",
+		"A CareCheck mobile license is required for the companion app.": "Yardımcı uygulama için mobil CareCheck lisansı gerekli.",
+		"AI summarization is not configured on this instance.": "Yapay zekâ özeti bu kurulumda yapılandırılmadı.",
+		"No notes in the selected period.": "Seçilen dönemde not yok.",
+		"The AI backend returned no summary.": "Yapay zekâ arka ucu özet döndürmedi.",
+		"The privacy register app is not enabled.": "Gizlilik envanteri uygulaması etkin değil.",
+		"The privacy register app rejected the proposal.": "Gizlilik envanteri uygulaması öneriyi reddetti."
 	},
 	"pluralForm": "nplurals=1; plural=0;"
 }

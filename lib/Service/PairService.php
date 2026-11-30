@@ -13,6 +13,7 @@ use OCA\CareCheck\Exception\ApiException;
 use OCP\IDBConnection;
 use OCP\IRequest;
 use OCP\IGroupManager;
+use OCP\L10N\IFactory;
 use OCP\Lock\ILockingProvider;
 
 /**
@@ -42,7 +43,13 @@ class PairService
 		private IRequest $request,
 		private IGroupManager $groups,
 		private ILockingProvider $locking,
+		private ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 	/** Issue a fresh pairing code for a member. Zentrale-side. */
@@ -159,7 +166,7 @@ class PairService
 		$this->aclCheckStaff($actorRef);
 		$this->rateLimit->hit('pair_station', $actorRef, 10, 600);
 		if (!$this->license->isStationPlanActive()) {
-			throw new ApiException('NO_STATION_SEAT', 'No station entitlement — upgrade your license.', [], 402);
+			throw new ApiException('NO_STATION_SEAT', $this->t('No station entitlement — upgrade your license.'), [], 402);
 		}
 		$token = bin2hex(random_bytes(32));
 		$p = new Pair();
@@ -172,7 +179,7 @@ class PairService
 		$p->setCreatedAt(new \DateTime());
 		$p = \OCA\CareCheck\Support\LockGuard::run($this->locking, 'cck-seat-station', function () use ($p) {
 			if ($this->stationSeatsUsed() >= $this->license->getStationLimit()) {
-				throw new ApiException('NO_SEAT', 'Station limit reached — contact your vendor.', [], 402);
+				throw new ApiException('NO_SEAT', $this->t('Station limit reached — contact your vendor.'), [], 402);
 			}
 			return $this->pairs->insert($p);
 		});
@@ -219,7 +226,7 @@ class PairService
 	{
 		$this->license->requireMobileLicense();
 		if ($this->seatsUsed() >= $this->license->getMobileSeatLimit()) {
-			throw new ApiException('NO_SEAT', 'Seat limit reached — contact your Zentrale.', [], 402);
+			throw new ApiException('NO_SEAT', $this->t('Seat limit reached — contact your Zentrale.'), [], 402);
 		}
 	}
 

@@ -10,6 +10,7 @@ use OCA\CareCheck\Db\ClientMapper;
 use OCA\CareCheck\Db\TtStopMapper;
 use OCA\CareCheck\Exception\ApiException;
 use OCP\IDBConnection;
+use OCP\L10N\IFactory;
 
 class ClientService
 {
@@ -19,7 +20,13 @@ class ClientService
 		private CryptoService $crypto,
 		private AclService $acl,
 		private ?TtStopMapper $ttStops = null,
+		private ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 /**
@@ -210,7 +217,7 @@ class ClientService
 			->andWhere($qb->expr()->eq('action', $qb->createNamedParameter('search')))
 			->andWhere($qb->expr()->gte('ts', $qb->createNamedParameter((new \DateTime())->modify('-60 seconds'), 'datetime')));
 		if ((int)$qb->executeQuery()->fetchOne() >= $ratePerMin) {
-			throw new ApiException(Constants::ERR_RATE_LIMITED, 'Too many requests.', [], 429);
+			throw new ApiException(Constants::ERR_RATE_LIMITED, $this->t('Too many requests.'), [], 429);
 		}
 		$this->acl->audit($actorRef, 'search', null, 'q_len:' . mb_strlen($query));
 

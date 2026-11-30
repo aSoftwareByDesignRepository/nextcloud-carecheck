@@ -695,6 +695,18 @@
 		"You do not have the rights for this action.": "У вас нет прав для этого действия.",
 		"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.": "Вы выбрали %1$d человек, но осталось только %2$d мест. Будут назначены только свободные места.",
 		"Your license expires within 30 days. Contact your vendor to renew.": "Срок действия вашей лицензии истекает в течение 30 дней. Обратитесь к поставщику для продления.",
-		"Zentrale": "Центральный офис"
+		"Zentrale": "Центральный офис",
+		"Too many requests.": "Слишком много запросов.",
+		"Practice tours unavailable.": "Тренировочные маршруты недоступны.",
+		"No station entitlement — upgrade your license.": "Нет права на станцию — обновите лицензию.",
+		"Station limit reached — contact your vendor.": "Достигнут лимит станций — обратитесь к поставщику.",
+		"Seat limit reached — contact your Zentrale.": "Достигнут лимит мест — обратитесь в центральный офис.",
+		"License update in progress.": "Выполняется обновление лицензии.",
+		"A CareCheck mobile license is required for the companion app.": "Для приложения-компаньона требуется мобильная лицензия CareCheck.",
+		"AI summarization is not configured on this instance.": "Сводка ИИ не настроена на этом инстансе.",
+		"No notes in the selected period.": "Нет заметок за выбранный период.",
+		"The AI backend returned no summary.": "Бэкенд ИИ не вернул сводку.",
+		"The privacy register app is not enabled.": "Приложение реестра конфиденциальности не включено.",
+		"The privacy register app rejected the proposal.": "Приложение реестра конфиденциальности отклонило предложение."
 	}
 }

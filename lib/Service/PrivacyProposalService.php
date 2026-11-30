@@ -7,6 +7,7 @@ namespace OCA\CareCheck\Service;
 use OCA\CareCheck\Constants;
 use OCP\App\IAppManager;
 use OCP\IAppConfig;
+use OCP\L10N\IFactory;
 use Psr\Log\LoggerInterface;
 
 /**
@@ -28,7 +29,13 @@ final class PrivacyProposalService
 		private IAppConfig $appConfig,
 		private SettingsService $settings,
 		private LoggerInterface $logger,
+		private ?IFactory $l10nFactory = null,
 	) {
+	}
+
+	private function t(string $msgid): string
+	{
+		return ($this->l10nFactory ?? \OCP\Server::get(IFactory::class))->get('carecheck')->t($msgid);
 	}
 
 	public function available(): bool
@@ -53,7 +60,7 @@ final class PrivacyProposalService
 			return ['ok' => true, 'already' => true, 'activityId' => $existing];
 		}
 		if (!$this->available()) {
-			return ['ok' => false, 'code' => 'sibling_unavailable', 'message' => 'The privacy register app is not enabled.'];
+			return ['ok' => false, 'code' => 'sibling_unavailable', 'message' => $this->t('The privacy register app is not enabled.')];
 		}
 		$retentionYears = max(1, (int)$this->settings->get('retention_years'));
 		$proposal = [
@@ -78,7 +85,7 @@ final class PrivacyProposalService
 			$activity = $service->proposeActivity($proposal, $bareUid);
 		} catch (\Throwable $e) {
 			$this->logger->warning('privacycheck VVT proposal failed', ['exception' => $e]);
-			return ['ok' => false, 'code' => 'sibling_error', 'message' => 'The privacy register app rejected the proposal.'];
+			return ['ok' => false, 'code' => 'sibling_error', 'message' => $this->t('The privacy register app rejected the proposal.')];
 		}
 		$id = $activity->getId();
 		$this->appConfig->setValueInt(Constants::APP_ID, self::STORE_KEY, $id);

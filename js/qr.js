@@ -467,7 +467,7 @@ var qrcode = function() {
 
       var qrHtml = '';
 
-      qrHtml += '<table style="';
+      qrHtml += '<table class="cck-table--matrix" style="'; // tablecards:ok — QR bitmap matrix, td cells are graphic pixels not data cells
       qrHtml += ' border-width: 0px; border-style: none;';
       qrHtml += ' border-collapse: collapse;';
       qrHtml += ' padding: 0px; margin: ' + margin + 'px;';

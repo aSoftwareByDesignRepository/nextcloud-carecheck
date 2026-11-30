@@ -656,7 +656,19 @@ OC.L10N.register(
 	"You do not have the rights for this action." : "您没有此操作的权限。",
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "您选择了 %1$d 人，但仅剩 %2$d 个席位。只会指派空闲席位。",
 	"Your license expires within 30 days. Contact your vendor to renew." : "您的许可证将在 30 天内到期。请联系供应商续订。",
-	"Zentrale" : "总部"
+	"Zentrale" : "总部",
+	"Too many requests." : "请求过多。",
+	"Practice tours unavailable." : "练习巡访不可用。",
+	"No station entitlement — upgrade your license." : "无站点使用权限——请升级您的许可证。",
+	"Station limit reached — contact your vendor." : "已达站点上限——请联系供应商。",
+	"Seat limit reached — contact your Zentrale." : "已达席位上限——请联系您的总部。",
+	"License update in progress." : "许可证更新进行中。",
+	"A CareCheck mobile license is required for the companion app." : "配套应用需要 CareCheck 移动端许可证。",
+	"AI summarization is not configured on this instance." : "此实例未配置 AI 摘要。",
+	"No notes in the selected period." : "所选期间没有备注。",
+	"The AI backend returned no summary." : "AI 后端未返回摘要。",
+	"The privacy register app is not enabled." : "隐私登记应用未启用。",
+	"The privacy register app rejected the proposal." : "隐私登记应用拒绝了该提议。"
 	},
 	"nplurals=1; plural=0;"
 );
