@@ -25,9 +25,10 @@ final class MobileAppLinks
 	public const PRIVACY_PAGE_PATH = '/en/privacy-carecheck-mobile.html';
 	public const PRIVACY_PAGE_PATH_DE = '/de/datenschutz-carecheck-mobile.html';
 
-	/** Companion exists but is not publicly listed on Google Play yet — the
-	 *  Get-the-App page must say so honestly instead of showing a dead badge. */
-	public const PLAY_LISTED = false;
+	/** Companion is publicly listed on Google Play — the Get-the-App page
+	 *  shows the live store badge. Flip back to false if the listing is ever
+	 *  pulled so the page degrades honestly instead of showing a dead badge. */
+	public const PLAY_LISTED = true;
 
 	public function playStoreUrl(): string
 	{
