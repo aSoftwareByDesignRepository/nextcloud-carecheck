@@ -673,6 +673,5 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Your license expires within 30 days. Contact your vendor to renew.",
 	"Zentrale" : "Head office"
-	},
-	"nplurals=2; plural=(n != 1);"
+	}
 );

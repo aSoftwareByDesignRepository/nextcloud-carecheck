@@ -21,7 +21,6 @@ foreach ($localeFiles as $lang) {
 	}
 	$cat = json_decode((string)file_get_contents($jsonPath), true, 512, JSON_THROW_ON_ERROR);
 	$translations = $cat['translations'] ?? [];
-	$pluralForm = $cat['pluralForm'] ?? null;
 
 	$lines = ["OC.L10N.register(\n", "\t\"carecheck\",\n", "\t{\n"];
 	foreach ($translations as $key => $val) {
@@ -31,14 +30,8 @@ foreach ($localeFiles as $lang) {
 	}
 	$last = array_pop($lines);
 	$lines[] = rtrim($last, ",\n") . "\n";
-	if ($pluralForm !== null && $pluralForm !== '') {
-		$lines[] = "\t},\n";
-		$lines[] = "\t" . json_encode($pluralForm) . "\n";
-		$lines[] = ");\n";
-	} else {
-		$lines[] = "\t}\n";
-		$lines[] = ");\n";
-	}
+	$lines[] = "\t}\n";
+	$lines[] = ");\n";
 	file_put_contents($jsPath, implode('', $lines));
 	echo "regenerated {$lang}.js\n";
 }

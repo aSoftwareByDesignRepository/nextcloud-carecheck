@@ -673,6 +673,5 @@ OC.L10N.register(
 	"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned." : "Sie haben %1$d Personen ausgewählt, aber nur %2$d Plätze sind frei. Nur freie Plätze werden zugewiesen.",
 	"Your license expires within 30 days. Contact your vendor to renew." : "Ihre Lizenz läuft innerhalb von 30 Tagen ab. Wenden Sie sich zur Verlängerung an Ihren Anbieter.",
 	"Zentrale" : "Zentrale"
-	},
-	"nplurals=2; plural=(n != 1);"
+	}
 );
