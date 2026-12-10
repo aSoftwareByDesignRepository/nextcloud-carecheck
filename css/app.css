@@ -629,7 +629,7 @@ dialog.cck-dialog[open] {
 }
 
 /* ---------- get the app ---------- */
-.cck-getapp__features { padding-inline-start: var(--cck-space-5); margin: 0 0 var(--cck-space-4); }
+.cck-getapp__features { padding-inline-start: var(--cck-space-5); margin: 0 0 var(--cck-space-4); list-style: disc; }
 .cck-getapp__features li { margin: var(--cck-space-2) 0; }
 .cck-getapp h3 { margin: var(--cck-space-4) 0 var(--cck-space-2); font-size: var(--cck-fs-lg); }
 .cck-getapp__links { font-size: var(--cck-fs-sm); }

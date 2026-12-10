@@ -21,6 +21,7 @@ use OCP\AppFramework\Bootstrap\IRegistrationContext;
 use OCP\Files\AppData\IAppDataFactory;
 use OCP\IDBConnection;
 use OCP\IConfig;
+use OCA\CareCheck\Repair\VerifyDeployedTree;
 
 class Application extends App implements IBootstrap
 {
@@ -33,6 +34,9 @@ class Application extends App implements IBootstrap
 
 	public function register(IRegistrationContext $context): void
 	{
+		$context->registerService(VerifyDeployedTree::class, function ($c): VerifyDeployedTree {
+			return new VerifyDeployedTree();
+		});
 		$context->registerService(CryptoService::class, function ($c): CryptoService {
 			return new CryptoService(
 				$c->get(IAppDataFactory::class)->get(self::APP_ID),

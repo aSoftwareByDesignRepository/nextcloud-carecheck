@@ -112,6 +112,7 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 	</background-jobs>
 	<repair-steps>
 		<pre-migration>
+			<step>OCA\CareCheck\Repair\VerifyDeployedTree</step>
 			<step>OCA\CareCheck\Repair\BackupBeforeUpdate</step>
 		</pre-migration>
 		<post-migration>
