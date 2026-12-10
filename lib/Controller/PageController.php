@@ -52,6 +52,8 @@ class PageController extends Controller
 		Util::addStyle(Application::APP_ID, 'common/view-components');
 		Util::addScript(Application::APP_ID, 'qr');
 		Util::addScript(Application::APP_ID, 'carecheck-main');
+		Util::addScript(Application::APP_ID, 'common/file-drop');
+		Util::addStyle(Application::APP_ID, 'common/file-drop');
 		Util::addScript(Application::APP_ID, 'common/license-page');
 		Util::addStyle(Application::APP_ID, 'common/license-page');
 		Util::addStyle(Application::APP_ID, 'common/tokens');

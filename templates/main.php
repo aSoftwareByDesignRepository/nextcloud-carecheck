@@ -270,8 +270,13 @@ $settingsNav = static function () use ($l): string {
 				<h2><?php p($l->t('Photos')); ?></h2>
 				<p class="cck-muted" data-cck-photo-hint hidden><?php p($l->t('Photo documentation requires the client\'s consent — enable it in the client record above.')); ?></p>
 				<div class="cck-form" data-cck-photo-controls hidden>
-					<label class="cck-field"><span class="cck-field__label"><?php p($l->t('Add photo')); ?></span>
-						<input type="file" name="photo" accept="image/jpeg,image/png,image/webp" data-cck-photo-file></label>
+					<div class="cck-field"><span class="cck-field__label" id="cck-photo-file-label"><?php p($l->t('Add photo')); ?></span>
+						<span class="cck-file-pick" data-file-drop data-file-drop-input="cck-photo-file">
+							<button type="button" class="cck-btn cck-btn--secondary" data-file-drop-trigger aria-labelledby="cck-photo-file-label"><?php p($l->t('Choose photo')); ?></button>
+							<span class="cck-file-pick__name" data-file-drop-name role="status" aria-live="polite"><?php p($l->t('No file chosen')); ?></span>
+						</span>
+						<input type="file" id="cck-photo-file" name="photo" accept="image/jpeg,image/png,image/webp" data-cck-photo-file class="cck-visually-hidden" tabindex="-1">
+					</div>
 				</div>
 				<div class="cck-photo-grid" data-cck-photos></div>
 			</section>
