@@ -83,6 +83,7 @@ class Application extends App implements IBootstrap
 				$c->get(CryptoService::class),
 				$c->get(\OCA\CareCheck\Service\JournalService::class),
 				$c->get(IAppDataFactory::class)->get(self::APP_ID),
+				$c->get(\Psr\Log\LoggerInterface::class),
 			);
 		});
 
@@ -95,7 +96,9 @@ class Application extends App implements IBootstrap
 				$c->get(\Psr\Log\LoggerInterface::class),
 			);
 		});
-		$context->registerService(\OCA\CareCheck\ConfigTransfer\TransferPendingStore::class, fn ($c) => new \OCA\CareCheck\ConfigTransfer\TransferPendingStore($c->get(IRootFolder::class), $c->get(IConfig::class), 'carecheck'));
+		$context->registerService(\OCA\CareCheck\ConfigTransfer\TransferPendingStore::class, fn ($c) => new \OCA\CareCheck\ConfigTransfer\TransferPendingStore($c->get(IRootFolder::class), $c->get(IConfig::class), 'carecheck',
+			$c->get(\Psr\Log\LoggerInterface::class),
+		));
 		$context->registerService(\OCA\CareCheck\ConfigTransfer\TransferReceiptStore::class, fn ($c) => new \OCA\CareCheck\ConfigTransfer\TransferReceiptStore($c->get(IConfig::class), 'carecheck'));
 		$context->registerService(\OCA\CareCheck\ConfigTransfer\TransferService::class, function ($c): \OCA\CareCheck\ConfigTransfer\TransferService {
 			return new \OCA\CareCheck\ConfigTransfer\TransferService(
