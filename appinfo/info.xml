@@ -20,7 +20,7 @@
 	<summary lang="tr">Belgeleyin bakım turlarınızı ve ziyaretlerinizi Nextcloud'unuzda; çevrimdışı ziyaret paketleri, kapsama panosu ve kurcalanmaya dayanıklı günlükle birlikte kullanın.</summary>
 	<summary lang="ru">Документируйте маршруты ухода и визиты в вашем Nextcloud с офлайн-пакетами визитов, доской покрытия и журналом с защитой от подделки.</summary>
 	<summary lang="zh-hans">在您的 Nextcloud 中记录护理巡访和探访，并通过离线探访包、覆盖看板和防篡改日志留存工作凭证</summary>
-	<summary lang="zh-hant">行動護理記錄：巡訪路線、訪視包、防竄改日誌、涵蓋看板</summary>
+	<summary lang="zh-hant">在您的 Nextcloud 中以離線訪視包、涵蓋總覽與防竄改日誌記錄照護巡訪與訪視</summary>
 	<description><![CDATA[
 # Document tours, visits and care work on your own server
 
@@ -93,34 +93,34 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - MySQL oder PostgreSQL
 	]]></description>
 	<description lang="zh-hant"><![CDATA[
-# CareCheck: 在您自己的伺服器上完成巡訪、探視與護理記錄
+# 在您自己的伺服器上記錄巡訪、訪視與照護工作
 
-到宅護理團隊在這裡管理一天的工作：可複用的路線範本產生真實的每日巡訪，涵蓋看板一眼看清每個站點和每位護理員，面向外勤的離線訪視包（計畫快照、任務清單、備註、照片、簽名），以及可證明何時何人做了什麼的防竄改日誌。
+在 CareCheck 中執行居家照護巡訪與訪視：可重複使用的巡訪範本會變成真正的每日巡訪，涵蓋總覽可一眼看見每個站點與每位照護人員，面向外勤的離線優先訪視包（計畫快照、任務清單、備註、照片、簽名），以及能證明何時、何人做了什麼的防竄改日誌。
 
-客戶檔案在您的 Nextcloud 上保持加密。透過緊急存取進行的代班訪視會被記錄並稽核，絕不悄悄進行。
+讓個案記錄在您的 Nextcloud 上加密保存，並透過緊急代班存取記錄與稽核代班訪視—絕不無聲無息地進行。
 
-## 護理機構為什麼安裝它
+## 照護服務為什麼安裝它
 
-- **涵蓋看板**：今天的每個站點：已計畫、未涵蓋、進行中、已完成；未分配的站點立即顯現
-- **自動成形的路線**：帶星期規則的每週範本產生每日巡訪；幾秒內分配和調整
-- **外勤訪視包**：離線優先：計畫快照、任務清單、備註、照片、客戶簽名
-- **防竄改日誌**：只追加、雜湊鏈式記錄，帶外部時間戳錨定
-- **加密客戶檔案**：每位客戶的檔案、護理計畫、病程記錄與照片
-- **代班緊急存取**：代班護理員看到必需的內容，經稽核且事後可見
-- **可計費匯出**：服務記錄 CSV/PDF，計費資料 JSON/XML；草稿直接傳送至開票應用
-- **目錄驅動的護理計畫**：每位客戶一個可複用任務目錄
+- **在涵蓋總覽上看見每個站點**：今日已計畫、未涵蓋、進行中或已完成，未指派的站點會立即浮現
+- **將範本轉為每日巡訪**：具星期規則的每週範本會成為每日巡訪；幾秒內即可指派與重新指派
+- **將訪視包帶入外勤**：以離線優先方式使用計畫快照、任務清單、備註、照片與個案簽名
+- **在防竄改日誌中證明訪視**：保留僅附加、雜湊鏈串接的記錄，附外部時間戳錨定
+- **加密保存個案記錄**：保存每位個案的記錄、照護計畫、個案日誌與照片
+- **透過緊急代班存取涵蓋訪視**：讓代班照護人員看到必須看到的內容，事後經過稽核且可見
+- **匯出可供計費的記錄**：將服務記錄匯出為 CSV/PDF，將計費資料匯出為 JSON/XML；可將草稿直接送到開票應用程式
+- **以目錄建立照護計畫**：使用每位個案專屬的可重複使用任務目錄
 
-**免費的 AGPL 網頁應用。** 原生配套應用（員工與配對成員模式）單獨授權。網頁應用永不收費。
+使用網頁應用程式免費 — 無授權費（AGPL）。原生移動與終端應用（工作人員與已配對成員模式）另行授權；網頁應用程式永不設限。
 
-## 明確的邊界
+## 明確邊界
 
-- CareCheck 記錄護理工作。它不替代支付方特定的稽核格式或法律意見。
-- 計費資料是匯出而非結算。應用內沒有即時保險結算。
-- 宣告的資料庫：MySQL 與 PostgreSQL。
+- CareCheck 記錄照護工作，不取代給付方專屬稽核格式或法律意見。
+- 計費資料僅匯出，不進行結算。應用程式內無即時保險計費。
+- 已宣告的資料庫：MySQL 與 PostgreSQL。
 
 ## 歡迎回饋
 
-真實巡訪中遇到流程缺口？請在 GitHub 提 issue（https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues）或致信 info@software-by-design.de。
+真實巡訪中出現流程缺口？請在 GitHub 開啟 Issue（https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues），或寫信給 info@software-by-design.de。
 
 ## 環境需求
 
