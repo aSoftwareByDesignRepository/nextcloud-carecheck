@@ -8,7 +8,7 @@
 	<name>CareCheck</name>
 	<summary>Document care tours and visits in your Nextcloud with offline visit bundles, a coverage board and a tamper-evident journal</summary>
 	<summary lang="de">Dokumentieren Sie Pflege mobil: Touren, Besuchspakete, manipulationssicheres Journal und Übersicht zur Abdeckung</summary>
-	<summary lang="fr">Documentation de soins mobile : tournées, packs de visite, journal infalsifiable, tableau de couverture</summary>
+	<summary lang="fr">Documentez les tournées de soins et les visites dans votre Nextcloud avec des packs de visite hors ligne, un tableau de couverture et un journal infalsifiable</summary>
 	<summary lang="es">Documentación de cuidados móvil: rutas, packs de visita, diario a prueba de manipulación, tablero de cobertura</summary>
 	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
 	<summary lang="nl">Mobiele zorgdocumentatie: routes, bezoekpakketten, fraudebestendig logboek, dekkingsoverzicht</summary>
@@ -525,34 +525,34 @@ Las fichas de los clientes quedan cifradas en su Nextcloud. Las visitas de susti
 - MySQL o PostgreSQL
 	]]></description>
 	<description lang="fr"><![CDATA[
-# CareCheck : tournées, visites et documentation de soins sur votre propre serveur
+# Documentez les tournées, les visites et les soins sur votre propre serveur.
 
-Les services de soins à domicile pilotent leur journée ici : des modèles de tournées récurrentes qui deviennent de vraies tournées quotidiennes, un tableau de couverture montrant chaque arrêt et chaque soignant d'un coup d'œil, des packs de visite hors-ligne pour le terrain (instantané du plan, liste de tâches, notes, photos, signature) et un journal infalsifiable qui prouve ce qui s'est passé, quand et par qui.
+Exploitez les tournées et visites de soins ambulatoires dans CareCheck avec des modèles de tournées récurrents qui deviennent de vraies tournées quotidiennes, un tableau de couverture qui montre chaque arrêt et chaque soignant d’un coup d’œil, des packs de visite hors ligne pour le terrain (instantané du plan, liste de tâches, notes, photos, signature) et un journal infalsifiable qui prouve ce qui s’est passé, quand et par qui.
 
-Les dossiers clients restent chiffrés sur votre Nextcloud. Les visites de remplacement via l'accès d'urgence sont consignées et auditées, jamais silencieuses.
+Conservez les dossiers clients chiffrés sur votre Nextcloud et consignez et auditez les visites de remplacement par l’accès d’urgence — jamais en silence.
 
-## Pourquoi les services de soins l'installent
+## Pourquoi les services de soins l’installent
 
-- **Tableau de couverture** : chaque arrêt du jour : planifié, non couvert, en cours, fait ; les arrêts non assignés apparaissent immédiatement
-- **Tournées qui se concrétisent** : les modèles hebdomadaires avec règles par jour deviennent des tournées quotidiennes ; assignez et réassignez en quelques secondes
-- **Packs de visite pour le terrain** : hors-ligne d'abord : instantané du plan, checklist, notes, photos, signature du client
-- **Journal infalsifiable** : registre en append-only, chaîné par hachage, avec ancrage d'horodatage externe
-- **Dossiers clients chiffrés** : dossier, plan de soins, journal client et photos par client
-- **Accès d'urgence pour les remplacements** : le soignant remplaçant voit ce qu'il doit, audité et visible ensuite
-- **Exports prêts pour la facturation** : relevé de prestations en CSV/PDF, données de facturation en JSON/XML ; envoyez un brouillon directement à l'app de facturation
-- **Plans de soins par catalogue** : un catalogue de tâches réutilisable par client
+- **Voyez chaque arrêt sur le tableau de couverture** : planifié, non couvert, en cours ou terminé aujourd’hui, avec les arrêts non assignés qui apparaissent immédiatement
+- **Transformez les modèles en tournées quotidiennes** : des modèles hebdomadaires avec des règles par jour de semaine deviennent des tournées quotidiennes ; assignez et réassignez en quelques secondes
+- **Emportez les packs de visite sur le terrain** : travaillez hors ligne d’abord avec un instantané du plan, une liste de tâches, des notes, des photos et la signature du client
+- **Prouvez les visites dans un journal infalsifiable** : conservez un registre en ajout seulement, chaîné par hachage, avec un ancrage d’horodatage externe
+- **Stockez des dossiers clients chiffrés** : dossier, plan de soins, journal client et photos par client
+- **Couvrez les visites par l’accès d’urgence** : laissez un soignant remplaçant voir ce qu’il doit, avec un accès audité et visible ensuite
+- **Exportez des dossiers prêts pour la facturation** : exportez le relevé de prestations en CSV/PDF et les données de facturation en JSON/XML ; envoyez un brouillon directement à l’application de facturation
+- **Construisez des plans de soins à partir d’un catalogue** : utilisez un catalogue de tâches réutilisable par client
 
-**App web AGPL gratuite.** Le compagnon natif (modes employé et membre associé) est licencié séparément. L'app web n'est jamais payante.
+Utilisez l’application web gratuitement — sans frais de licence (AGPL). Licenciez séparément les applications mobiles/terminal natives (modes employé et membre associé) ; l’application web n’est jamais payante.
 
 ## Limites claires
 
-- CareCheck documente le travail de soins. Il ne remplace ni les formats d'audit propres aux payeurs ni un conseil juridique.
-- Les données de facturation sont exportées, pas réglées. Pas de facturation d'assurance en direct dans l'app.
+- CareCheck documente le travail de soins. Il ne remplace ni les formats d’audit propres aux payeurs ni un conseil juridique.
+- Les données de facturation sont exportées, pas réglées. Pas de facturation d’assurance en direct dans l’application.
 - Bases de données déclarées : MySQL et PostgreSQL.
 
 ## Vos retours sont les bienvenus
 
-Une lacune de flux sur une vraie tournée ? Ouvrez un ticket GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou écrivez à info@software-by-design.de.
+Vous avez repéré une lacune de flux sur une vraie tournée ? Ouvrez une GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou écrivez à info@software-by-design.de.
 
 ## Prérequis
 
