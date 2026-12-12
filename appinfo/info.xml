@@ -17,7 +17,7 @@
 	<summary lang="sv">Dokumentera vårdronder och besök i er Nextcloud med offline-besökspaket, en täckningstavla och en manipulationssäker journal.</summary>
 	<summary lang="nb">Dokumenter omsorgsturer og besøk i deres Nextcloud med offline besøkspakker, en dekningstavle og en manipulasjonssikker journal</summary>
 	<summary lang="pt">Documentem rondas e visitas de cuidados no vosso Nextcloud com pacotes de visita offline, um quadro de cobertura e um diário à prova de adulteração.</summary>
-	<summary lang="tr">Mobil bakım belgelendirmesi: turlar, ziyaret paketleri, kurcalanmaya dayanıklı günlük, kapsama panosu</summary>
+	<summary lang="tr">Belgeleyin bakım turlarınızı ve ziyaretlerinizi Nextcloud'unuzda; çevrimdışı ziyaret paketleri, kapsama panosu ve kurcalanmaya dayanıklı günlükle birlikte kullanın.</summary>
 	<summary lang="ru">Мобильная документация ухода: маршруты, пакеты визитов, защищённый от подделки журнал, доска покрытия</summary>
 	<summary lang="zh-hans">移动护理记录：巡访路线、访视包、防篡改日志、覆盖看板</summary>
 	<summary lang="zh-hant">行動護理記錄：巡訪路線、訪視包、防竄改日誌、涵蓋看板</summary>
@@ -201,41 +201,41 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - MySQL или PostgreSQL
 	]]></description>
 	<description lang="tr"><![CDATA[
-# CareCheck: turlar, ziyaretler ve bakım belgelendirmesi kendi sunucunuzda
+# Belgeleyin turlarınızı, ziyaretlerinizi ve bakım çalışmalarınızı kendi sunucunuzda
 
-Evde bakım ekipleri günlerini buradan yönetir: gerçek günlük turlara dönüşen tekrarlayan tur şablonları, her durağı ve her bakım vereni tek bakışta gösteren bir kapsama panosu, saha için çevrimdışı-öncelikli ziyaret paketleri (plan anlık görüntüsü, görev listesi, notlar, fotoğraflar, imza) ve neyin, ne zaman, kim tarafından olduğunu kanıtlayan kurcalanmaya dayanıklı bir günlük.
+CareCheck ile tekrarlayan tur şablonlarının gerçek günlük turlara dönüştüğü gezici bakım turlarını ve ziyaretleri çalıştırın; her durağı ve her bakım vereni tek bakışta gösteren kapsama panosu, saha için çevrimdışı öncelikli ziyaret paketleri (plan anlık görüntüsü, görev denetim listesi, notlar, fotoğraflar, imza) ve neyin, ne zaman ve kim tarafından olduğunu kanıtlayan kurcalanmaya dayanıklı günlük sunun.
 
-Hasta dosyaları Nextcloud'unuzda şifreli kalır. Acil durum erişimiyle yapılan vekâlet ziyaretleri kaydedilir ve denetlenir, asla sessizce değil.
+Müşteri kayıtlarınızı Nextcloud'unuzda şifreli tutun ve vekâlet ziyaretlerini acil erişim (break-glass) yoluyla kaydedin ve denetleyin; bunu asla sessizce yapmayın.
 
 ## Bakım hizmetleri neden kuruyor
 
-- **Kapsama panosu**: bugünkü her durak: planlandı, karşılanmadı, sürüyor, bitti; atanmamış duraklar hemen belli olur
-- **Oluşan turlar**: hafta günü kurallı haftalık şablonlar günlük turlara dönüşür; saniyeler içinde atayın ve yeniden atayın
-- **Saha için ziyaret paketleri**: çevrimdışı-öncelikli: plan anlık görüntüsü, kontrol listesi, notlar, fotoğraflar, hasta imzası
-- **Kurcalanmaya dayanıklı günlük**: yalnızca-ekleme, hash-zincirli kayıt, harici zaman damgası çıpasıyla
-- **Şifreli hasta dosyaları**: dosya, bakım planı, hasta geçmişi ve fotoğraflar hasta başına
-- **Vekâlet için acil durum erişimi**: vekâlet eden bakım veren gerekeni görür, denetlenmiş ve sonradan görünür
-- **Faturaya hazır dışa aktarımlar**: hizmet belgesi CSV/PDF, fatura verileri JSON/XML; taslağı doğrudan fatura uygulamasına gönderin
-- **Katalog temelli bakım planları**: hasta başına yeniden kullanılabilir görev kataloğu
+- **Kapsama panosunda her durağı görün**: bugün planlanmış, karşılanmamış, sürüyor veya tamamlanmış; atanmamış duraklar hemen ortaya çıkar
+- **Şablonları günlük turlara dönüştürün**: hafta günü kurallarıyla haftalık şablonlar günlük turlara dönüşür; saniyeler içinde atayın ve yeniden atayın
+- **Ziyaret paketlerinizi sahaya götürün**: çevrimdışı öncelikli çalışın; plan anlık görüntüsü, görev denetim listesi, notlar, fotoğraflar ve müşteri imzası kullanın
+- **Ziyaretleri kurcalanmaya dayanıklı günlükte kanıtlayın**: dış zaman damgası çapasıyla yalnızca eklemeli, hash zincirli kayıt tutun
+- **Şifreli müşteri kayıtları saklayın**: müşteri başına kayıt, bakım planı, müşteri kaydı ve fotoğrafları tutun
+- **Vekâlet ziyaretlerini acil erişimle karşılayın**: vekâlet eden bakım verenin görmesi gerekenleri görmesini sağlayın; sonradan denetlenebilir ve görünür kalır
+- **Faturalandırmaya hazır kayıtları dışa aktarın**: hizmet kaydını CSV/PDF ve faturalandırma verilerini JSON/XML olarak dışa aktarın; taslağı doğrudan faturalama uygulamasına gönderin
+- **Bakım planlarını katalogdan oluşturun**: müşteri başına yeniden kullanılabilir görev kataloğu kullanın
 
-**Ücretsiz AGPL web uygulaması.** Yerli yardımcı uygulama (çalışan ve eşli üye modları) ayrı lisanslanır. Web uygulaması asla ücretli değildir.
+Web uygulamasını ücretsiz kullanın — lisans ücreti yok (AGPL). Yerli mobil ve terminal uygulamalarını (çalışan ve eşli üye modlarıyla) ayrıca lisanslayın; web uygulaması asla ücretli erişime kapatılmaz.
 
 ## Net sınırlar
 
-- CareCheck bakım işini belgelendirir. Ödeyene özgü denetim biçimlerinin veya hukuk danışmanlığının yerini tutmaz.
-- Fatura verileri dışa aktarılır, tahsil edilmez. Uygulama içinde canlı sigorta faturalaması yoktur.
+- CareCheck bakım işini belgelendirir. Ödeyene özgü denetim biçimlerinin veya hukuki danışmanlığın yerini tutmaz.
+- Faturalandırma verileri dışa aktarılır, tahsil edilmez. Uygulama içinde canlı sigorta faturalandırması yoktur.
 - Bildirilen veritabanları: MySQL ve PostgreSQL.
 
-## Geri bildirim bekliyoruz
+## Geri bildiriminizi bekleriz
 
-Gerçek bir turda akış boşluğu mu var? Bir GitHub sorunu açın (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) veya info@software-by-design.de adresine yazın.
+Gerçek bir turda iş akışı boşluğu mu var? Bir GitHub Issue açın (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) veya info@software-by-design.de adresine yazın.
 
 ## Gereksinimler
 
 - Nextcloud 32–35
 - PHP 8.2–8.5
 - MySQL veya PostgreSQL
-	]]></description>
+]]></description>
 	<description lang="pt"><![CDATA[
 # Documentem rondas, visitas e trabalho de cuidados no vosso próprio servidor
 
