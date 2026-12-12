@@ -10,7 +10,7 @@
 	<summary lang="de">Dokumentieren Sie Pflege mobil: Touren, Besuchspakete, manipulationssicheres Journal und Übersicht zur Abdeckung</summary>
 	<summary lang="fr">Documentez les tournées de soins et les visites dans votre Nextcloud avec des packs de visite hors ligne, un tableau de couverture et un journal infalsifiable</summary>
 	<summary lang="es">Documente rutas y visitas de cuidados en su Nextcloud con paquetes de visita sin conexión, un tablero de cobertura y un registro que evidencia cualquier manipulación.</summary>
-	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
+	<summary lang="da">Dokumentér plejeture og besøg i Jeres Nextcloud med offline-besøgspakker, en dækningstavle og en manipulationssikker journal.</summary>
 	<summary lang="nl">Documenteer zorgroutes en bezoeken in uw Nextcloud met offline bezoekpakketten, een dekkingsoverzicht en een journaal dat manipulatie aantoont</summary>
 	<summary lang="it">Documenti tour e visite di assistenza nella Sua Nextcloud con pacchetti visita offline, quadro di copertura e registro a prova di manomissione.</summary>
 	<summary lang="pl">Proszę dokumentować trasy i wizyty opieki w Państwa Nextcloud dzięki pakietom wizyt offline, tablicy pokrycia oraz dziennikowi odpornemu na manipulacje.</summary>
@@ -453,34 +453,34 @@ Ontbreekt er een stap in de workflow op een echte route? Open een GitHub Issue (
 - MySQL of PostgreSQL
 	]]></description>
 	<description lang="da"><![CDATA[
-# CareCheck: ture, besøg og plejedokumentation på jeres egen server
+# Dokumentér ture, besøg og plejearbejde på Jeres egen server
 
-Ambulante plejeteams styrer deres dag her: tilbagevendende tur-skabeloner, der bliver til rigtige dagture, en dækningstavle, der viser hvert stop og hver plejer med ét blik, offline-klare besøgspakker til marken (plan-snapshot, opgaveliste, noter, fotos, underskrift) og en manipulationssikker journal, der beviser, hvad der skete, hvornår og af hvem.
+Kør ambulante plejeture og besøg i CareCheck med tilbagevendende turskabeloner, som bliver til reelle dagture, en dækningstavle med overblik over hvert stop og hver plejer, offline-klare besøgspakker til marken (plansnapshot, opgavetjekliste, noter, fotos, underskrift) og en manipulationssikker journal, som dokumenterer, hvad der skete, hvornår det skete, og af hvem.
 
-Klientjournaler bliver krypteret på jeres Nextcloud. Vikarbesøg via nødadgang logges og kontrolleres, aldrig lydløst.
+Opbevar klientjournaler krypteret i Jeres Nextcloud, og logfør og kontrollér dækningsbesøg via nødadgang — aldrig i stilhed.
 
-## Derfor installerer plejetjenester den
+## Derfor installerer plejetjenester appen
 
-- **Dækningstavle**: hvert stop i dag: planlagt, udækket, i gang, færdigt; ubesatte stop dukker straks op
-- **Ture, der bliver til noget**: ugentlige skabeloner med ugedagsregler bliver til dagture; tildel og ombesæt på sekunder
-- **Besøgspakker til marken**: offline-first: plan-snapshot, tjekliste, noter, fotos, klientunderskrift
-- **Manipulationssikker journal**: append-only, hash-kædet register med ekstern tidsstempel-forankring
-- **Krypterede klientjournaler**: journal, plejeplan, klientforløb og fotos pr. klient
-- **Nødadgang ved vikardækning**: vikaren ser, hvad der skal til, kontrolleret og synligt bagefter
-- **Faktureringsklare eksporter**: ydelsesbilag som CSV/PDF, faktureringsdata som JSON/XML; send et udkast direkte til faktura-appen
-- **Katalogbaserede plejeplaner**: genanvendeligt opgavekatalog pr. klient
+- **Se hvert stop på dækningstavlen**: planlagt, udækket, i gang eller færdigt i dag, med ubesatte stop, som dukker op med det samme
+- **Omsæt skabeloner til dagture**: ugentlige skabeloner med ugedagsregler bliver til dagture; tildel og omtildel på sekunder
+- **Tag besøgspakker med ud i marken**: arbejd offline-først med plansnapshot, opgavetjekliste, noter, fotos og klientunderskrift
+- **Dokumentér besøg i en manipulationssikker journal**: før et register, som kun kan tilføres og er hashkædet, med ekstern tidsstempelforankring
+- **Opbevar krypterede klientjournaler**: journal, plejeplan, klientforløb og fotos pr. klient
+- **Dæk besøg via nødadgang**: lad en afløser se, hvad afløseren skal se, kontrolleret og synligt bagefter
+- **Eksportér faktureringsklare optegnelser**: eksportér ydelsesoptegnelsen som CSV/PDF og faktureringsdata som JSON/XML; send et udkast direkte til fakturaappen
+- **Byg plejeplaner ud fra et katalog**: brug et genanvendeligt opgavekatalog pr. klient
 
-**Gratis AGPL-webapp.** Den native følgeskab (medarbejder- og parret-medlem-tilstande) licenseres separat. Webappen er aldrig bag betalingsmur.
+Brug webappen gratis — ingen licensafgift (AGPL). Licensér de native mobil- og terminalapps (tilstande for medarbejdere og parrede medlemmer) separat; webappen er aldrig bag en betalingsmur.
 
 ## Klare grænser
 
-- CareCheck dokumenterer plejearbejde. Den erstatter hverken betalerspecifikke revisionsformater eller juridisk rådgivning.
-- Faktureringsdata eksporteres, ikke afregnes. Ingen direkte sygeforsikringsafregning i appen.
-- Erklærede databaser: MySQL og PostgreSQL.
+- CareCheck dokumenterer plejearbejde. Appen erstatter hverken betaler-specifikke revisionsformater eller juridisk rådgivning.
+- Faktureringsdata eksporteres, ikke afregnes. Ingen live-forsikringsafregning i appen.
+- Deklarerede databaser: MySQL og PostgreSQL.
 
-## Feedback velkommen
+## Feedback er velkommen
 
-Et hul i flowet på en rigtig tur? Åbn et GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) eller skriv til info@software-by-design.de.
+En mangel i arbejdsgangen på en reel tur? Åbn et GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues), eller skriv til info@software-by-design.de.
 
 ## Krav
 
