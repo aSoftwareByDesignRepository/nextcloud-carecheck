@@ -8,6 +8,19 @@
 	<name>CareCheck</name>
 	<summary>Mobile care documentation: tours, visit bundles, tamper-evident journal, coverage board</summary>
 	<summary lang="de">Mobile Pflegedokumentation: Touren, Besuchsprotokolle, manipulationssicheres Journal, Zentrale-Tagesübersicht</summary>
+	<summary lang="fr">Documentation de soins mobile : tournées, packs de visite, journal infalsifiable, tableau de couverture</summary>
+	<summary lang="es">Documentación de cuidados móvil: rutas, packs de visita, diario a prueba de manipulación, tablero de cobertura</summary>
+	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
+	<summary lang="nl">Mobiele zorgdocumentatie: routes, bezoekpakketten, fraudebestendig logboek, dekkingsoverzicht</summary>
+	<summary lang="it">Documentazione di cura mobile: tour, pacchetti visita, registro a prova di manomissione, quadro di copertura</summary>
+	<summary lang="pl">Mobilna dokumentacja opieki: trasy, pakiety wizyt, dziennik odporny na manipulacje, tablica pokrycia</summary>
+	<summary lang="sv">Mobil vårddokumentation: rundor, besökspaket, manipuleringssäker journal, täckningstavla</summary>
+	<summary lang="nb">Mobil omsorgsdokumentasjon: turer, besøkspakker, manipulasjonssikker journal, dekningstavle</summary>
+	<summary lang="pt">Documentação de cuidados móvel: rondas, pacotes de visita, diário inviolável, quadro de cobertura</summary>
+	<summary lang="tr">Mobil bakım belgelendirmesi: turlar, ziyaret paketleri, kurcalanmaya dayanıklı günlük, kapsama panosu</summary>
+	<summary lang="ru">Мобильная документация ухода: маршруты, пакеты визитов, защищённый от подделки журнал, доска покрытия</summary>
+	<summary lang="zh-hans">移动护理记录：巡访路线、访视包、防篡改日志、覆盖看板</summary>
+	<summary lang="zh-hant">行動護理記錄：巡訪路線、訪視包、防竄改日誌、涵蓋看板</summary>
 	<description><![CDATA[
 # CareCheck: tours, visits and care documentation on your own server
 
@@ -79,6 +92,474 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - Nextcloud 32–35
 - PHP 8.2–8.5
 - MySQL oder PostgreSQL
+	]]></description>
+	<description lang="zh-hant"><![CDATA[
+# CareCheck: 在您自己的伺服器上完成巡訪、探視與護理記錄
+
+到宅護理團隊在這裡管理一天的工作：可複用的路線範本產生真實的每日巡訪，涵蓋看板一眼看清每個站點和每位護理員，面向外勤的離線訪視包（計畫快照、任務清單、備註、照片、簽名），以及可證明何時何人做了什麼的防竄改日誌。
+
+客戶檔案在您的 Nextcloud 上保持加密。透過緊急存取進行的代班訪視會被記錄並稽核，絕不悄悄進行。
+
+## 護理機構為什麼安裝它
+
+- **涵蓋看板**：今天的每個站點：已計畫、未涵蓋、進行中、已完成；未分配的站點立即顯現
+- **自動成形的路線**：帶星期規則的每週範本產生每日巡訪；幾秒內分配和調整
+- **外勤訪視包**：離線優先：計畫快照、任務清單、備註、照片、客戶簽名
+- **防竄改日誌**：只追加、雜湊鏈式記錄，帶外部時間戳錨定
+- **加密客戶檔案**：每位客戶的檔案、護理計畫、病程記錄與照片
+- **代班緊急存取**：代班護理員看到必需的內容，經稽核且事後可見
+- **可計費匯出**：服務記錄 CSV/PDF，計費資料 JSON/XML；草稿直接傳送至開票應用
+- **目錄驅動的護理計畫**：每位客戶一個可複用任務目錄
+
+**免費的 AGPL 網頁應用。** 原生配套應用（員工與配對成員模式）單獨授權。網頁應用永不收費。
+
+## 明確的邊界
+
+- CareCheck 記錄護理工作。它不替代支付方特定的稽核格式或法律意見。
+- 計費資料是匯出而非結算。應用內沒有即時保險結算。
+- 宣告的資料庫：MySQL 與 PostgreSQL。
+
+## 歡迎回饋
+
+真實巡訪中遇到流程缺口？請在 GitHub 提 issue（https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues）或致信 info@software-by-design.de。
+
+## 環境需求
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL 或 PostgreSQL
+	]]></description>
+	<description lang="zh-hans"><![CDATA[
+# CareCheck: 在您自己的服务器上完成巡访、探视与护理记录
+
+上门护理团队在这里管理一天的工作：可复用的路线模板生成真实的每日巡访，覆盖看板一眼看清每个站点和每位护理员，面向外勤的离线访视包（计划快照、任务清单、备注、照片、签名），以及可证明何时何人做了什么的防篡改日志。
+
+客户档案在您的 Nextcloud 上保持加密。通过应急访问进行的代班访视会被记录并审计，绝不悄悄进行。
+
+## 护理机构为什么安装它
+
+- **覆盖看板**：今天的每个站点：已计划、未覆盖、进行中、已完成；未分配的站点立即显现
+- **自动成形的路线**：带星期规则的每周模板生成每日巡访；几秒内分配和调整
+- **外勤访视包**：离线优先：计划快照、任务清单、备注、照片、客户签名
+- **防篡改日志**：只追加、哈希链式记录，带外部时间戳锚定
+- **加密客户档案**：每位客户的档案、护理计划、病程记录与照片
+- **代班应急访问**：代班护理员看到必需的内容，经审计且事后可见
+- **可计费导出**：服务记录 CSV/PDF，计费数据 JSON/XML；草稿直接发送至开票应用
+- **目录驱动的护理计划**：每位客户一个可复用任务目录
+
+**免费的 AGPL 网页应用。** 原生配套应用（员工与配对成员模式）单独授权。网页应用永不收费。
+
+## 明确的边界
+
+- CareCheck 记录护理工作。它不替代支付方特定的审计格式或法律意见。
+- 计费数据是导出而非结算。应用内没有实时保险结算。
+- 声明的数据库：MySQL 与 PostgreSQL。
+
+## 欢迎反馈
+
+真实巡访中遇到流程缺口？请在 GitHub 提 issue（https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues）或致信 info@software-by-design.de。
+
+## 环境要求
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL 或 PostgreSQL
+	]]></description>
+	<description lang="ru"><![CDATA[
+# CareCheck: маршруты, визиты и документация ухода на вашем сервере
+
+Службы выездного ухода ведут здесь свой день: повторяющиеся шаблоны маршрутов, становящиеся настоящими дневными маршрутами, доска покрытия, показывающая каждую остановку и каждого сотрудника сразу, офлайн-пакеты визитов для работы на выезде (снимок плана, список задач, заметки, фото, подпись) и защищённый от подделки журнал, доказывающий, что произошло, когда и кем.
+
+Карты клиентов остаются зашифрованными на вашем Nextcloud. Визиты по замещению через аварийный доступ фиксируются и проверяются, никогда не скрытно.
+
+## Почему службы ухода её ставят
+
+- **Доска покрытия**: каждая остановка сегодня: запланирована, не покрыта, в работе, сделана; неназначенные остановки видны сразу
+- **Маршруты, которые материализуются**: недельные шаблоны с правилами по дням становятся дневными маршрутами; назначайте и переназначайте за секунды
+- **Пакеты визитов для выезда**: офлайн-first: снимок плана, чек-лист, заметки, фото, подпись клиента
+- **Защищённый от подделки журнал**: append-only реестр со склейкой хэшами и внешним якорем временной метки
+- **Зашифрованные карты клиентов**: карта, план ухода, история клиента и фото на каждого клиента
+- **Аварийный доступ при замещении**: замещающий сотрудник видит необходимое, с проверкой и видимостью потом
+- **Экспорты, готовые к выставлению счёта**: акт услуг в CSV/PDF, данные для счёта в JSON/XML; отправьте черновик прямо в приложение счетов
+- **Планы ухода по каталогу**: переиспользуемый каталог задач на клиента
+
+**Бесплатное веб-приложение AGPL.** Нативный компаньон (режимы работника и связанного члена) лицензируется отдельно. Веб-приложение никогда не платное.
+
+## Чёткие границы
+
+- CareCheck документирует работу ухода. Она не заменяет форматы проверок конкретных плательщиков и юридическую консультацию.
+- Данные для счёта экспортируются, а не оплачиваются. Прямого выставления счетов страховым в приложении нет.
+- Заявленные базы данных: MySQL и PostgreSQL.
+
+## Ждём отзывы
+
+Пробел в процессе на реальном маршруте? Откройте issue на GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) или напишите на info@software-by-design.de.
+
+## Требования
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL или PostgreSQL
+	]]></description>
+	<description lang="tr"><![CDATA[
+# CareCheck: turlar, ziyaretler ve bakım belgelendirmesi kendi sunucunuzda
+
+Evde bakım ekipleri günlerini buradan yönetir: gerçek günlük turlara dönüşen tekrarlayan tur şablonları, her durağı ve her bakım vereni tek bakışta gösteren bir kapsama panosu, saha için çevrimdışı-öncelikli ziyaret paketleri (plan anlık görüntüsü, görev listesi, notlar, fotoğraflar, imza) ve neyin, ne zaman, kim tarafından olduğunu kanıtlayan kurcalanmaya dayanıklı bir günlük.
+
+Hasta dosyaları Nextcloud'unuzda şifreli kalır. Acil durum erişimiyle yapılan vekâlet ziyaretleri kaydedilir ve denetlenir, asla sessizce değil.
+
+## Bakım hizmetleri neden kuruyor
+
+- **Kapsama panosu**: bugünkü her durak: planlandı, karşılanmadı, sürüyor, bitti; atanmamış duraklar hemen belli olur
+- **Oluşan turlar**: hafta günü kurallı haftalık şablonlar günlük turlara dönüşür; saniyeler içinde atayın ve yeniden atayın
+- **Saha için ziyaret paketleri**: çevrimdışı-öncelikli: plan anlık görüntüsü, kontrol listesi, notlar, fotoğraflar, hasta imzası
+- **Kurcalanmaya dayanıklı günlük**: yalnızca-ekleme, hash-zincirli kayıt, harici zaman damgası çıpasıyla
+- **Şifreli hasta dosyaları**: dosya, bakım planı, hasta geçmişi ve fotoğraflar hasta başına
+- **Vekâlet için acil durum erişimi**: vekâlet eden bakım veren gerekeni görür, denetlenmiş ve sonradan görünür
+- **Faturaya hazır dışa aktarımlar**: hizmet belgesi CSV/PDF, fatura verileri JSON/XML; taslağı doğrudan fatura uygulamasına gönderin
+- **Katalog temelli bakım planları**: hasta başına yeniden kullanılabilir görev kataloğu
+
+**Ücretsiz AGPL web uygulaması.** Yerli yardımcı uygulama (çalışan ve eşli üye modları) ayrı lisanslanır. Web uygulaması asla ücretli değildir.
+
+## Net sınırlar
+
+- CareCheck bakım işini belgelendirir. Ödeyene özgü denetim biçimlerinin veya hukuk danışmanlığının yerini tutmaz.
+- Fatura verileri dışa aktarılır, tahsil edilmez. Uygulama içinde canlı sigorta faturalaması yoktur.
+- Bildirilen veritabanları: MySQL ve PostgreSQL.
+
+## Geri bildirim bekliyoruz
+
+Gerçek bir turda akış boşluğu mu var? Bir GitHub sorunu açın (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) veya info@software-by-design.de adresine yazın.
+
+## Gereksinimler
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL veya PostgreSQL
+	]]></description>
+	<description lang="pt"><![CDATA[
+# CareCheck: rondas, visitas e documentação de cuidados no vosso servidor
+
+As equipas de cuidados domiciliários gerem aqui o seu dia: modelos de ronda recorrentes que se tornam rondas diárias reais, um quadro de cobertura que mostra cada paragem e cada cuidador num relance, pacotes de visita offline para o terreno (snapshot do plano, lista de tarefas, notas, fotos, assinatura) e um diário inviolável que prova o que aconteceu, quando e por quem.
+
+Os processos dos clientes ficam cifrados no vosso Nextcloud. As visitas de cobertura por acesso de emergência são registadas e auditadas, nunca em silêncio.
+
+## Porque os serviços de cuidados a instalam
+
+- **Quadro de cobertura**: cada paragem de hoje: planeada, descoberta, em curso, feita; paragens por atribuir saltam à vista
+- **Rondas que se concretizam**: modelos semanais com regras por dia tornam-se rondas diárias; atribuam e reatribuam em segundos
+- **Pacotes de visita para o terreno**: offline primeiro: snapshot do plano, checklist, notas, fotos, assinatura do cliente
+- **Diário inviolável**: registo append-only, encadeado por hash, com âncora de carimbo temporal externa
+- **Processos de clientes cifrados**: processo, plano de cuidados, histórico do cliente e fotos por cliente
+- **Acesso de emergência para coberturas**: o cuidador que cobre vê o que precisa, auditado e visível depois
+- **Exportações prontas para faturação**: mapa de serviços em CSV/PDF, dados de faturação em JSON/XML; enviem um rascunho direto para a app de faturação
+- **Planos de cuidados por catálogo**: um catálogo de tarefas reutilizável por cliente
+
+**App web AGPL gratuita.** O companheiro nativo (modos trabalhador e membro associado) é licenciado à parte. A app web nunca é paga.
+
+## Limites claros
+
+- A CareCheck documenta o trabalho de cuidados. Não substitui formatos de auditoria próprios dos pagadores nem aconselhamento jurídico.
+- Os dados de faturação são exportados, não liquidados. Sem faturação a seguradoras em direto na app.
+- Bases de dados declaradas: MySQL e PostgreSQL.
+
+## O vosso feedback é bem-vindo
+
+Uma falha no fluxo numa ronda real? Abram um issue no GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou escrevam para info@software-by-design.de.
+
+## Requisitos
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL ou PostgreSQL
+	]]></description>
+	<description lang="nb"><![CDATA[
+# CareCheck: turer, besøk og omsorgsdokumentasjon på deres egen server
+
+Ambulante omsorgsteam styrer dagen sin her: tilbakevendende turmaler som blir ekte dagsturer, en dekningstavle som viser hvert stopp og hver omsorgsarbeider med ett blikk, offline-første besøkspakker for feltet (plan-snapshot, oppgaveliste, notater, bilder, signatur) og en manipulasjonssikker journal som beviser hva som skjedde, når og av hvem.
+
+Klientjournaler blir liggende kryptert på deres Nextcloud. Vikarbesøk via nødtilgang logges og kontrolleres, aldri lydløst.
+
+## Derfor installerer omsorgstjenester den
+
+- **Dekningstavle**: hvert stopp i dag: planlagt, udekket, pågår, ferdig; ubesatte stopp dukker straks opp
+- **Turer som materialiserer seg**: ukentlige maler med ukedagsregler blir dagsturer; tildel og beman om på sekunder
+- **Besøkspakker for feltet**: offline-først: plan-snapshot, sjekkliste, notater, bilder, klientsignatur
+- **Manipulasjonssikker journal**: append-only, hash-kjedet register med ekstern tidsstempel-forankring
+- **Krypterte klientjournaler**: journal, omsorgsplan, klientforløp og bilder per klient
+- **Nødtilgang ved vikardekning**: vikaren ser det som trengs, kontrollert og synlig etterpå
+- **Faktureringsklare eksporter**: ytelsesbilag som CSV/PDF, faktureringsdata som JSON/XML; send et utkast rett til faktura-appen
+- **Katalogdrevne omsorgsplaner**: gjenbrukbar oppgavekatalog per klient
+
+**Gratis AGPL-webapp.** Den native følgesvennen (arbeider- og paret-medlem-modi) lisensieres separat. Webappen er aldri bak betalingsmur.
+
+## Klare grenser
+
+- CareCheck dokumenterer omsorgsarbeid. Den erstatter ikke betalerspesifikke revisjonsformater eller juridisk rådgivning.
+- Faktureringsdata eksporteres, ikke avregnes. Ingen direkte helseforsikringsavregning i appen.
+- Erklærte databaser: MySQL og PostgreSQL.
+
+## Tilbakemelding velkommen
+
+Et hull i flyten på en ekte tur? Åpne et GitHub-issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) eller skriv til info@software-by-design.de.
+
+## Krav
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL eller PostgreSQL
+	]]></description>
+	<description lang="sv"><![CDATA[
+# CareCheck: rundor, besök och vårddokumentation på er egen server
+
+Ambulanta vårdteam styr sin dag här: återkommande runsmallar som blir riktiga dagsrundor, en täckningstavla som visar varje stopp och varje vårdare i ett ögonkast, offline-första besökspaket för fältet (plansnapshot, uppgiftslista, anteckningar, foton, signatur) och en manipuleringssäker journal som bevisar vad som hände, när och av vem.
+
+Klientjournaler ligger krypterade på er Nextcloud. Vikariebesök via nödåtkomst loggas och granskas, aldrig tyst.
+
+## Därför installerar vårdtjänster den
+
+- **Täckningstavla**: varje stopp i dag: planerat, otäckt, pågår, klart; otilldelade stopp syns direkt
+- **Rundor som blir till**: veckomallar med veckodagsregler blir dagsrundor; tilldela och byt på sekunder
+- **Besökspaket för fältet**: offline-först: plansnapshot, checklista, anteckningar, foton, klientsignatur
+- **Manipuleringssäker journal**: append-only, hash-kedjad register med extern tidsstämpelförankring
+- **Krypterade klientjournaler**: journal, vårdplan, klientförlopp och foton per klient
+- **Nödåtkomst vid vikariat**: vikarien ser vad som behövs, granskat och synligt efteråt
+- **Faktureringsfärdiga exporter**: prestationsbilaga som CSV/PDF, faktureringsdata som JSON/XML; skicka ett utkast direkt till faktura-appen
+- **Katalogdrivna vårdplaner**: återanvändbar uppgiftskatalog per klient
+
+**Gratis AGPL-webbapp.** Den nativa följeslagaren (arbetar- och parkopplat-medlem-lägen) licensieras separat. Webbappen är aldrig bakom betalvägg.
+
+## Tydliga gränser
+
+- CareCheck dokumenterar vårdarbete. Den ersätter inte betalarspecifika revisionsformat eller juridisk rådgivning.
+- Faktureringsdata exporteras, inte avräknas. Ingen direkt försäkringsavräkning i appen.
+- Deklarerade databaser: MySQL och PostgreSQL.
+
+## Feedback välkommen
+
+En lucka i flödet på en riktig runda? Öppna ett GitHub-ärende (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) eller skriv till info@software-by-design.de.
+
+## Krav
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL eller PostgreSQL
+	]]></description>
+	<description lang="pl"><![CDATA[
+# CareCheck: trasy, wizyty i dokumentacja opieki na własnym serwerze
+
+Zespoły opieki domowej prowadzą tu swój dzień: cykliczne szablony tras, które stają się prawdziwymi trasami dziennymi, tablica pokrycia pokazująca każdy przystanek i każdego opiekuna na pierwszy rzut oka, pakiety wizyt offline dla pracy w terenie (zrzut planu, lista zadań, notatki, zdjęcia, podpis) oraz dziennik odporny na manipulacje, który dowodzi, co się stało, kiedy i przez kogo.
+
+Dokumentacja klientów pozostaje zaszyfrowana na Waszym Nextcloud. Wizyty zastępcze przez dostęp awaryjny są rejestrowane i kontrolowane, nigdy po cichu.
+
+## Dlaczego służby opieki go instalują
+
+- **Tablica pokrycia**: każdy przystanek dziś: zaplanowany, niepokryty, w toku, zrobiony; nieprzypisane przystanki od razu się odznaczają
+- **Trasy, które powstają same**: tygodniowe szablony z regułami dni tygodnia stają się trasami dziennymi; przypisujcie i zmieniajcie obsadę w sekundy
+- **Pakiety wizyt dla terenu**: offline-first: zrzut planu, checklist, notatki, zdjęcia, podpis klienta
+- **Dziennik odporny na manipulacje**: rejestr append-only, powiązany haszem, z zewnętrzną kotwicą czasową
+- **Zaszyfrowana dokumentacja klientów**: karta, plan opieki, historia klienta i zdjęcia na klienta
+- **Dostęp awaryjny dla zastępstw**: zastępujący opiekun widzi to, co musi, skontrolowane i widoczne później
+- **Eksporty gotowe do rozliczenia**: wykaz świadczeń jako CSV/PDF, dane rozliczeniowe jako JSON/XML; wyślijcie projekt prosto do aplikacji fakturowej
+- **Plany opieki z katalogu**: wielorazowy katalog zadań na klienta
+
+**Darmowa aplikacja webowa AGPL.** Natywny companion (tryby pracownika i członka sparowanego) jest licencjonowany osobno. Aplikacja webowa nigdy nie jest płatna.
+
+## Jasne granice
+
+- CareCheck dokumentuje pracę opiekuńczą. Nie zastępuje formatów kontroli właściwych dla płatników ani porady prawnej.
+- Dane rozliczeniowe są eksportowane, nie rozliczane. Brak rozliczeń z kasą chorych na żywo w aplikacji.
+- Zadeklarowane bazy danych: MySQL i PostgreSQL.
+
+## Chętnie usłyszymy opinię
+
+Luka w przebiegu na prawdziwej trasie? Otwórzcie issue na GitHubie (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) lub napiszcie na info@software-by-design.de.
+
+## Wymagania
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL lub PostgreSQL
+	]]></description>
+	<description lang="it"><![CDATA[
+# CareCheck: tour, visite e documentazione di cura sul vostro server
+
+I servizi di assistenza domiciliare gestiscono qui la giornata: modelli di tour ricorrenti che diventano tour giornalieri reali, un quadro di copertura con ogni fermata e ogni operatore a colpo d'occhio, pacchetti visita offline per il territorio (istantanea del piano, checklist attività, note, foto, firma) e un registro a prova di manomissione che prova cosa è successo, quando e da chi.
+
+Le cartelle dei clienti restano cifrate sul vostro Nextcloud. Le visite di copertura tramite accesso d'emergenza sono registrate e verificate, mai in silenzio.
+
+## Perché i servizi di cura lo installano
+
+- **Quadro di copertura**: ogni fermata di oggi: pianificata, scoperta, in corso, fatta; le fermate non assegnate saltano subito all'occhio
+- **Tour che si concretizzano**: i modelli settimanali con regole per giorno diventano tour giornalieri; assegnate e riassegnate in pochi secondi
+- **Pacchetti visita per il territorio**: offline-first: istantanea del piano, checklist, note, foto, firma del cliente
+- **Registro a prova di manomissione**: registro append-only, concatenato via hash, con ancoraggio di timestamp esterno
+- **Cartelle clienti cifrate**: cartella, piano di cura, storia del cliente e foto per cliente
+- **Accesso d'emergenza per le coperture**: l'operatore che copre vede ciò che serve, verificato e visibile dopo
+- **Export pronti per la fatturazione**: nota prestazioni in CSV/PDF, dati di fatturazione in JSON/XML; inviate una bozza diretta all'app di fatturazione
+- **Piani di cura da catalogo**: un catalogo attività riutilizzabile per cliente
+
+**App web AGPL gratuita.** Il companion nativo (modalità operatore e membro abbinato) è licenziato a parte. La web app non è mai a pagamento.
+
+## Limiti chiari
+
+- CareCheck documenta il lavoro di cura. Non sostituisce i formati di audit specifici dei pagatori né la consulenza legale.
+- I dati di fatturazione sono esportati, non liquidati. Nessuna fatturazione assicurativa live dentro l'app.
+- Database dichiarati: MySQL e PostgreSQL.
+
+## Feedback benvenuto
+
+Una lacuna di flusso su un tour reale? Aprite una issue su GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) o scrivete a info@software-by-design.de.
+
+## Requisiti
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL o PostgreSQL
+	]]></description>
+	<description lang="nl"><![CDATA[
+# CareCheck: routes, bezoeken en zorgdocumentatie op uw eigen server
+
+Ambulante zorgteams sturen hier hun dag: terugkerende routesjablonen die echte dagroutes worden, een dekkingsoverzicht met elke stop en elke zorgverlener in één oogopslag, offline bezoekpakketten voor buiten (planmomentopname, takenlijst, notities, foto's, handtekening) en een fraudebestendig logboek dat bewijst wat er wanneer en door wie is gebeurd.
+
+Cliëntdossiers blijven versleuteld op uw Nextcloud. Waarnemingsbezoeken via de noodtoegang worden gelogd en gecontroleerd, nooit stil.
+
+## Waarom zorgdiensten het installeren
+
+- **Dekkingsoverzicht**: elke stop vandaag: gepland, ongedekt, loopt, klaar; niet-toegewezen stops vallen meteen op
+- **Routes die ontstaan**: weeksjablonen met weekdagregels worden dagroutes; in seconden toewijzen en herbekleden
+- **Bezoekpakketten voor buiten**: offline-first: planmomentopname, checklist, notities, foto's, cliënthandtekening
+- **Fraudebestendig logboek**: append-only, hash-gekoppeld register met externe tijdstempelverankering
+- **Versleutelde cliëntdossiers**: dossier, zorgplan, cliëntverloop en foto's per cliënt
+- **Noodtoegang bij waarneming**: de invallende kracht ziet wat nodig is, gecontroleerd en achteraf zichtbaar
+- **Factuurklare exports**: verrichtingenstaat als CSV/PDF, facturatiegegevens als JSON/XML; stuur een concept direct naar de factuur-app
+- **Catalogusgestuurde zorgplannen**: een herbruikbare takencatalogus per cliënt
+
+**Gratis AGPL-webapp.** De native companion (werker- en gekoppeld-lid-modi) is apart gelicenseerd. De webapp zit nooit achter een betaalmuur.
+
+## Duidelijke grenzen
+
+- CareCheck documenteert zorgwerk. Het vervangt geen verzekeraarsspecifieke controleformaten of juridisch advies.
+- Facturatiegegevens worden geëxporteerd, niet afgerekend. Geen live zorgverzekeraar-afrekening in de app.
+- Aangegeven databases: MySQL en PostgreSQL.
+
+## Feedback welkom
+
+Een gat in de flow op een echte route? Open een GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) of schrijf naar info@software-by-design.de.
+
+## Vereisten
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL of PostgreSQL
+	]]></description>
+	<description lang="da"><![CDATA[
+# CareCheck: ture, besøg og plejedokumentation på jeres egen server
+
+Ambulante plejeteams styrer deres dag her: tilbagevendende tur-skabeloner, der bliver til rigtige dagture, en dækningstavle, der viser hvert stop og hver plejer med ét blik, offline-klare besøgspakker til marken (plan-snapshot, opgaveliste, noter, fotos, underskrift) og en manipulationssikker journal, der beviser, hvad der skete, hvornår og af hvem.
+
+Klientjournaler bliver krypteret på jeres Nextcloud. Vikarbesøg via nødadgang logges og kontrolleres, aldrig lydløst.
+
+## Derfor installerer plejetjenester den
+
+- **Dækningstavle**: hvert stop i dag: planlagt, udækket, i gang, færdigt; ubesatte stop dukker straks op
+- **Ture, der bliver til noget**: ugentlige skabeloner med ugedagsregler bliver til dagture; tildel og ombesæt på sekunder
+- **Besøgspakker til marken**: offline-first: plan-snapshot, tjekliste, noter, fotos, klientunderskrift
+- **Manipulationssikker journal**: append-only, hash-kædet register med ekstern tidsstempel-forankring
+- **Krypterede klientjournaler**: journal, plejeplan, klientforløb og fotos pr. klient
+- **Nødadgang ved vikardækning**: vikaren ser, hvad der skal til, kontrolleret og synligt bagefter
+- **Faktureringsklare eksporter**: ydelsesbilag som CSV/PDF, faktureringsdata som JSON/XML; send et udkast direkte til faktura-appen
+- **Katalogbaserede plejeplaner**: genanvendeligt opgavekatalog pr. klient
+
+**Gratis AGPL-webapp.** Den native følgeskab (medarbejder- og parret-medlem-tilstande) licenseres separat. Webappen er aldrig bag betalingsmur.
+
+## Klare grænser
+
+- CareCheck dokumenterer plejearbejde. Den erstatter hverken betalerspecifikke revisionsformater eller juridisk rådgivning.
+- Faktureringsdata eksporteres, ikke afregnes. Ingen direkte sygeforsikringsafregning i appen.
+- Erklærede databaser: MySQL og PostgreSQL.
+
+## Feedback velkommen
+
+Et hul i flowet på en rigtig tur? Åbn et GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) eller skriv til info@software-by-design.de.
+
+## Krav
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL eller PostgreSQL
+	]]></description>
+	<description lang="es"><![CDATA[
+# CareCheck: rutas, visitas y documentación de cuidados en su propio servidor
+
+Los servicios de cuidados a domicilio llevan aquí su día: plantillas de ruta recurrentes que se convierten en rutas diarias reales, un tablero de cobertura que muestra cada parada y cada cuidador de un vistazo, paquetes de visita offline para el campo (captura del plan, lista de tareas, notas, fotos, firma) y un diario a prueba de manipulación que prueba qué ocurrió, cuándo y por quién.
+
+Las fichas de los clientes quedan cifradas en su Nextcloud. Las visitas de sustitución mediante el acceso de emergencia quedan registradas y auditadas, nunca en silencio.
+
+## Por qué lo instalan los servicios de cuidados
+
+- **Tablero de cobertura**: cada parada de hoy: planificada, sin cubrir, en curso, hecha; las paradas sin asignar saltan a la vista
+- **Rutas que se materializan**: las plantillas semanales con reglas por día se convierten en rutas diarias; asigne y reasigne en segundos
+- **Paquetes de visita para el campo**: offline primero: captura del plan, checklist, notas, fotos, firma del cliente
+- **Diario a prueba de manipulación**: registro de solo añadido, encadenado por hash, con anclaje de sello de tiempo externo
+- **Fichas de clientes cifradas**: ficha, plan de cuidados, historial del cliente y fotos por cliente
+- **Acceso de emergencia para sustituciones**: el cuidador que cubre ve lo que necesita, auditado y visible después
+- **Exportaciones listas para facturar**: parte de servicios en CSV/PDF, datos de facturación en JSON/XML; envíe un borrador directo a la app de facturación
+- **Planes de cuidados por catálogo**: un catálogo de tareas reutilizable por cliente
+
+**App web AGPL gratuita.** El compañero nativo (modos trabajador y miembro emparejado) se licencia aparte. La app web nunca es de pago.
+
+## Límites claros
+
+- CareCheck documenta el trabajo de cuidados. No sustituye formatos de auditoría propios de cada pagador ni el asesoramiento legal.
+- Los datos de facturación se exportan, no se liquidan. No hay facturación aseguradora en directo dentro de la app.
+- Bases de datos declaradas: MySQL y PostgreSQL.
+
+## Su opinión es bienvenida
+
+¿Una laguna de flujo en una ruta real? Abra un issue en GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) o escriba a info@software-by-design.de.
+
+## Requisitos
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL o PostgreSQL
+	]]></description>
+	<description lang="fr"><![CDATA[
+# CareCheck : tournées, visites et documentation de soins sur votre propre serveur
+
+Les services de soins à domicile pilotent leur journée ici : des modèles de tournées récurrentes qui deviennent de vraies tournées quotidiennes, un tableau de couverture montrant chaque arrêt et chaque soignant d'un coup d'œil, des packs de visite hors-ligne pour le terrain (instantané du plan, liste de tâches, notes, photos, signature) et un journal infalsifiable qui prouve ce qui s'est passé, quand et par qui.
+
+Les dossiers clients restent chiffrés sur votre Nextcloud. Les visites de remplacement via l'accès d'urgence sont consignées et auditées, jamais silencieuses.
+
+## Pourquoi les services de soins l'installent
+
+- **Tableau de couverture** : chaque arrêt du jour : planifié, non couvert, en cours, fait ; les arrêts non assignés apparaissent immédiatement
+- **Tournées qui se concrétisent** : les modèles hebdomadaires avec règles par jour deviennent des tournées quotidiennes ; assignez et réassignez en quelques secondes
+- **Packs de visite pour le terrain** : hors-ligne d'abord : instantané du plan, checklist, notes, photos, signature du client
+- **Journal infalsifiable** : registre en append-only, chaîné par hachage, avec ancrage d'horodatage externe
+- **Dossiers clients chiffrés** : dossier, plan de soins, journal client et photos par client
+- **Accès d'urgence pour les remplacements** : le soignant remplaçant voit ce qu'il doit, audité et visible ensuite
+- **Exports prêts pour la facturation** : relevé de prestations en CSV/PDF, données de facturation en JSON/XML ; envoyez un brouillon directement à l'app de facturation
+- **Plans de soins par catalogue** : un catalogue de tâches réutilisable par client
+
+**App web AGPL gratuite.** Le compagnon natif (modes employé et membre associé) est licencié séparément. L'app web n'est jamais payante.
+
+## Limites claires
+
+- CareCheck documente le travail de soins. Il ne remplace ni les formats d'audit propres aux payeurs ni un conseil juridique.
+- Les données de facturation sont exportées, pas réglées. Pas de facturation d'assurance en direct dans l'app.
+- Bases de données déclarées : MySQL et PostgreSQL.
+
+## Vos retours sont les bienvenus
+
+Une lacune de flux sur une vraie tournée ? Ouvrez un ticket GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou écrivez à info@software-by-design.de.
+
+## Prérequis
+
+- Nextcloud 32–35
+- PHP 8.2–8.5
+- MySQL ou PostgreSQL
 	]]></description>
 	<version>0.4.3</version>
 	<licence>agpl</licence>
