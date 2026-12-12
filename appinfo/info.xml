@@ -12,7 +12,7 @@
 	<summary lang="es">Documente rutas y visitas de cuidados en su Nextcloud con paquetes de visita sin conexión, un tablero de cobertura y un registro que evidencia cualquier manipulación.</summary>
 	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
 	<summary lang="nl">Documenteer zorgroutes en bezoeken in uw Nextcloud met offline bezoekpakketten, een dekkingsoverzicht en een journaal dat manipulatie aantoont</summary>
-	<summary lang="it">Documentazione di cura mobile: tour, pacchetti visita, registro a prova di manomissione, quadro di copertura</summary>
+	<summary lang="it">Documenti tour e visite di assistenza nella Sua Nextcloud con pacchetti visita offline, quadro di copertura e registro a prova di manomissione.</summary>
 	<summary lang="pl">Mobilna dokumentacja opieki: trasy, pakiety wizyt, dziennik odporny na manipulacje, tablica pokrycia</summary>
 	<summary lang="sv">Mobil vårddokumentation: rundor, besökspaket, manipuleringssäker journal, täckningstavla</summary>
 	<summary lang="nb">Mobil omsorgsdokumentasjon: turer, besøkspakker, manipulasjonssikker journal, dekningstavle</summary>
@@ -381,34 +381,34 @@ Luka w przebiegu na prawdziwej trasie? Otwórzcie issue na GitHubie (https://git
 - MySQL lub PostgreSQL
 	]]></description>
 	<description lang="it"><![CDATA[
-# CareCheck: tour, visite e documentazione di cura sul vostro server
+# Documenti tour, visite e lavoro di assistenza sul Suo server
 
-I servizi di assistenza domiciliare gestiscono qui la giornata: modelli di tour ricorrenti che diventano tour giornalieri reali, un quadro di copertura con ogni fermata e ogni operatore a colpo d'occhio, pacchetti visita offline per il territorio (istantanea del piano, checklist attività, note, foto, firma) e un registro a prova di manomissione che prova cosa è successo, quando e da chi.
+Gestisca tour e visite di assistenza domiciliare in CareCheck con modelli di tour ricorrenti che diventano tour giornalieri reali, un quadro di copertura che mostra ogni fermata e ogni operatore a colpo d’occhio, pacchetti visita offline-first per il lavoro sul territorio (snapshot del piano, checklist delle attività, note, foto, firma) e un registro a prova di manomissione che prova che cosa è accaduto, quando e da chi.
 
-Le cartelle dei clienti restano cifrate sul vostro Nextcloud. Le visite di copertura tramite accesso d'emergenza sono registrate e verificate, mai in silenzio.
+Conservi le cartelle dei clienti cifrate sulla Sua Nextcloud e registri e verifichi le visite di copertura tramite accesso break-glass — mai in silenzio.
 
-## Perché i servizi di cura lo installano
+## Perché i servizi di assistenza lo installano
 
-- **Quadro di copertura**: ogni fermata di oggi: pianificata, scoperta, in corso, fatta; le fermate non assegnate saltano subito all'occhio
-- **Tour che si concretizzano**: i modelli settimanali con regole per giorno diventano tour giornalieri; assegnate e riassegnate in pochi secondi
-- **Pacchetti visita per il territorio**: offline-first: istantanea del piano, checklist, note, foto, firma del cliente
-- **Registro a prova di manomissione**: registro append-only, concatenato via hash, con ancoraggio di timestamp esterno
-- **Cartelle clienti cifrate**: cartella, piano di cura, storia del cliente e foto per cliente
-- **Accesso d'emergenza per le coperture**: l'operatore che copre vede ciò che serve, verificato e visibile dopo
-- **Export pronti per la fatturazione**: nota prestazioni in CSV/PDF, dati di fatturazione in JSON/XML; inviate una bozza diretta all'app di fatturazione
-- **Piani di cura da catalogo**: un catalogo attività riutilizzabile per cliente
+- **Veda ogni fermata nel quadro di copertura**: pianificata, scoperta, in corso o completata oggi, con le fermate non assegnate immediatamente in evidenza
+- **Trasformi i modelli in tour giornalieri**: i modelli settimanali con regole per giorno della settimana diventano tour giornalieri; assegni e riassegni in pochi secondi
+- **Porti i pacchetti visita sul territorio**: lavori offline-first con snapshot del piano, checklist delle attività, note, foto e firma del cliente
+- **Provi le visite in un registro a prova di manomissione**: conservi un registro in sola aggiunta, collegato tramite hash, con ancoraggio esterno del timestamp
+- **Conservi le cartelle dei clienti cifrate**: conservi cartella, piano di assistenza, registro del cliente e foto per cliente
+- **Copra le visite tramite accesso break-glass**: consenta a un operatore che copre di vedere ciò che deve, con verifica e visibilità successiva
+- **Esporti registrazioni pronte per la fatturazione**: esporti il registro delle prestazioni come CSV/PDF e i dati di fatturazione come JSON/XML; invii una bozza direttamente all’app di fatturazione
+- **Costruisca piani di assistenza da un catalogo**: utilizzi un catalogo di attività riutilizzabile per cliente
 
-**App web AGPL gratuita.** Il companion nativo (modalità operatore e membro abbinato) è licenziato a parte. La web app non è mai a pagamento.
+Utilizzi l’app web gratuitamente — nessuna quota di licenza (AGPL). Acquisisca separatamente la licenza per le app mobili/terminali native (modalità operatore e membro abbinato); l’app web non è mai bloccata da paywall.
 
 ## Limiti chiari
 
-- CareCheck documenta il lavoro di cura. Non sostituisce i formati di audit specifici dei pagatori né la consulenza legale.
-- I dati di fatturazione sono esportati, non liquidati. Nessuna fatturazione assicurativa live dentro l'app.
+- CareCheck documenta il lavoro di assistenza. Non sostituisce i formati di audit specifici dei pagatori né la consulenza legale.
+- I dati di fatturazione sono esportati, non liquidati. Nessuna fatturazione assicurativa in tempo reale all’interno dell’app.
 - Database dichiarati: MySQL e PostgreSQL.
 
 ## Feedback benvenuto
 
-Una lacuna di flusso su un tour reale? Aprite una issue su GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) o scrivete a info@software-by-design.de.
+Ha riscontrato una lacuna di flusso in un tour reale? Apra una issue su GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) o scriva a info@software-by-design.de.
 
 ## Requisiti
 
