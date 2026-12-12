@@ -154,8 +154,10 @@
 		"Check-in": "Entrada",
 		"Choose a passphrase of at least 12 characters.": "Escolha uma frase-passe com pelo menos 12 caracteres.",
 		"Choose day": "Escolher dia",
+		"Choose photo": "Escolher foto",
 		"Choose which people may use %1$s. Only assigned users can sign in from their companion device.": "Escolha quem pode usar %1$s. Apenas os utilizadores atribuídos podem iniciar sessão a partir do dispositivo complementar.",
 		"Clear": "Limpar",
+		"Click to choose a transfer file": "Clique para escolher um ficheiro de transferência",
 		"Client": "Utente",
 		"Client ID": "ID do utente",
 		"Client log": "Registo do utente",
@@ -391,6 +393,7 @@
 		"No data.": "Sem dados.",
 		"No devices registered yet.": "Ainda não há dispositivos registados.",
 		"No entries yet.": "Ainda não existem entradas.",
+		"No file chosen": "Nenhum ficheiro escolhido",
 		"No leads yet.": "Ainda não há responsáveis.",
 		"No license yet": "Ainda não há licença",
 		"No license — companion app is locked": "Sem licença — a app complementar está bloqueada",
@@ -437,6 +440,7 @@
 		"Open support page": "Abrir página de apoio",
 		"Open the privacy register app": "Abrir a aplicação do registo de privacidade",
 		"Open — every Nextcloud user": "Aberto — todos os utilizadores Nextcloud",
+		"or drag and drop the .nctransfer file here": "ou arraste e largue o ficheiro .nctransfer aqui",
 		"Organisation": "Organização",
 		"Organisation license": "Licença da organização",
 		"Other": "Outro",
@@ -703,5 +707,5 @@
 		"Your license expires within 30 days. Contact your vendor to renew.": "A sua licença expira em 30 dias. Entre em contacto com seu fornecedor para renovar.",
 		"Zentrale": "Sede"
 	},
-	"pluralForm": "nplurals=2; plural=(n > 1);"
+	"pluralForm": "nplurals=2; plural=(n != 1);"
 }

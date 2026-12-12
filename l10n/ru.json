@@ -164,8 +164,10 @@
 		"Check-in": "Отметка о прибытии",
 		"Choose a passphrase of at least 12 characters.": "Задайте парольную фразу не короче 12 символов.",
 		"Choose day": "Выбрать день",
+		"Choose photo": "Выбрать фото",
 		"Choose which people may use %1$s. Only assigned users can sign in from their companion device.": "Выберите, кто может использовать %1$s. Войти с устройства-компаньона могут только назначенные пользователи.",
 		"Clear": "Очистить",
+		"Click to choose a transfer file": "Нажмите, чтобы выбрать файл переноса",
 		"Client": "Подопечный",
 		"Client ID": "ID подопечного",
 		"Client log": "Журнал подопечного",
@@ -333,7 +335,9 @@
 		"License overview": "Обзор лицензии",
 		"License removed.": "Лицензия удалена.",
 		"License saved successfully.": "Лицензия сохранена.",
+		"License saved, but it has expired. Please renew your license.": "Лицензия сохранена, но срок её действия истёк. Пожалуйста, продлите лицензию.",
 		"License signature cannot be verified": "Подпись лицензии не проверяется",
+		"License signature could not be verified. Please check that you copied the complete, unchanged key.": "Не удалось проверить подпись лицензии. Убедитесь, что вы скопировали ключ полностью и без изменений.",
 		"License update in progress.": "Выполняется обновление лицензии.",
 		"Licensed companion seats": "Лицензированные места компаньона",
 		"Link a company": "Связать компанию",
@@ -399,6 +403,7 @@
 		"No data.": "Нет данных.",
 		"No devices registered yet.": "Устройства пока не зарегистрированы.",
 		"No entries yet.": "Записей пока нет.",
+		"No file chosen": "Файл не выбран",
 		"No leads yet.": "Ведущих пока нет.",
 		"No license yet": "Лицензии пока нет",
 		"No license — companion app is locked": "Нет лицензии — приложение-компаньон заблокировано",
@@ -445,6 +450,7 @@
 		"Open support page": "Открыть страницу поддержки",
 		"Open the privacy register app": "Открыть приложение реестра конфиденциальности",
 		"Open — every Nextcloud user": "Открыто — каждый пользователь Nextcloud",
+		"or drag and drop the .nctransfer file here": "или перетащите файл .nctransfer сюда",
 		"Organisation": "Организация",
 		"Organisation license": "Лицензия организации",
 		"Other": "Другое",
@@ -622,6 +628,8 @@
 		"the companion apps": "приложения-компаньоны",
 		"The invoicing app is not enabled.": "Приложение для выставления счетов не включено.",
 		"The invoicing app rejected the draft.": "Приложение для выставления счетов отклонило черновик.",
+		"The license key format is invalid. Please paste the complete key as a single line.": "Недопустимый формат лицензионного ключа. Вставьте полный ключ одной строкой.",
+		"The license key is invalid. Please check the key and try again.": "Лицензионный ключ недействителен. Проверьте ключ и повторите попытку.",
 		"The linked company has no billing customer.": "У связанной компании нет клиента для выставления счетов.",
 		"The linked company is no longer available — ask an admin to check the link.": "Связанная компания больше недоступна — попросите администратора проверить связь.",
 		"the mobile companion app": "мобильное приложение-компаньон",
@@ -708,5 +716,6 @@
 		"You selected %1$d people but only %2$d seats remain. Only free seats will be assigned.": "Вы выбрали %1$d человек, но осталось только %2$d мест. Будут назначены только свободные места.",
 		"Your license expires within 30 days. Contact your vendor to renew.": "Срок действия вашей лицензии истекает в течение 30 дней. Обратитесь к поставщику для продления.",
 		"Zentrale": "Центральный офис"
-	}
+	},
+	"pluralForm": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
 }
