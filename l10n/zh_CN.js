@@ -300,7 +300,7 @@ OC.L10N.register(
 	"License signature cannot be verified" : "无法验证许可证签名",
 	"License signature could not be verified. Please check that you copied the complete, unchanged key." : "无法验证许可证签名。请检查您是否复制了完整且未更改的密钥。",
 	"License update in progress." : "许可证更新进行中。",
-	"Licensed companion seats" : "已授权配套席位",
+	"Licensed companion seats" : "已许可配套席位",
 	"Link a company" : "关联公司",
 	"Link a CustomerCheck company to this client first." : "请先为此客户关联一个 CustomerCheck 公司。",
 	"Link removed." : "关联已移除。",
