@@ -13,7 +13,7 @@
 	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
 	<summary lang="nl">Documenteer zorgroutes en bezoeken in uw Nextcloud met offline bezoekpakketten, een dekkingsoverzicht en een journaal dat manipulatie aantoont</summary>
 	<summary lang="it">Documenti tour e visite di assistenza nella Sua Nextcloud con pacchetti visita offline, quadro di copertura e registro a prova di manomissione.</summary>
-	<summary lang="pl">Mobilna dokumentacja opieki: trasy, pakiety wizyt, dziennik odporny na manipulacje, tablica pokrycia</summary>
+	<summary lang="pl">Proszę dokumentować trasy i wizyty opieki w Państwa Nextcloud dzięki pakietom wizyt offline, tablicy pokrycia oraz dziennikowi odpornemu na manipulacje.</summary>
 	<summary lang="sv">Mobil vårddokumentation: rundor, besökspaket, manipuleringssäker journal, täckningstavla</summary>
 	<summary lang="nb">Mobil omsorgsdokumentasjon: turer, besøkspakker, manipulasjonssikker journal, dekningstavle</summary>
 	<summary lang="pt">Documentação de cuidados móvel: rondas, pacotes de visita, diário inviolável, quadro de cobertura</summary>
@@ -345,34 +345,34 @@ En lucka i flödet på en riktig runda? Öppna ett GitHub-ärende (https://githu
 - MySQL eller PostgreSQL
 	]]></description>
 	<description lang="pl"><![CDATA[
-# CareCheck: trasy, wizyty i dokumentacja opieki na własnym serwerze
+# Dokumentowanie tras, wizyt i pracy opiekuńczej na Państwa własnym serwerze
 
-Zespoły opieki domowej prowadzą tu swój dzień: cykliczne szablony tras, które stają się prawdziwymi trasami dziennymi, tablica pokrycia pokazująca każdy przystanek i każdego opiekuna na pierwszy rzut oka, pakiety wizyt offline dla pracy w terenie (zrzut planu, lista zadań, notatki, zdjęcia, podpis) oraz dziennik odporny na manipulacje, który dowodzi, co się stało, kiedy i przez kogo.
+Proszę prowadzić ambulatoryjne trasy i wizyty opieki w CareCheck dzięki cyklicznym szablonom tras, które stają się rzeczywistymi trasami dziennymi, tablicy pokrycia pokazującej każdy przystanek i każdą osobę opiekującą się na pierwszy rzut oka, pakietom wizyt offline-first do pracy w terenie (migawka planu, lista zadań kontrolnych, notatki, zdjęcia, podpis) oraz dziennikowi odpornemu na manipulacje, który dowodzi, co się wydarzyło, kiedy i przez kogo.
 
-Dokumentacja klientów pozostaje zaszyfrowana na Waszym Nextcloud. Wizyty zastępcze przez dostęp awaryjny są rejestrowane i kontrolowane, nigdy po cichu.
+Dokumentację klientów proszę przechowywać w zaszyfrowanej postaci w Państwa Nextcloud oraz rejestrować wizyty zastępcze i poddawać je audytowi dzięki dostępowi awaryjnemu — nigdy po cichu.
 
-## Dlaczego służby opieki go instalują
+## Dlaczego podmioty opieki instalują tę aplikację
 
-- **Tablica pokrycia**: każdy przystanek dziś: zaplanowany, niepokryty, w toku, zrobiony; nieprzypisane przystanki od razu się odznaczają
-- **Trasy, które powstają same**: tygodniowe szablony z regułami dni tygodnia stają się trasami dziennymi; przypisujcie i zmieniajcie obsadę w sekundy
-- **Pakiety wizyt dla terenu**: offline-first: zrzut planu, checklist, notatki, zdjęcia, podpis klienta
-- **Dziennik odporny na manipulacje**: rejestr append-only, powiązany haszem, z zewnętrzną kotwicą czasową
-- **Zaszyfrowana dokumentacja klientów**: karta, plan opieki, historia klienta i zdjęcia na klienta
-- **Dostęp awaryjny dla zastępstw**: zastępujący opiekun widzi to, co musi, skontrolowane i widoczne później
-- **Eksporty gotowe do rozliczenia**: wykaz świadczeń jako CSV/PDF, dane rozliczeniowe jako JSON/XML; wyślijcie projekt prosto do aplikacji fakturowej
-- **Plany opieki z katalogu**: wielorazowy katalog zadań na klienta
+- **Widzenie każdego przystanku na tablicy pokrycia**: zaplanowane, niepokryte, w toku lub wykonane dzisiaj, a nieprzypisane przystanki pojawiają się natychmiast
+- **Przekształcanie szablonów w trasy dzienne**: tygodniowe szablony z zasadami dni tygodnia stają się trasami dziennymi; przypisywanie i ponowne przypisywanie w kilka sekund
+- **Zabieranie pakietów wizyt w teren**: praca offline-first z migawką planu, listą zadań kontrolnych, notatkami, zdjęciami i podpisem klienta
+- **Dowód wizyt w dzienniku odpornym na manipulacje**: rejestr tylko dopisywalny, połączony łańcuchem hashy, z zewnętrznym zakotwiczeniem czasu
+- **Przechowywanie zaszyfrowanej dokumentacji klientów**: karta, plan opieki, dziennik klienta i zdjęcia dla każdego klienta
+- **Obsługa wizyt zastępczych dzięki dostępowi awaryjnemu**: zastępująca osoba opiekująca się widzi to, co musi, przy audycie i widoczności po fakcie
+- **Eksportowanie rejestrów gotowych do rozliczenia**: eksport dokumentacji świadczeń jako CSV/PDF i danych rozliczeniowych jako JSON/XML; wysyłanie projektu bezpośrednio do aplikacji fakturowej
+- **Tworzenie planów opieki z katalogu**: wielokrotnego użycia katalog zadań dla każdego klienta
 
-**Darmowa aplikacja webowa AGPL.** Natywny companion (tryby pracownika i członka sparowanego) jest licencjonowany osobno. Aplikacja webowa nigdy nie jest płatna.
+Proszę korzystać z aplikacji webowej bezpłatnie — bez opłaty licencyjnej (AGPL). Natywne aplikacje mobilne i terminalowe (tryby pracownika i sparowanego członka) proszę licencjonować oddzielnie; aplikacja webowa nigdy nie jest blokowana.
 
-## Jasne granice
+## Jasne ograniczenia
 
-- CareCheck dokumentuje pracę opiekuńczą. Nie zastępuje formatów kontroli właściwych dla płatników ani porady prawnej.
-- Dane rozliczeniowe są eksportowane, nie rozliczane. Brak rozliczeń z kasą chorych na żywo w aplikacji.
+- CareCheck dokumentuje pracę opiekuńczą. Nie zastępuje formatów audytu właściwych dla płatników ani porady prawnej.
+- Dane rozliczeniowe są eksportowane, nie rozliczane. Brak rozliczeń ubezpieczeniowych na żywo wewnątrz aplikacji.
 - Zadeklarowane bazy danych: MySQL i PostgreSQL.
 
-## Chętnie usłyszymy opinię
+## Zapraszamy do przesyłania opinii
 
-Luka w przebiegu na prawdziwej trasie? Otwórzcie issue na GitHubie (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) lub napiszcie na info@software-by-design.de.
+Brak w przebiegu na rzeczywistej trasie? Proszę otworzyć GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) lub napisać na adres info@software-by-design.de.
 
 ## Wymagania
 
