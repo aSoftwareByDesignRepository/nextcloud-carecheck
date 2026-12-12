@@ -15,7 +15,7 @@
 	<summary lang="it">Documenti tour e visite di assistenza nella Sua Nextcloud con pacchetti visita offline, quadro di copertura e registro a prova di manomissione.</summary>
 	<summary lang="pl">Proszę dokumentować trasy i wizyty opieki w Państwa Nextcloud dzięki pakietom wizyt offline, tablicy pokrycia oraz dziennikowi odpornemu na manipulacje.</summary>
 	<summary lang="sv">Dokumentera vårdronder och besök i er Nextcloud med offline-besökspaket, en täckningstavla och en manipulationssäker journal.</summary>
-	<summary lang="nb">Mobil omsorgsdokumentasjon: turer, besøkspakker, manipulasjonssikker journal, dekningstavle</summary>
+	<summary lang="nb">Dokumenter omsorgsturer og besøk i deres Nextcloud med offline besøkspakker, en dekningstavle og en manipulasjonssikker journal</summary>
 	<summary lang="pt">Documentem rondas e visitas de cuidados no vosso Nextcloud com pacotes de visita offline, um quadro de cobertura e um diário à prova de adulteração.</summary>
 	<summary lang="tr">Mobil bakım belgelendirmesi: turlar, ziyaret paketleri, kurcalanmaya dayanıklı günlük, kapsama panosu</summary>
 	<summary lang="ru">Мобильная документация ухода: маршруты, пакеты визитов, защищённый от подделки журнал, доска покрытия</summary>
@@ -273,34 +273,34 @@ Detetaram uma lacuna de fluxo numa ronda real? Abram um GitHub Issue (https://gi
 - MySQL ou PostgreSQL
 	]]></description>
 	<description lang="nb"><![CDATA[
-# CareCheck: turer, besøk og omsorgsdokumentasjon på deres egen server
+# Dokumenter turer, besøk og omsorgsarbeid på deres egen server
 
-Ambulante omsorgsteam styrer dagen sin her: tilbakevendende turmaler som blir ekte dagsturer, en dekningstavle som viser hvert stopp og hver omsorgsarbeider med ett blikk, offline-første besøkspakker for feltet (plan-snapshot, oppgaveliste, notater, bilder, signatur) og en manipulasjonssikker journal som beviser hva som skjedde, når og av hvem.
+Kjør ambulante omsorgsturer og besøk i CareCheck med tilbakevendende turmaler som blir virkelige dagsturer, en dekningstavle som viser hvert stopp og hver omsorgsperson med ett blikk, offline-første besøkspakker for feltarbeidet (planøyeblikksbilde, oppgavesjekkliste, notater, bilder, signatur) og en manipulasjonssikker journal som dokumenterer hva som skjedde, når det skjedde, og av hvem.
 
-Klientjournaler blir liggende kryptert på deres Nextcloud. Vikarbesøk via nødtilgang logges og kontrolleres, aldri lydløst.
+Oppbevar klientjournaler kryptert på deres Nextcloud, og loggfør og kontroller dekningsbesøk gjennom nødtilgang — aldri i stillhet.
 
 ## Derfor installerer omsorgstjenester den
 
-- **Dekningstavle**: hvert stopp i dag: planlagt, udekket, pågår, ferdig; ubesatte stopp dukker straks opp
-- **Turer som materialiserer seg**: ukentlige maler med ukedagsregler blir dagsturer; tildel og beman om på sekunder
-- **Besøkspakker for feltet**: offline-først: plan-snapshot, sjekkliste, notater, bilder, klientsignatur
-- **Manipulasjonssikker journal**: append-only, hash-kjedet register med ekstern tidsstempel-forankring
-- **Krypterte klientjournaler**: journal, omsorgsplan, klientforløp og bilder per klient
-- **Nødtilgang ved vikardekning**: vikaren ser det som trengs, kontrollert og synlig etterpå
-- **Faktureringsklare eksporter**: ytelsesbilag som CSV/PDF, faktureringsdata som JSON/XML; send et utkast rett til faktura-appen
-- **Katalogdrevne omsorgsplaner**: gjenbrukbar oppgavekatalog per klient
+- **Se hvert stopp på dekningstavlen**: planlagt, udekket, pågår eller ferdig i dag, med ubesatte stopp som dukker opp umiddelbart
+- **Gjør maler om til dagsturer**: ukentlige maler med ukedagsregler blir dagsturer; tildel og omfordel på sekunder
+- **Ta besøkspakker med ut i feltet**: arbeid offline-først med planøyeblikksbilde, oppgavesjekkliste, notater, bilder og klientsignatur
+- **Dokumenter besøk i en manipulasjonssikker journal**: før et register som bare kan tilføyes og er hash-kjedet, med ekstern tidsstempelforankring
+- **Oppbevar krypterte klientjournaler**: oppbevar journalen, omsorgsplanen, klientloggen og bildene per klient
+- **Dekk besøk gjennom nødtilgang**: la en vikarierende omsorgsperson se det vedkommende må, kontrollert og synlig i etterkant
+- **Eksporter faktureringsklare data**: eksporter tjenesteregistreringen som CSV/PDF og faktureringsdata som JSON/XML; send et utkast direkte til fakturaappen
+- **Bygg omsorgsplaner fra en katalog**: bruk en gjenbrukbar oppgavekatalog per klient
 
-**Gratis AGPL-webapp.** Den native følgesvennen (arbeider- og paret-medlem-modi) lisensieres separat. Webappen er aldri bak betalingsmur.
+Bruk nettappen gratis — ingen lisensavgift (AGPL). Lisensier de native mobil-/terminalappene (modi for arbeidstaker og parede medlemmer) separat; nettappen sperres aldri bak betalingsmur.
 
 ## Klare grenser
 
 - CareCheck dokumenterer omsorgsarbeid. Den erstatter ikke betalerspesifikke revisjonsformater eller juridisk rådgivning.
-- Faktureringsdata eksporteres, ikke avregnes. Ingen direkte helseforsikringsavregning i appen.
-- Erklærte databaser: MySQL og PostgreSQL.
+- Faktureringsdata eksporteres, de avregnes ikke. Ingen direkte forsikringsavregning inne i appen.
+- Deklarerte databaser: MySQL og PostgreSQL.
 
-## Tilbakemelding velkommen
+## Tilbakemeldinger er velkomne
 
-Et hull i flyten på en ekte tur? Åpne et GitHub-issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) eller skriv til info@software-by-design.de.
+Mangler en arbeidsflyt på en virkelig tur noe? Åpne et GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) eller skriv til info@software-by-design.de.
 
 ## Krav
 
