@@ -16,7 +16,7 @@
 	<summary lang="pl">Proszę dokumentować trasy i wizyty opieki w Państwa Nextcloud dzięki pakietom wizyt offline, tablicy pokrycia oraz dziennikowi odpornemu na manipulacje.</summary>
 	<summary lang="sv">Mobil vårddokumentation: rundor, besökspaket, manipuleringssäker journal, täckningstavla</summary>
 	<summary lang="nb">Mobil omsorgsdokumentasjon: turer, besøkspakker, manipulasjonssikker journal, dekningstavle</summary>
-	<summary lang="pt">Documentação de cuidados móvel: rondas, pacotes de visita, diário inviolável, quadro de cobertura</summary>
+	<summary lang="pt">Documentem rondas e visitas de cuidados no vosso Nextcloud com pacotes de visita offline, um quadro de cobertura e um diário à prova de adulteração.</summary>
 	<summary lang="tr">Mobil bakım belgelendirmesi: turlar, ziyaret paketleri, kurcalanmaya dayanıklı günlük, kapsama panosu</summary>
 	<summary lang="ru">Мобильная документация ухода: маршруты, пакеты визитов, защищённый от подделки журнал, доска покрытия</summary>
 	<summary lang="zh-hans">移动护理记录：巡访路线、访视包、防篡改日志、覆盖看板</summary>
@@ -237,34 +237,34 @@ Gerçek bir turda akış boşluğu mu var? Bir GitHub sorunu açın (https://git
 - MySQL veya PostgreSQL
 	]]></description>
 	<description lang="pt"><![CDATA[
-# CareCheck: rondas, visitas e documentação de cuidados no vosso servidor
+# Documentem rondas, visitas e trabalho de cuidados no vosso próprio servidor
 
-As equipas de cuidados domiciliários gerem aqui o seu dia: modelos de ronda recorrentes que se tornam rondas diárias reais, um quadro de cobertura que mostra cada paragem e cada cuidador num relance, pacotes de visita offline para o terreno (snapshot do plano, lista de tarefas, notas, fotos, assinatura) e um diário inviolável que prova o que aconteceu, quando e por quem.
+Giram rondas e visitas de cuidados ambulatórios no CareCheck com modelos de ronda recorrentes que se tornam rondas diárias reais, um quadro de cobertura que mostra cada paragem e cada cuidador num relance, pacotes de visita offline-first para o terreno (snapshot do plano, lista de tarefas, notas, fotografias, assinatura) e um diário à prova de adulteração que comprova o que aconteceu, quando e por quem.
 
-Os processos dos clientes ficam cifrados no vosso Nextcloud. As visitas de cobertura por acesso de emergência são registadas e auditadas, nunca em silêncio.
+Mantenham os registos dos clientes cifrados no vosso Nextcloud, e registem e auditem as visitas de cobertura através de acesso break-glass — nunca em silêncio.
 
-## Porque os serviços de cuidados a instalam
+## Porque é que os serviços de cuidados o instalam
 
-- **Quadro de cobertura**: cada paragem de hoje: planeada, descoberta, em curso, feita; paragens por atribuir saltam à vista
-- **Rondas que se concretizam**: modelos semanais com regras por dia tornam-se rondas diárias; atribuam e reatribuam em segundos
-- **Pacotes de visita para o terreno**: offline primeiro: snapshot do plano, checklist, notas, fotos, assinatura do cliente
-- **Diário inviolável**: registo append-only, encadeado por hash, com âncora de carimbo temporal externa
-- **Processos de clientes cifrados**: processo, plano de cuidados, histórico do cliente e fotos por cliente
-- **Acesso de emergência para coberturas**: o cuidador que cobre vê o que precisa, auditado e visível depois
-- **Exportações prontas para faturação**: mapa de serviços em CSV/PDF, dados de faturação em JSON/XML; enviem um rascunho direto para a app de faturação
-- **Planos de cuidados por catálogo**: um catálogo de tarefas reutilizável por cliente
+- **Vejam cada paragem no quadro de cobertura**: planeada, descoberta, em curso ou concluída hoje, com as paragens não atribuídas a surgirem imediatamente
+- **Transformem modelos em rondas diárias**: modelos semanais com regras por dia da semana tornam-se rondas diárias; atribuam e reatribuam em segundos
+- **Levem pacotes de visita para o terreno**: trabalhem offline-first com um snapshot do plano, lista de tarefas, notas, fotografias e assinatura do cliente
+- **Comprovem visitas num diário à prova de adulteração**: mantenham um registo apenas de adição, encadeado por hash, com ancoragem externa de carimbo temporal
+- **Guardem registos de clientes cifrados**: mantenham o processo, o plano de cuidados, o histórico do cliente e as fotografias por cliente
+- **Cubram visitas através de acesso break-glass**: permitam que um cuidador em cobertura veja apenas o que precisa de ver, auditado e visível depois
+- **Exportem registos prontos para faturação**: exportem o mapa de serviços em CSV/PDF e os dados de faturação em JSON/XML; enviem um rascunho diretamente para a aplicação de faturação
+- **Criem planos de cuidados a partir de um catálogo**: utilizem um catálogo de tarefas reutilizável por cliente
 
-**App web AGPL gratuita.** O companheiro nativo (modos trabalhador e membro associado) é licenciado à parte. A app web nunca é paga.
+Utilizem a aplicação web gratuitamente — sem taxa de licença (AGPL). Licenciem separadamente as aplicações móveis e de terminal nativas (modos trabalhador e membro associado); a aplicação web nunca é bloqueada por uma licença.
 
 ## Limites claros
 
-- A CareCheck documenta o trabalho de cuidados. Não substitui formatos de auditoria próprios dos pagadores nem aconselhamento jurídico.
-- Os dados de faturação são exportados, não liquidados. Sem faturação a seguradoras em direto na app.
+- O CareCheck documenta o trabalho de cuidados. Não substitui formatos de auditoria próprios dos pagadores nem aconselhamento jurídico.
+- Os dados de faturação são exportados, não liquidados. Não existe faturação a seguradoras em direto dentro da aplicação.
 - Bases de dados declaradas: MySQL e PostgreSQL.
 
 ## O vosso feedback é bem-vindo
 
-Uma falha no fluxo numa ronda real? Abram um issue no GitHub (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou escrevam para info@software-by-design.de.
+Detetaram uma lacuna de fluxo numa ronda real? Abram um GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou escrevam para info@software-by-design.de.
 
 ## Requisitos
 
