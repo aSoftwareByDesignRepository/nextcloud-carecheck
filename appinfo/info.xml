@@ -19,7 +19,7 @@
 	<summary lang="pt">Documentem rondas e visitas de cuidados no vosso Nextcloud com pacotes de visita offline, um quadro de cobertura e um diário à prova de adulteração.</summary>
 	<summary lang="tr">Belgeleyin bakım turlarınızı ve ziyaretlerinizi Nextcloud'unuzda; çevrimdışı ziyaret paketleri, kapsama panosu ve kurcalanmaya dayanıklı günlükle birlikte kullanın.</summary>
 	<summary lang="ru">Документируйте маршруты ухода и визиты в вашем Nextcloud с офлайн-пакетами визитов, доской покрытия и журналом с защитой от подделки.</summary>
-	<summary lang="zh-hans">移动护理记录：巡访路线、访视包、防篡改日志、覆盖看板</summary>
+	<summary lang="zh-hans">在您的 Nextcloud 中记录护理巡访和探访，并通过离线探访包、覆盖看板和防篡改日志留存工作凭证</summary>
 	<summary lang="zh-hant">行動護理記錄：巡訪路線、訪視包、防竄改日誌、涵蓋看板</summary>
 	<description><![CDATA[
 # Document tours, visits and care work on your own server
@@ -129,34 +129,34 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - MySQL 或 PostgreSQL
 	]]></description>
 	<description lang="zh-hans"><![CDATA[
-# CareCheck: 在您自己的服务器上完成巡访、探视与护理记录
+# 在您自己的服务器上记录巡访、探访和护理工作
 
-上门护理团队在这里管理一天的工作：可复用的路线模板生成真实的每日巡访，覆盖看板一眼看清每个站点和每位护理员，面向外勤的离线访视包（计划快照、任务清单、备注、照片、签名），以及可证明何时何人做了什么的防篡改日志。
+使用 CareCheck 管理上门护理巡访和探访：让可重复使用的巡访模板生成真实的每日巡访，通过覆盖看板一览每个站点和每位护理员，携带离线优先的探访包开展外勤工作（包括计划快照、任务清单、备注、照片和签名），并通过防篡改日志证明发生了什么、何时发生以及由谁完成。
 
-客户档案在您的 Nextcloud 上保持加密。通过应急访问进行的代班访视会被记录并审计，绝不悄悄进行。
+在您的 Nextcloud 上加密保存客户记录，并通过应急访问记录和审计代班探访，从不悄无声息地进行。
 
 ## 护理机构为什么安装它
 
-- **覆盖看板**：今天的每个站点：已计划、未覆盖、进行中、已完成；未分配的站点立即显现
-- **自动成形的路线**：带星期规则的每周模板生成每日巡访；几秒内分配和调整
-- **外勤访视包**：离线优先：计划快照、任务清单、备注、照片、客户签名
-- **防篡改日志**：只追加、哈希链式记录，带外部时间戳锚定
-- **加密客户档案**：每位客户的档案、护理计划、病程记录与照片
-- **代班应急访问**：代班护理员看到必需的内容，经审计且事后可见
-- **可计费导出**：服务记录 CSV/PDF，计费数据 JSON/XML；草稿直接发送至开票应用
-- **目录驱动的护理计划**：每位客户一个可复用任务目录
+- **在覆盖看板上一览每个站点**：查看今天已计划、未覆盖、进行中或已完成的探访，并立即看到未分配的站点
+- **将模板转化为每日巡访**：使用带星期规则的每周模板生成每日巡访，并可快速分配和重新分配
+- **将探访包带入外勤工作**：离线优先地使用计划快照、任务清单、备注、照片和客户签名开展工作
+- **在防篡改日志中证明每次探访**：保存仅追加、哈希链式的记录，并进行外部时间戳锚定
+- **加密保存客户记录**：按客户保存记录、护理计划、客户日志和照片
+- **通过应急访问覆盖探访**：让代班护理员仅查看其必须查看的内容，并记录审计痕迹以便事后查阅
+- **导出可用于开票的记录**：将服务记录导出为 CSV/PDF，将开票数据导出为 JSON/XML，并可直接将草稿发送到开票应用
+- **利用目录制定护理计划**：为每位客户使用可复用的任务目录
 
-**免费的 AGPL 网页应用。** 原生配套应用（员工与配对成员模式）单独授权。网页应用永不收费。
+免费使用网页应用 — 无许可证费（AGPL）。原生移动和终端应用（员工模式与配对成员模式）须单独授权；网页应用从不设置收费门槛。
 
-## 明确的边界
+## 明确边界
 
-- CareCheck 记录护理工作。它不替代支付方特定的审计格式或法律意见。
-- 计费数据是导出而非结算。应用内没有实时保险结算。
-- 声明的数据库：MySQL 与 PostgreSQL。
+- CareCheck 记录护理工作。它不替代支付方特定的审计格式，也不提供法律意见。
+- 开票数据仅供导出，不在应用内结算。应用内不提供实时保险结算。
+- 声明支持的数据库：MySQL 和 PostgreSQL。
 
 ## 欢迎反馈
 
-真实巡访中遇到流程缺口？请在 GitHub 提 issue（https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues）或致信 info@software-by-design.de。
+在真实巡访中遇到流程缺口？请在 GitHub 提交 Issue（https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues），或致信 info@software-by-design.de。
 
 ## 环境要求
 
