@@ -6,8 +6,8 @@
 <info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
 	<id>carecheck</id>
 	<name>CareCheck</name>
-	<summary>Mobile care documentation: tours, visit bundles, tamper-evident journal, coverage board</summary>
-	<summary lang="de">Mobile Pflegedokumentation: Touren, Besuchsprotokolle, manipulationssicheres Journal, Zentrale-Tagesübersicht</summary>
+	<summary>Document care tours and visits in your Nextcloud with offline visit bundles, a coverage board and a tamper-evident journal</summary>
+	<summary lang="de">Dokumentieren Sie Pflege mobil: Touren, Besuchspakete, manipulationssicheres Journal und Übersicht zur Abdeckung</summary>
 	<summary lang="fr">Documentation de soins mobile : tournées, packs de visite, journal infalsifiable, tableau de couverture</summary>
 	<summary lang="es">Documentación de cuidados móvil: rutas, packs de visita, diario a prueba de manipulación, tablero de cobertura</summary>
 	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
@@ -22,24 +22,24 @@
 	<summary lang="zh-hans">移动护理记录：巡访路线、访视包、防篡改日志、覆盖看板</summary>
 	<summary lang="zh-hant">行動護理記錄：巡訪路線、訪視包、防竄改日誌、涵蓋看板</summary>
 	<description><![CDATA[
-# CareCheck: tours, visits and care documentation on your own server
+# Document tours, visits and care work on your own server
 
-Ambulatory care teams run their day here: recurring tour templates that become real daily tours, a coverage board that shows every stop and every caregiver at a glance, offline-first visit bundles for the field (plan snapshot, task checklist, notes, photos, signature), and a tamper-evident journal that proves what happened, when, and by whom.
+Run ambulatory care tours and visits in CareCheck with recurring tour templates that become real daily tours, a coverage board that shows every stop and every caregiver at a glance, offline-first visit bundles for the field (plan snapshot, task checklist, notes, photos, signature), and a tamper-evident journal that proves what happened, when, and by whom.
 
-Client records stay encrypted on your Nextcloud. Cover visits through break-glass access are logged and audited, never silent.
+Keep client records encrypted on your Nextcloud, and log and audit cover visits through break-glass access — never silently.
 
 ## Why care services install it
 
-- **Coverage board**: every stop today: planned, uncovered, in progress, done; unassigned stops surface immediately
-- **Tours that materialize**: weekly templates with weekday rules become daily tours; assign and reassign in seconds
-- **Visit bundles for the field**: offline-first: plan snapshot, task checklist, notes, photos, client signature
-- **Tamper-evident journal**: append-only, hash-chained record with external timestamp anchoring
-- **Encrypted client records**: record, care plan, client log and photos per client
-- **Break-glass cover access**: a covering caregiver sees what they must, audited and visible afterwards
-- **Billing-ready exports**: service record as CSV/PDF, billing data as JSON/XML; send a draft straight to the invoicing app
-- **Catalog-driven care plans**: a reusable task catalog per client
+- **See every stop on the coverage board**: planned, uncovered, in progress or done today, with unassigned stops surfacing immediately
+- **Turn templates into daily tours**: weekly templates with weekday rules become daily tours; assign and reassign in seconds
+- **Take visit bundles into the field**: work offline-first with a plan snapshot, task checklist, notes, photos and client signature
+- **Prove visits in a tamper-evident journal**: keep an append-only, hash-chained record with external timestamp anchoring
+- **Store encrypted client records**: keep the record, care plan, client log and photos per client
+- **Cover visits through break-glass access**: let a covering caregiver see what they must, audited and visible afterwards
+- **Export billing-ready records**: export the service record as CSV/PDF and billing data as JSON/XML; send a draft straight to the invoicing app
+- **Build care plans from a catalog**: use a reusable task catalog per client
 
-**Free AGPL web app.** The native companion (worker and paired-member modes) is licensed separately. The web app is never paywalled.
+Use the web app free of charge — no licence fee (AGPL). License the native mobile/terminal apps (worker and paired-member modes) separately; the web app is never paywalled.
 
 ## Clear limits
 
@@ -55,12 +55,11 @@ A workflow gap on a real tour? Open a GitHub Issue (https://github.com/aSoftware
 
 - Nextcloud 32–35
 - PHP 8.2–8.5
-- MySQL or PostgreSQL
-	]]></description>
+- MySQL or PostgreSQL]]></description>
 	<description lang="de"><![CDATA[
 # CareCheck: Touren, Besuche und Pflegedokumentation auf dem eigenen Server
 
-Ambulante Pflegedienste steuern hier ihren Tag: wiederkehrende Tourvorlagen, die zu echten Tagestouren werden, eine Zentrale-Tagesübersicht mit jedem Stopp und jeder Pflegekraft auf einen Blick, offline-taugliche Besuchspakete für draußen (Plan-Snapshot, Aufgabenliste, Notizen, Fotos, Unterschrift) und ein manipulationssicheres Journal, das beweist, was wann und durch wen passiert ist.
+Ambulante Pflegedienste steuern hier ihren Tag: wiederkehrende Tourvorlagen, die zu echten Tagestouren werden, eine zentrale Tagesübersicht mit jedem Stopp und jeder Pflegekraft im Überblick, offline nutzbare Besuchspakete für den Einsatz vor Ort (erfasster Planstand, Aufgabenliste, Notizen, Fotos, Unterschrift) und ein manipulationssicheres Journal, das beweist, was wann und durch wen passiert ist.
 
 Klientenakten bleiben verschlüsselt auf Ihrer Nextcloud. Vertretungsbesuche über den Notfall-Zugriff werden protokolliert und geprüft, niemals lautlos.
 
@@ -68,14 +67,14 @@ Klientenakten bleiben verschlüsselt auf Ihrer Nextcloud. Vertretungsbesuche üb
 
 - **Zentrale Tagesübersicht**: jeder Stopp heute: geplant, ungedeckt, läuft, erledigt; unzugewiesene Stopps fallen sofort auf
 - **Touren, die entstehen**: Wochenvorlagen mit Wochentagsregeln werden zu Tagestouren; in Sekunden zuweisen und umbesetzen
-- **Besuchspakete für draußen**: offline-first: Plan-Snapshot, Aufgabenliste, Notizen, Fotos, Klienten-Unterschrift
+- **Bereiten Sie Besuchspakete für den Einsatz vor Ort vor**: offline nutzbar mit erfasstem Planstand, Aufgabenliste, Notizen, Fotos und Unterschrift des Klienten
 - **Manipulationssicheres Journal**: append-only, hash-verkettetes Protokoll mit externem Zeitstempel-Anker
 - **Verschlüsselte Klientenakten**: Akte, Pflegeplan, Klientenverlauf und Fotos je Klient
-- **Notfall-Zugriff bei Vertretung**: die springende Kraft sieht, was sie braucht, geprüft und hinterher sichtbar
+- **Sichern Sie Vertretungen über den Notfallzugriff ab**: Die vertretende Pflegekraft sieht nur das Nötige; der Zugriff wird geprüft und bleibt hinterher sichtbar
 - **Abrechnungsfertige Exporte**: Leistungsnachweis als CSV/PDF, Abrechnungsdaten als JSON/XML; Entwurf direkt an die Rechnungs-App senden
 - **Katalogbasierte Pflegepläne**: wiederverwendbarer Aufgabenkatalog je Klient
 
-**Kostenlose AGPL-Web-App.** Der native Companion (Worker- und Paired-Member-Modi) ist separat lizenziert. Die Web-App ist niemals paywallt.
+**Kostenlose Web-App (AGPL).** Die native ergänzende Mobile-App (Modi für Mitarbeitende und gekoppelte Mitglieder) wird separat lizenziert. Die Web-App bleibt immer kostenfrei zugänglich.
 
 ## Klare Grenzen
 
