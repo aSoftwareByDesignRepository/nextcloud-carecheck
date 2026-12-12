@@ -11,7 +11,7 @@
 	<summary lang="fr">Documentez les tournées de soins et les visites dans votre Nextcloud avec des packs de visite hors ligne, un tableau de couverture et un journal infalsifiable</summary>
 	<summary lang="es">Documente rutas y visitas de cuidados en su Nextcloud con paquetes de visita sin conexión, un tablero de cobertura y un registro que evidencia cualquier manipulación.</summary>
 	<summary lang="da">Mobil plejedokumentation: ture, besøgspakker, manipulationssikkert journal, dækningstavle</summary>
-	<summary lang="nl">Mobiele zorgdocumentatie: routes, bezoekpakketten, fraudebestendig logboek, dekkingsoverzicht</summary>
+	<summary lang="nl">Documenteer zorgroutes en bezoeken in uw Nextcloud met offline bezoekpakketten, een dekkingsoverzicht en een journaal dat manipulatie aantoont</summary>
 	<summary lang="it">Documentazione di cura mobile: tour, pacchetti visita, registro a prova di manomissione, quadro di copertura</summary>
 	<summary lang="pl">Mobilna dokumentacja opieki: trasy, pakiety wizyt, dziennik odporny na manipulacje, tablica pokrycia</summary>
 	<summary lang="sv">Mobil vårddokumentation: rundor, besökspaket, manipuleringssäker journal, täckningstavla</summary>
@@ -417,34 +417,34 @@ Una lacuna di flusso su un tour reale? Aprite una issue su GitHub (https://githu
 - MySQL o PostgreSQL
 	]]></description>
 	<description lang="nl"><![CDATA[
-# CareCheck: routes, bezoeken en zorgdocumentatie op uw eigen server
+# Documenteer routes, bezoeken en zorgwerk op uw eigen server
 
-Ambulante zorgteams sturen hier hun dag: terugkerende routesjablonen die echte dagroutes worden, een dekkingsoverzicht met elke stop en elke zorgverlener in één oogopslag, offline bezoekpakketten voor buiten (planmomentopname, takenlijst, notities, foto's, handtekening) en een fraudebestendig logboek dat bewijst wat er wanneer en door wie is gebeurd.
+Beheer ambulante zorgroutes en bezoeken in CareCheck met terugkerende routesjablonen die echte dagroutes worden, een dekkingsoverzicht dat elke stop en elke zorgverlener in één oogopslag toont, offline-first bezoekpakketten voor in het veld (planmomentopname, takenlijst, notities, foto’s en handtekening) en een journaal dat manipulatie aantoont en bewijst wat er is gebeurd, wanneer en door wie.
 
-Cliëntdossiers blijven versleuteld op uw Nextcloud. Waarnemingsbezoeken via de noodtoegang worden gelogd en gecontroleerd, nooit stil.
+Bewaar cliëntgegevens versleuteld op uw Nextcloud en log en controleer waarnemingsbezoeken via noodtoegang — nooit in het geheim.
 
-## Waarom zorgdiensten het installeren
+## Waarom zorgdiensten de app installeren
 
-- **Dekkingsoverzicht**: elke stop vandaag: gepland, ongedekt, loopt, klaar; niet-toegewezen stops vallen meteen op
-- **Routes die ontstaan**: weeksjablonen met weekdagregels worden dagroutes; in seconden toewijzen en herbekleden
-- **Bezoekpakketten voor buiten**: offline-first: planmomentopname, checklist, notities, foto's, cliënthandtekening
-- **Fraudebestendig logboek**: append-only, hash-gekoppeld register met externe tijdstempelverankering
-- **Versleutelde cliëntdossiers**: dossier, zorgplan, cliëntverloop en foto's per cliënt
-- **Noodtoegang bij waarneming**: de invallende kracht ziet wat nodig is, gecontroleerd en achteraf zichtbaar
-- **Factuurklare exports**: verrichtingenstaat als CSV/PDF, facturatiegegevens als JSON/XML; stuur een concept direct naar de factuur-app
-- **Catalogusgestuurde zorgplannen**: een herbruikbare takencatalogus per cliënt
+- **Zie elke stop op het dekkingsoverzicht**: vandaag gepland, ongedekt, bezig of klaar, en niet-toegewezen stops vallen onmiddellijk op
+- **Maak dagroutes van sjablonen**: weeksjablonen met weekdagregels worden dagroutes; wijs toe en wijs opnieuw toe in seconden
+- **Neem bezoekpakketten mee het veld in**: werk offline-first met een planmomentopname, takenlijst, notities, foto’s en handtekening van de cliënt
+- **Bewijs bezoeken in een journaal dat manipulatie aantoont**: bewaar een append-only, hash-geketend record met verankering via een externe tijdstempel
+- **Bewaar cliëntgegevens versleuteld**: bewaar per cliënt het dossier, het zorgplan, het cliëntlogboek en foto’s
+- **Dek bezoeken via noodtoegang**: laat een waarnemende zorgverlener zien wat die persoon moet zien, gecontroleerd en achteraf zichtbaar
+- **Exporteer factuurklare gegevens**: exporteer het verrichtingenoverzicht als CSV/PDF en factuurgegevens als JSON/XML; stuur een concept rechtstreeks naar de factuurapp
+- **Stel zorgplannen samen uit een catalogus**: gebruik een herbruikbare takencatalogus per cliënt
 
-**Gratis AGPL-webapp.** De native companion (werker- en gekoppeld-lid-modi) is apart gelicenseerd. De webapp zit nooit achter een betaalmuur.
+Gebruik de webapp gratis — geen licentiekosten (AGPL). Licentieer de native mobiele en terminal-apps (modi voor medewerkers en gekoppelde leden) apart; de webapp is nooit achter een betaalmuur geplaatst.
 
 ## Duidelijke grenzen
 
-- CareCheck documenteert zorgwerk. Het vervangt geen verzekeraarsspecifieke controleformaten of juridisch advies.
-- Facturatiegegevens worden geëxporteerd, niet afgerekend. Geen live zorgverzekeraar-afrekening in de app.
-- Aangegeven databases: MySQL en PostgreSQL.
+- CareCheck documenteert zorgwerk. Het vervangt geen auditspecifieke formaten van zorgverzekeraars en geen juridisch advies.
+- Factuurgegevens worden geëxporteerd, niet afgerekend. Er vindt geen live afrekening met zorgverzekeraars plaats in de app.
+- Gedeclareerde databases: MySQL en PostgreSQL.
 
 ## Feedback welkom
 
-Een gat in de flow op een echte route? Open een GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) of schrijf naar info@software-by-design.de.
+Ontbreekt er een stap in de workflow op een echte route? Open een GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) of schrijf naar info@software-by-design.de.
 
 ## Vereisten
 
