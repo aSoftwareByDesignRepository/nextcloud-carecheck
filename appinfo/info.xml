@@ -26,7 +26,7 @@
 
 Run ambulatory care tours and visits in CareCheck with recurring tour templates that become real daily tours, a coverage board that shows every stop and every caregiver at a glance, offline-first visit bundles for the field (plan snapshot, task checklist, notes, photos, signature), and a tamper-evident journal that proves what happened, when, and by whom.
 
-Keep client records encrypted on your Nextcloud, and log and audit cover visits through break-glass access — never silently.
+Keep client records encrypted on your Nextcloud. Cover visits through break-glass access are logged and audited, never silently.
 
 ## Why care services install it
 
@@ -39,7 +39,7 @@ Keep client records encrypted on your Nextcloud, and log and audit cover visits 
 - **Export billing-ready records**: export the service record as CSV/PDF and billing data as JSON/XML; send a draft straight to the invoicing app
 - **Build care plans from a catalog**: use a reusable task catalog per client
 
-Use the web app free of charge — no licence fee (AGPL). License the native mobile/terminal apps (worker and paired-member modes) separately; the web app is never paywalled.
+Use the web app free of charge, with no licence fee (AGPL). License the native mobile/terminal apps (worker and paired-member modes) separately; the web app is never paywalled.
 
 ## Clear limits
 
@@ -97,7 +97,7 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 
 在 CareCheck 中執行居家照護巡訪與訪視：可重複使用的巡訪範本會變成真正的每日巡訪，涵蓋總覽可一眼看見每個站點與每位照護人員，面向外勤的離線優先訪視包（計畫快照、任務清單、備註、照片、簽名），以及能證明何時、何人做了什麼的防竄改日誌。
 
-讓個案記錄在您的 Nextcloud 上加密保存，並透過緊急代班存取記錄與稽核代班訪視—絕不無聲無息地進行。
+讓個案記錄在您的 Nextcloud 上加密保存，並透過緊急代班存取記錄與稽核代班訪視，絕不無聲無息地進行。
 
 ## 照護服務為什麼安裝它
 
@@ -110,7 +110,7 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - **匯出可供計費的記錄**：將服務記錄匯出為 CSV/PDF，將計費資料匯出為 JSON/XML；可將草稿直接送到開票應用程式
 - **以目錄建立照護計畫**：使用每位個案專屬的可重複使用任務目錄
 
-使用網頁應用程式免費 — 無授權費（AGPL）。原生移動與終端應用（工作人員與已配對成員模式）另行授權；網頁應用程式永不設限。
+免費使用網頁應用程式，無需授權費（AGPL）。原生移動與終端應用（工作人員與已配對成員模式）另行授權；網頁應用程式永不設限。
 
 ## 明確邊界
 
@@ -146,7 +146,7 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - **导出可用于开票的记录**：将服务记录导出为 CSV/PDF，将开票数据导出为 JSON/XML，并可直接将草稿发送到开票应用
 - **利用目录制定护理计划**：为每位客户使用可复用的任务目录
 
-免费使用网页应用 — 无许可证费（AGPL）。原生移动和终端应用（员工模式与配对成员模式）须单独授权；网页应用从不设置收费门槛。
+免费使用网页应用，无需许可证费（AGPL）。原生移动和终端应用（员工模式与配对成员模式）须单独授权；网页应用从不设置收费门槛。
 
 ## 明确边界
 
@@ -170,7 +170,7 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 
 Ведите маршруты и визиты выездного ухода в CareCheck с регулярными шаблонами маршрутов, которые становятся настоящими дневными маршрутами, с доской покрытия, показывающей каждую остановку и каждого сотрудника с одного взгляда, с офлайн-пакетами визитов для работы на выезде (снимок плана, список задач, заметки, фотографии, подпись) и с журналом, защищённым от подделки, который доказывает, что произошло, когда и кем.
 
-Храните карты клиентов в зашифрованном виде в вашем Nextcloud, а визиты по замещению через аварийный доступ фиксируйте и проверяйте — никогда молча.
+Храните карты клиентов в зашифрованном виде в вашем Nextcloud, а визиты по замещению через аварийный доступ фиксируйте и проверяйте, никогда не оставляя их незамеченными.
 
 ## Почему службы ухода его устанавливают
 
@@ -180,10 +180,10 @@ Eine Lücke im Ablauf auf einer echten Tour? Öffnen Sie ein GitHub Issue (https
 - **Доказывайте визиты в журнале, защищённом от подделки**: ведите реестр, доступный только для добавления, с цепочкой хэшей и внешней привязкой времени
 - **Храните зашифрованные карты клиентов**: храните в отдельных записях карту клиента, план ухода, журнал по клиенту и фотографии
 - **Покрывайте визиты через аварийный доступ**: замещающий сотрудник видит только то, что ему нужно, при этом доступ проверяется и впоследствии остаётся видимым
-- **Экспортируйте записи, готовые к выставлению счёта**: экспортируйте акт услуг в CSV/PDF, а данные для счёта — в JSON/XML; отправляйте черновик прямо в приложение для счетов
+- **Экспортируйте записи, готовые к выставлению счёта**: экспортируйте акт услуг в CSV/PDF, а данные для счёта в JSON/XML; отправляйте черновик прямо в приложение для счетов
 - **Создавайте планы ухода по каталогу**: используйте переиспользуемый каталог задач для каждого клиента
 
-Используйте веб-приложение бесплатно — без лицензионного сбора (AGPL). Нативные мобильные и терминальные приложения (режимы сотрудника и связанного участника) лицензируйте отдельно; веб-приложение никогда не закрывается платным доступом.
+Используйте веб-приложение бесплатно, без лицензионного сбора (AGPL). Нативные мобильные и терминальные приложения (режимы сотрудника и связанного участника) лицензируйте отдельно; веб-приложение никогда не закрывается платным доступом.
 
 ## Чёткие границы
 
@@ -219,7 +219,7 @@ Müşteri kayıtlarınızı Nextcloud'unuzda şifreli tutun ve vekâlet ziyaretl
 - **Faturalandırmaya hazır kayıtları dışa aktarın**: hizmet kaydını CSV/PDF ve faturalandırma verilerini JSON/XML olarak dışa aktarın; taslağı doğrudan faturalama uygulamasına gönderin
 - **Bakım planlarını katalogdan oluşturun**: müşteri başına yeniden kullanılabilir görev kataloğu kullanın
 
-Web uygulamasını ücretsiz kullanın — lisans ücreti yok (AGPL). Yerli mobil ve terminal uygulamalarını (çalışan ve eşli üye modlarıyla) ayrıca lisanslayın; web uygulaması asla ücretli erişime kapatılmaz.
+Web uygulamasını ücretsiz kullanın; lisans ücreti yok (AGPL). Yerli mobil ve terminal uygulamalarını (çalışan ve eşli üye modlarıyla) ayrıca lisanslayın; web uygulaması asla ücretli erişime kapatılmaz.
 
 ## Net sınırlar
 
@@ -242,7 +242,7 @@ Gerçek bir turda iş akışı boşluğu mu var? Bir GitHub Issue açın (https:
 
 Giram rondas e visitas de cuidados ambulatórios no CareCheck com modelos de ronda recorrentes que se tornam rondas diárias reais, um quadro de cobertura que mostra cada paragem e cada cuidador num relance, pacotes de visita offline-first para o terreno (snapshot do plano, lista de tarefas, notas, fotografias, assinatura) e um diário à prova de adulteração que comprova o que aconteceu, quando e por quem.
 
-Mantenham os registos dos clientes cifrados no vosso Nextcloud, e registem e auditem as visitas de cobertura através de acesso break-glass — nunca em silêncio.
+Mantenham os registos dos clientes cifrados no vosso Nextcloud, e registem e auditem as visitas de cobertura através de acesso break-glass, nunca em silêncio.
 
 ## Porque é que os serviços de cuidados o instalam
 
@@ -255,7 +255,7 @@ Mantenham os registos dos clientes cifrados no vosso Nextcloud, e registem e aud
 - **Exportem registos prontos para faturação**: exportem o mapa de serviços em CSV/PDF e os dados de faturação em JSON/XML; enviem um rascunho diretamente para a aplicação de faturação
 - **Criem planos de cuidados a partir de um catálogo**: utilizem um catálogo de tarefas reutilizável por cliente
 
-Utilizem a aplicação web gratuitamente — sem taxa de licença (AGPL). Licenciem separadamente as aplicações móveis e de terminal nativas (modos trabalhador e membro associado); a aplicação web nunca é bloqueada por uma licença.
+Utilizem a aplicação web gratuitamente, sem taxa de licença (AGPL). Licenciem separadamente as aplicações móveis e de terminal nativas (modos trabalhador e membro associado); a aplicação web nunca é bloqueada por uma licença.
 
 ## Limites claros
 
@@ -278,7 +278,7 @@ Detetaram uma lacuna de fluxo numa ronda real? Abram um GitHub Issue (https://gi
 
 Kjør ambulante omsorgsturer og besøk i CareCheck med tilbakevendende turmaler som blir virkelige dagsturer, en dekningstavle som viser hvert stopp og hver omsorgsperson med ett blikk, offline-første besøkspakker for feltarbeidet (planøyeblikksbilde, oppgavesjekkliste, notater, bilder, signatur) og en manipulasjonssikker journal som dokumenterer hva som skjedde, når det skjedde, og av hvem.
 
-Oppbevar klientjournaler kryptert på deres Nextcloud, og loggfør og kontroller dekningsbesøk gjennom nødtilgang — aldri i stillhet.
+Oppbevar klientjournaler kryptert på deres Nextcloud, og loggfør og kontroller dekningsbesøk gjennom nødtilgang, aldri i stillhet.
 
 ## Derfor installerer omsorgstjenester den
 
@@ -291,7 +291,7 @@ Oppbevar klientjournaler kryptert på deres Nextcloud, og loggfør og kontroller
 - **Eksporter faktureringsklare data**: eksporter tjenesteregistreringen som CSV/PDF og faktureringsdata som JSON/XML; send et utkast direkte til fakturaappen
 - **Bygg omsorgsplaner fra en katalog**: bruk en gjenbrukbar oppgavekatalog per klient
 
-Bruk nettappen gratis — ingen lisensavgift (AGPL). Lisensier de native mobil-/terminalappene (modi for arbeidstaker og parede medlemmer) separat; nettappen sperres aldri bak betalingsmur.
+Bruk nettappen gratis, uten lisensavgift (AGPL). Lisensier de native mobil-/terminalappene (modi for arbeidstaker og parede medlemmer) separat; nettappen sperres aldri bak betalingsmur.
 
 ## Klare grenser
 
@@ -314,7 +314,7 @@ Mangler en arbeidsflyt på en virkelig tur noe? Åpne et GitHub Issue (https://g
 
 Kör ambulanta vårdronder och besök i CareCheck med återkommande rundmallar som blir verkliga dagsrundor, en täckningstavla som visar varje stopp och varje vårdare i ett ögonkast, offline-först-besökspaket för fältet (plansnapshot, uppgiftschecklista, anteckningar, foton, signatur) och en manipulationssäker journal som bevisar vad som hände, när och av vem.
 
-Bevara klientjournaler krypterade på er Nextcloud, och logga och granska vikariebesök via nödåtkomst — aldrig tyst.
+Bevara klientjournaler krypterade på er Nextcloud, och logga och granska vikariebesök via nödåtkomst, aldrig tyst.
 
 ## Därför installerar vårdtjänster den
 
@@ -327,7 +327,7 @@ Bevara klientjournaler krypterade på er Nextcloud, och logga och granska vikari
 - **Exportera faktureringsfärdiga poster**: exportera prestationsposten som CSV/PDF och faktureringsdata som JSON/XML; skicka ett utkast direkt till faktureringsappen
 - **Bygg vårdplaner från en katalog**: använd en återanvändbar uppgiftskatalog per klient
 
-Använd webbappen gratis — ingen licensavgift (AGPL). Licensiera de nativa mobil- och terminalapparna (lägena worker och paired-member) separat; webbappen spärras aldrig av en betalvägg.
+Använd webbappen gratis, utan licensavgift (AGPL). Licensiera de nativa mobil- och terminalapparna (lägena worker och paired-member) separat; webbappen spärras aldrig av en betalvägg.
 
 ## Tydliga gränser
 
@@ -350,7 +350,7 @@ En lucka i arbetsflödet på en verklig runda? Öppna ett GitHub-ärende (https:
 
 Proszę prowadzić ambulatoryjne trasy i wizyty opieki w CareCheck dzięki cyklicznym szablonom tras, które stają się rzeczywistymi trasami dziennymi, tablicy pokrycia pokazującej każdy przystanek i każdą osobę opiekującą się na pierwszy rzut oka, pakietom wizyt offline-first do pracy w terenie (migawka planu, lista zadań kontrolnych, notatki, zdjęcia, podpis) oraz dziennikowi odpornemu na manipulacje, który dowodzi, co się wydarzyło, kiedy i przez kogo.
 
-Dokumentację klientów proszę przechowywać w zaszyfrowanej postaci w Państwa Nextcloud oraz rejestrować wizyty zastępcze i poddawać je audytowi dzięki dostępowi awaryjnemu — nigdy po cichu.
+Dokumentację klientów proszę przechowywać w zaszyfrowanej postaci w Państwa Nextcloud oraz rejestrować wizyty zastępcze i poddawać je audytowi dzięki dostępowi awaryjnemu, nigdy po cichu.
 
 ## Dlaczego podmioty opieki instalują tę aplikację
 
@@ -363,7 +363,7 @@ Dokumentację klientów proszę przechowywać w zaszyfrowanej postaci w Państwa
 - **Eksportowanie rejestrów gotowych do rozliczenia**: eksport dokumentacji świadczeń jako CSV/PDF i danych rozliczeniowych jako JSON/XML; wysyłanie projektu bezpośrednio do aplikacji fakturowej
 - **Tworzenie planów opieki z katalogu**: wielokrotnego użycia katalog zadań dla każdego klienta
 
-Proszę korzystać z aplikacji webowej bezpłatnie — bez opłaty licencyjnej (AGPL). Natywne aplikacje mobilne i terminalowe (tryby pracownika i sparowanego członka) proszę licencjonować oddzielnie; aplikacja webowa nigdy nie jest blokowana.
+Proszę korzystać z aplikacji webowej bezpłatnie, bez opłaty licencyjnej (AGPL). Natywne aplikacje mobilne i terminalowe (tryby pracownika i sparowanego członka) proszę licencjonować oddzielnie; aplikacja webowa nigdy nie jest blokowana.
 
 ## Jasne ograniczenia
 
@@ -386,7 +386,7 @@ Brak w przebiegu na rzeczywistej trasie? Proszę otworzyć GitHub Issue (https:/
 
 Gestisca tour e visite di assistenza domiciliare in CareCheck con modelli di tour ricorrenti che diventano tour giornalieri reali, un quadro di copertura che mostra ogni fermata e ogni operatore a colpo d’occhio, pacchetti visita offline-first per il lavoro sul territorio (snapshot del piano, checklist delle attività, note, foto, firma) e un registro a prova di manomissione che prova che cosa è accaduto, quando e da chi.
 
-Conservi le cartelle dei clienti cifrate sulla Sua Nextcloud e registri e verifichi le visite di copertura tramite accesso break-glass — mai in silenzio.
+Conservi le cartelle dei clienti cifrate sulla Sua Nextcloud e registri e verifichi le visite di copertura tramite accesso break-glass, mai in silenzio.
 
 ## Perché i servizi di assistenza lo installano
 
@@ -399,7 +399,7 @@ Conservi le cartelle dei clienti cifrate sulla Sua Nextcloud e registri e verifi
 - **Esporti registrazioni pronte per la fatturazione**: esporti il registro delle prestazioni come CSV/PDF e i dati di fatturazione come JSON/XML; invii una bozza direttamente all’app di fatturazione
 - **Costruisca piani di assistenza da un catalogo**: utilizzi un catalogo di attività riutilizzabile per cliente
 
-Utilizzi l’app web gratuitamente — nessuna quota di licenza (AGPL). Acquisisca separatamente la licenza per le app mobili/terminali native (modalità operatore e membro abbinato); l’app web non è mai bloccata da paywall.
+Utilizzi l’app web gratuitamente, senza alcuna quota di licenza (AGPL). Acquisisca separatamente la licenza per le app mobili/terminali native (modalità operatore e membro abbinato); l’app web non è mai bloccata da paywall.
 
 ## Limiti chiari
 
@@ -422,7 +422,7 @@ Ha riscontrato una lacuna di flusso in un tour reale? Apra una issue su GitHub (
 
 Beheer ambulante zorgroutes en bezoeken in CareCheck met terugkerende routesjablonen die echte dagroutes worden, een dekkingsoverzicht dat elke stop en elke zorgverlener in één oogopslag toont, offline-first bezoekpakketten voor in het veld (planmomentopname, takenlijst, notities, foto’s en handtekening) en een journaal dat manipulatie aantoont en bewijst wat er is gebeurd, wanneer en door wie.
 
-Bewaar cliëntgegevens versleuteld op uw Nextcloud en log en controleer waarnemingsbezoeken via noodtoegang — nooit in het geheim.
+Bewaar cliëntgegevens versleuteld op uw Nextcloud en log en controleer waarnemingsbezoeken via noodtoegang, nooit in het geheim.
 
 ## Waarom zorgdiensten de app installeren
 
@@ -435,7 +435,7 @@ Bewaar cliëntgegevens versleuteld op uw Nextcloud en log en controleer waarnemi
 - **Exporteer factuurklare gegevens**: exporteer het verrichtingenoverzicht als CSV/PDF en factuurgegevens als JSON/XML; stuur een concept rechtstreeks naar de factuurapp
 - **Stel zorgplannen samen uit een catalogus**: gebruik een herbruikbare takencatalogus per cliënt
 
-Gebruik de webapp gratis — geen licentiekosten (AGPL). Licentieer de native mobiele en terminal-apps (modi voor medewerkers en gekoppelde leden) apart; de webapp is nooit achter een betaalmuur geplaatst.
+Gebruik de webapp gratis, zonder licentiekosten (AGPL). Licentieer de native mobiele en terminal-apps (modi voor medewerkers en gekoppelde leden) apart; de webapp is nooit achter een betaalmuur geplaatst.
 
 ## Duidelijke grenzen
 
@@ -458,7 +458,7 @@ Ontbreekt er een stap in de workflow op een echte route? Open een GitHub Issue (
 
 Kør ambulante plejeture og besøg i CareCheck med tilbagevendende turskabeloner, som bliver til reelle dagture, en dækningstavle med overblik over hvert stop og hver plejer, offline-klare besøgspakker til marken (plansnapshot, opgavetjekliste, noter, fotos, underskrift) og en manipulationssikker journal, som dokumenterer, hvad der skete, hvornår det skete, og af hvem.
 
-Opbevar klientjournaler krypteret i Jeres Nextcloud, og logfør og kontrollér dækningsbesøg via nødadgang — aldrig i stilhed.
+Opbevar klientjournaler krypteret i Jeres Nextcloud, og logfør og kontrollér dækningsbesøg via nødadgang, aldrig i stilhed.
 
 ## Derfor installerer plejetjenester appen
 
@@ -471,7 +471,7 @@ Opbevar klientjournaler krypteret i Jeres Nextcloud, og logfør og kontrollér d
 - **Eksportér faktureringsklare optegnelser**: eksportér ydelsesoptegnelsen som CSV/PDF og faktureringsdata som JSON/XML; send et udkast direkte til fakturaappen
 - **Byg plejeplaner ud fra et katalog**: brug et genanvendeligt opgavekatalog pr. klient
 
-Brug webappen gratis — ingen licensafgift (AGPL). Licensér de native mobil- og terminalapps (tilstande for medarbejdere og parrede medlemmer) separat; webappen er aldrig bag en betalingsmur.
+Brug webappen gratis, uden licensafgift (AGPL). Licensér de native mobil- og terminalapps (tilstande for medarbejdere og parrede medlemmer) separat; webappen er aldrig bag en betalingsmur.
 
 ## Klare grænser
 
@@ -494,7 +494,7 @@ En mangel i arbejdsgangen på en reel tur? Åbn et GitHub Issue (https://github.
 
 Gestione rutas y visitas de atención domiciliaria en CareCheck con plantillas de ruta recurrentes que se convierten en rutas diarias reales, un tablero de cobertura que muestra cada parada y cada cuidador de un vistazo, paquetes de visita sin conexión para el trabajo de campo (instantánea del plan, lista de tareas, notas, fotos, firma) y un registro que evidencia manipulaciones y prueba qué ocurrió, cuándo y quién lo hizo.
 
-Conserve las fichas de clientes cifradas en su Nextcloud y registre y audite las visitas de sustitución mediante acceso de emergencia — nunca en silencio.
+Conserve las fichas de clientes cifradas en su Nextcloud y registre y audite las visitas de sustitución mediante acceso de emergencia, nunca en silencio.
 
 ## Por qué los servicios de cuidados lo instalan
 
@@ -507,7 +507,7 @@ Conserve las fichas de clientes cifradas en su Nextcloud y registre y audite las
 - **Exporte registros listos para facturar**: exporte el parte de servicios como CSV/PDF y los datos de facturación como JSON/XML; envíe un borrador directamente a la aplicación de facturación
 - **Cree planes de cuidados desde un catálogo**: utilice un catálogo de tareas reutilizable por cliente
 
-Utilice la aplicación web sin coste — sin canon de licencia (AGPL). Licencie por separado las aplicaciones nativas móviles y de terminal (modos trabajador y miembro emparejado); la aplicación web nunca queda bloqueada por pago.
+Utilice la aplicación web sin coste y sin canon de licencia (AGPL). Licencie por separado las aplicaciones nativas móviles y de terminal (modos trabajador y miembro emparejado); la aplicación web nunca queda bloqueada por pago.
 
 ## Límites claros
 
@@ -530,7 +530,7 @@ Utilice la aplicación web sin coste — sin canon de licencia (AGPL). Licencie 
 
 Exploitez les tournées et visites de soins ambulatoires dans CareCheck avec des modèles de tournées récurrents qui deviennent de vraies tournées quotidiennes, un tableau de couverture qui montre chaque arrêt et chaque soignant d’un coup d’œil, des packs de visite hors ligne pour le terrain (instantané du plan, liste de tâches, notes, photos, signature) et un journal infalsifiable qui prouve ce qui s’est passé, quand et par qui.
 
-Conservez les dossiers clients chiffrés sur votre Nextcloud et consignez et auditez les visites de remplacement par l’accès d’urgence — jamais en silence.
+Conservez les dossiers clients chiffrés sur votre Nextcloud et consignez et auditez les visites de remplacement par l’accès d’urgence, jamais en silence.
 
 ## Pourquoi les services de soins l’installent
 
@@ -543,7 +543,7 @@ Conservez les dossiers clients chiffrés sur votre Nextcloud et consignez et aud
 - **Exportez des dossiers prêts pour la facturation** : exportez le relevé de prestations en CSV/PDF et les données de facturation en JSON/XML ; envoyez un brouillon directement à l’application de facturation
 - **Construisez des plans de soins à partir d’un catalogue** : utilisez un catalogue de tâches réutilisable par client
 
-Utilisez l’application web gratuitement — sans frais de licence (AGPL). Licenciez séparément les applications mobiles/terminal natives (modes employé et membre associé) ; l’application web n’est jamais payante.
+Utilisez l’application web gratuitement, sans frais de licence (AGPL). Licenciez séparément les applications mobiles/terminal natives (modes employé et membre associé) ; l’application web n’est jamais payante.
 
 ## Limites claires
 
