@@ -261,11 +261,21 @@ test.describe('TRANSFER_SURFACE', () => {
 		// page may not gain horizontal scroll.
 		await page.setViewportSize({ width: 320, height: 800 });
 		await gotoTransfer(page);
-		const clips = await page.locator('#cck-transfer-import-card').evaluate((card) => {
+		const scan = await page.locator('#cck-transfer-import-card').evaluate((card) => {
 			const cardR = card.getBoundingClientRect();
 			const bad = [];
+			let hiddenFileInputs = 0;
 			for (const el of card.querySelectorAll('fieldset, legend, label, span, p, input, div')) {
 				const r = el.getBoundingClientRect();
+				if (el.classList.contains('cck-visually-hidden')) {
+					if (el.matches('input[type="file"]')) { hiddenFileInputs += 1; }
+					const cs = getComputedStyle(el);
+					const fullyClipped = /^inset\(50%(?:\s+50%){0,3}\)$/.test(cs.clipPath);
+					if (!(cs.position === 'absolute' && r.width <= 1 && r.height <= 1 && ['hidden', 'clip'].includes(cs.overflowX) && ['hidden', 'clip'].includes(cs.overflowY) && fullyClipped)) {
+						bad.push(`${el.tagName}.${String(el.className)} visually hidden but painted geometry ${r.width.toFixed(1)}x${r.height.toFixed(1)} position=${cs.position} overflow=${cs.overflowX}/${cs.overflowY} clip=${cs.clipPath}`);
+					}
+					continue;
+				}
 				if (r.width === 0 || r.height === 0) { continue; }
 				if (r.right > cardR.right + 1 || r.left < cardR.left - 1) {
 					bad.push(`${el.tagName}.${String(el.className)} rect ${r.left.toFixed(0)}-${r.right.toFixed(0)} outside card ${cardR.left.toFixed(0)}-${cardR.right.toFixed(0)}`);
@@ -274,9 +284,34 @@ test.describe('TRANSFER_SURFACE', () => {
 					bad.push(`${el.tagName}.${String(el.className)} scrollWidth ${el.scrollWidth} > clientWidth ${el.clientWidth}`);
 				}
 			}
-			return bad;
+			return { bad, hiddenFileInputs };
 		});
-		expect(clips, 'content overflowing the transfer card').toEqual([]);
+		expect(scan.hiddenFileInputs, 'clipped native file input remains present').toBe(1);
+		expect(scan.bad, 'content overflowing the transfer card').toEqual([]);
+		const surrogate = await page.locator('#cck-transfer-dropzone').evaluate((zone) => {
+			const r = zone.getBoundingClientRect();
+			const label = document.getElementById(zone.getAttribute('aria-labelledby') || '');
+			return {
+				role: zone.getAttribute('role'),
+				tabIndex: zone.tabIndex,
+				labelledby: zone.getAttribute('aria-labelledby'),
+				labelText: label ? label.textContent.trim() : '',
+				width: r.width,
+				height: r.height,
+			};
+		});
+		expect(surrogate).toMatchObject({ role: 'button', tabIndex: 0, labelledby: 'cck-transfer-file-label' });
+		expect(surrogate.labelText, 'visible dropzone has an accessible label').not.toBe('');
+		expect(surrogate.width, 'visible dropzone width').toBeGreaterThan(0);
+		expect(surrogate.height, 'visible dropzone height').toBeGreaterThanOrEqual(44);
+		for (const key of ['Enter', 'Space']) {
+			await page.locator('#cck-transfer-dropzone').focus();
+			const chooserPromise = page.waitForEvent('filechooser');
+			await page.keyboard.press(key);
+			const chooser = await chooserPromise;
+			const chooserInputId = await chooser.element().evaluate((el) => el.id);
+			expect(chooserInputId, `${key} activation reaches the clipped file input`).toBe('cck-transfer-file');
+		}
 		const docOverflow = await page.evaluate(
 			() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 		expect(docOverflow, 'page-level horizontal overflow').toBeLessThanOrEqual(1);
