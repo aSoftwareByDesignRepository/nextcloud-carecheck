@@ -20,6 +20,7 @@ use OCP\AppFramework\Http\Attribute\PublicPage;
 use OCP\AppFramework\Http\DataDownloadResponse;
 use OCP\AppFramework\Http\JSONResponse;
 use OCP\ICacheFactory;
+use OCP\IDBConnection;
 use OCP\IRequest;
 use Psr\Log\LoggerInterface;
 
@@ -49,6 +50,7 @@ class CompanionApiController extends Controller
 		private \OCA\CareCheck\Service\VoiceNoteService $voiceNotes,
 		private \OCA\CareCheck\Service\GroupSessionService $groupSessions,
 		private ICacheFactory $cacheFactory,
+		private IDBConnection $db,
 		private LoggerInterface $logger,
 	) {
 		parent::__construct(Application::APP_ID, $request);
@@ -695,6 +697,9 @@ class CompanionApiController extends Controller
 			$cache = $this->cacheFactory->createDistributed('carecheck_wsnap');
 			$key = 'snap:' . $actor;
 			if (($hit = $cache->get($key)) !== null) {
+				if (is_array($hit) && isset($hit['status']) && is_array($hit['status'])) {
+					$hit['status'] = $this->withFreshRedactionLocked($hit['status']);
+				}
 				return new JSONResponse($hit);
 			}
 			$resp = $this->toursToday();
@@ -706,7 +711,7 @@ class CompanionApiController extends Controller
 			}
 			// D-02: locked deployments force default-redacted widgets — the
 			// client hides the show-values toggle under this flag.
-			$status['redactionLocked'] = $this->redactionLocked();
+			$status = $this->withFreshRedactionLocked($status);
 			$payload = [
 				'status' => $status,
 				'serverNow' => (new \DateTimeImmutable('now', new \DateTimeZone('UTC')))->format(\DateTimeInterface::ATOM),
@@ -719,15 +724,36 @@ class CompanionApiController extends Controller
 	}
 
 	/**
+	 * Apply the current deployment lock to both shapes companions read: the
+	 * snapshot status copy and the embedded openTours data copy. Cached
+	 * snapshots may keep tour rows frozen for their TTL, never this kill switch.
+	 */
+	private function withFreshRedactionLocked(array $status): array
+	{
+		$locked = $this->redactionLocked();
+		$status['redactionLocked'] = $locked;
+		if (isset($status['data']) && is_array($status['data'])) {
+			$status['data']['redactionLocked'] = $locked;
+		}
+		return $status;
+	}
+
+	/**
 	 * D-02 deployment lock — the ONLY reader of the widget-redaction platform
-	 * flag. Every response a companion derives widget redaction from
-	 * (openTours feed, widgetSnapshot) must carry it; local copies would
-	 * shadow the platform value.
+	 * flag. Read the appconfig row directly: NC35's IAppConfig APCu cache is
+	 * populated per web worker and cannot be invalidated by occ config mutations
+	 * in the CLI process, so the public API would otherwise invert lock/unlock
+	 * transitions for several seconds.
 	 */
 	private function redactionLocked(): bool
 	{
-		return \OCP\Server::get(\OCP\IAppConfig::class)
-			->getValueBool('carecheck', 'widget_redaction_locked', false);
+		$qb = $this->db->getQueryBuilder();
+		$qb->select('configvalue')
+			->from('appconfig')
+			->where($qb->expr()->eq('appid', $qb->createNamedParameter('carecheck')))
+			->andWhere($qb->expr()->eq('configkey', $qb->createNamedParameter('widget_redaction_locked')));
+		$value = $qb->executeQuery()->fetchOne();
+		return is_string($value) && in_array(strtolower($value), ['1', 'true', 'yes', 'on'], true);
 	}
 
 }

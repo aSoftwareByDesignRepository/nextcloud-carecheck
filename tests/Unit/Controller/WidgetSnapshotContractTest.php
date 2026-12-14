@@ -57,11 +57,19 @@ final class WidgetSnapshotContractTest extends TestCase
 			$src,
 			'openTours must emit redactionLocked via the central reader — the client derives widgetRedaction.locked from it'
 		);
-		// Exactly one reader of the platform flag — a second local copy would
-		// shadow the deployment value (mirrored-state contract).
-		$this->assertSame(1, substr_count($src, "getValueBool('carecheck', 'widget_redaction_locked'"),
-			'widget_redaction_locked must be read in exactly one place (redactionLocked() helper)');
+		// Exactly one fresh reader of the platform flag — a second local copy
+		// would shadow the deployment value. NC35 caches IAppConfig in web-worker
+		// APCu, so this kill switch deliberately reads the appconfig row itself.
+		$this->assertSame(0, substr_count($src, "getValueBool('carecheck', 'widget_redaction_locked'"),
+			'widget_redaction_locked must not be served from the stale-able IAppConfig cache');
+		$this->assertStringContainsString("->from('appconfig')", $src,
+			'redactionLocked() must read the authoritative appconfig row directly');
 		$this->assertSame(2, substr_count($src, '$this->redactionLocked()'),
-			'openTours + widgetSnapshot must both read through redactionLocked()');
+			'openTours + the widget overlay must both read through redactionLocked()');
+		$this->assertMatchesRegularExpression(
+			'/if \(\(\$hit = \$cache->get\(\$key\)\) !== null\) \{[\s\S]*?withFreshRedactionLocked\(\$hit\[\'status\'\]\)[\s\S]*?return new JSONResponse\(\$hit\);/',
+			$src,
+			'a widget cache hit must refresh redactionLocked before returning the frozen snapshot'
+		);
 	}
 }
