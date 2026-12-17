@@ -561,7 +561,7 @@ Une lacune de parcours sur une vraie tournée ? Ouvrez une GitHub Issue (https:/
 - PHP 8.2 à 8.5
 - MySQL ou PostgreSQL
 	]]></description>
-	<version>0.4.3</version>
+	<version>0.4.4</version>
 	<licence>agpl</licence>
 	<author mail="info@software-by-design.de" homepage="https://nextcloud.software-by-design.de/">Software by Design GbR</author>
 	<namespace>CareCheck</namespace>
