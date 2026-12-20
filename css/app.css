@@ -1367,3 +1367,8 @@ dialog.cck-dialog[open] {
 .cck-duty__person time { font-variant-numeric: var(--cck-tab-num, tabular-nums); color: var(--cck-muted, var(--color-text-maxcontrast)); }
 .cck-duty__person--unlinked { background: var(--cck-bg-soft, var(--color-background-dark)); }
 .cck-duty__link { display: inline-block; margin-top: var(--cck-space-2, 8px); font-size: var(--cck-fs-sm, 0.875rem); }
+
+/* Shell scrollport is a column flex container: keep the wrapper at content
+   height so the space-7 bottom padding is never clamped inside one viewport
+   (shell_wrapper_shrink_bottom_gap). */
+#app-content-wrapper { flex-shrink: 0; }

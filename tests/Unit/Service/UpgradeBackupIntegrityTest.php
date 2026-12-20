@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace OCA\CareCheck\Tests\Unit\Service;
 
 use OCA\CareCheck\Exception\UpgradeBackupException;
-use OCA\CareCheck\Migration\CareCheckTableCatalog;
 use OCA\CareCheck\Service\UpgradeBackupCatalog;
 use OCA\CareCheck\Service\UpgradeBackupIntegrity;
 use PHPUnit\Framework\TestCase;
