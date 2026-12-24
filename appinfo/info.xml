@@ -21,6 +21,7 @@
 	<summary lang="ru">Документируйте уход мобильно: маршруты, пакеты визитов, защищённый от подделки журнал и обзор покрытия</summary>
 	<summary lang="zh-hans">在您的 Nextcloud 中记录照护巡访和探访，支持离线探访包、覆盖看板和防篡改日志</summary>
 	<summary lang="zh-hant">在您的 Nextcloud 以離線訪視包、涵蓋總覽與防竄改日誌記錄照護巡訪與訪視。</summary>
+	<summary lang="pt-br">Documente rondas e visitas de cuidado no Nextcloud: pacotes offline, quadro de cobertura e diário à prova de adulteração</summary>
 	<description><![CDATA[
 # Document tours, visits and care work on your own server
 
@@ -561,6 +562,40 @@ Une lacune de parcours sur une vraie tournée ? Ouvrez une GitHub Issue (https:/
 - PHP 8.2 à 8.5
 - MySQL ou PostgreSQL
 	]]></description>
+	<description lang="pt-br"><![CDATA[# Documente rondas, visitas e trabalho de cuidado no seu próprio servidor
+
+O CareCheck organiza rondas e visitas de cuidado ambulatorial. Modelos de ronda recorrentes viram rondas diárias de verdade. O quadro de cobertura mostra cada parada e cada profissional de cuidado num relance. Pacotes de visita que funcionam primeiro offline levam ao campo uma captura do plano, uma lista de tarefas, notas, fotos e assinatura. O diário à prova de adulteração registra o que aconteceu, quando e por quem.
+
+Os registros dos pacientes ficam cifrados no seu Nextcloud. As visitas feitas por acesso de emergência são registradas e auditadas. O acesso nunca acontece em silêncio.
+
+## Por que os serviços de cuidado instalam
+
+- **Veja cada parada no quadro de cobertura**: agendada, descoberta, em andamento ou concluída hoje, com as paradas sem atribuição aparecendo na hora
+- **Transforme modelos em rondas diárias**: modelos semanais com regras por dia da semana viram rondas diárias. Atribua a equipe e redistribua paradas em segundos.
+- **Leve os pacotes de visita ao campo**: trabalhe primeiro offline com captura do plano, lista de tarefas, notas, fotos e assinatura do paciente
+- **Comprove visitas num diário à prova de adulteração**: mantenha um registro somente de acréscimo, encadeado por hash, com ancoragem externa de carimbo de tempo
+- **Guarde registros cifrados dos pacientes**: mantenha o prontuário, o plano de cuidados, o histórico do paciente e as fotos de cada paciente
+- **Cubra visitas com acesso de emergência**: um profissional que cobre a visita vê as informações necessárias. O acesso é auditado e fica visível depois.
+- **Exporte registros prontos para faturamento**: exporte o registro de serviços em CSV/PDF e os dados de faturamento em JSON/XML. Envie um rascunho direto para o aplicativo de faturamento.
+- **Monte planos de cuidado a partir de um catálogo**: use um catálogo de tarefas reutilizável por paciente
+
+Use o aplicativo web gratuitamente. Não há taxa de licença (AGPL). Os aplicativos nativos para celular e terminal são licenciados à parte, nos modos trabalhador e membro vinculado. O aplicativo web nunca é bloqueado por cobrança.
+
+## Limites claros
+
+- O CareCheck documenta o trabalho de cuidado. Ele não substitui os formatos de auditoria de cada pagador nem orientação jurídica.
+- Os dados de faturamento são exportados, não liquidados. Não há faturamento de seguro ao vivo dentro do aplicativo.
+- Bancos de dados declarados: MySQL e PostgreSQL.
+
+## Feedback bem-vindo
+
+Encontrou uma lacuna no fluxo durante uma ronda real? Abra um GitHub Issue (https://github.com/aSoftwareByDesignRepository/nextcloud-carecheck/issues) ou escreva para info@software-by-design.de.
+
+## Requisitos
+
+- Nextcloud 32 a 35
+- PHP 8.2 a 8.5
+- MySQL ou PostgreSQL]]></description>
 	<version>0.4.5</version>
 	<licence>agpl</licence>
 	<author mail="info@software-by-design.de" homepage="https://nextcloud.software-by-design.de/">Software by Design GbR</author>
@@ -575,11 +610,11 @@ Une lacune de parcours sur une vraie tournée ? Ouvrez une GitHub Issue (https:/
 	<screenshot small-thumbnail="https://raw.githubusercontent.com/aSoftwareByDesignRepository/nextcloud-carecheck/main/screenshots/appstore/04.png">https://raw.githubusercontent.com/aSoftwareByDesignRepository/nextcloud-carecheck/main/screenshots/appstore/04.png</screenshot>
 	<screenshot small-thumbnail="https://raw.githubusercontent.com/aSoftwareByDesignRepository/nextcloud-carecheck/main/screenshots/appstore/05.png">https://raw.githubusercontent.com/aSoftwareByDesignRepository/nextcloud-carecheck/main/screenshots/appstore/05.png</screenshot>
 	<dependencies>
-		<nextcloud min-version="32" max-version="35"/>
 		<php min-version="8.2" max-version="8.5"/>
 		<database>pgsql</database>
 		<database>mysql</database>
-	</dependencies>
+	<nextcloud min-version="32" max-version="35"/>
+		</dependencies>
 
 	<background-jobs>
 		<job>OCA\CareCheck\Cron\TourGenerateJob</job>
