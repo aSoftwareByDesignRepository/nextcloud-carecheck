@@ -1,0 +1,37 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method OCA\\CareCheck\\ConfigTransfer\\TransferHooks\:\:settingsSectionForKey\(\) never returns null so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: lib/ConfigTransfer/TransferHooks.php
+
+		-
+			message: '#^Call to method getTable\(\) on an unknown class Doctrine\\DBAL\\Schema\\Schema\.$#'
+			identifier: class.notFound
+			count: 2
+			path: lib/ConfigTransfer/TransferService.php
+
+		-
+			message: '#^Call to method hasTable\(\) on an unknown class Doctrine\\DBAL\\Schema\\Schema\.$#'
+			identifier: class.notFound
+			count: 2
+			path: lib/ConfigTransfer/TransferService.php
+
+		-
+			message: '#^Method OCA\\CareCheck\\ConfigTransfer\\TransferService\:\:planRow\(\) has parameter \$bundleTables with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: lib/ConfigTransfer/TransferService.php
+
+		-
+			message: '#^Property OCA\\CareCheck\\ConfigTransfer\\TransferService\:\:\$schemaCache has unknown class Doctrine\\DBAL\\Schema\\Schema as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: lib/ConfigTransfer/TransferService.php
+
+		-
+			message: '#^Method OCA\\CareCheck\\Controller\\CompanionApiController\:\:withFreshRedactionLocked\(\) has parameter \$status with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: lib/Controller/CompanionApiController.php
